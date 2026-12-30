@@ -1,19 +1,19 @@
 :root {
-  --bg-charcoal: #13110f;
-  --bg-charcoal-2: #1a1714;
-  --bg-charcoal-3: #221e1a;
-  --bg-paper: #ece3d2;
-  --bg-paper-deep: #dfd3be;
-  --ink-ivory: #f0e8da;
-  --ink-muted: #a79a87;
-  --ink-dark: #191613;
-  --ink-dark-muted: #5a5145;
+  --bg-charcoal: #05070a;
+  --bg-charcoal-2: #0a0e12;
+  --bg-charcoal-3: #10151b;
+  --bg-paper: #0a0e12;
+  --bg-paper-deep: #05070a;
+  --ink-ivory: #dfe7e0;
+  --ink-muted: #9aa5a0;
+  --ink-dark: #dfe7e0;
+  --ink-dark-muted: #9aa5a0;
   --cinema-red: #e0231c;
   --cinema-red-dark: #b91b15;
-  --rule-dark: rgba(240, 232, 218, 0.14);
-  --rule-dark-strong: rgba(240, 232, 218, 0.28);
-  --rule-light: rgba(25, 22, 19, 0.16);
-  --rule-light-strong: rgba(25, 22, 19, 0.34);
+  --rule-dark: rgba(223, 231, 224, 0.13);
+  --rule-dark-strong: rgba(223, 231, 224, 0.24);
+  --rule-light: rgba(223, 231, 224, 0.13);
+  --rule-light-strong: rgba(223, 231, 224, 0.24);
 
   --font-sans: "Geist", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
   --font-serif: "Newsreader", Georgia, "Times New Roman", serif;
@@ -337,6 +337,29 @@ button {
 }
 
 /* ---------- KAGE SHADER HERO FRAME ---------- */
+/* ---------- KAGE FULL-VIEWPORT THREE.JS TEMPLATE SHELL ---------- */
+.kage-full-shell {
+  position: relative;
+  width: 100%;
+  height: 100vh;
+  background: #05070a;
+  overflow: hidden;
+}
+
+.kage-full-shell .shader-frame {
+  width: 100%;
+  height: 100vh;
+  max-height: none;
+  min-height: 100vh;
+  background: #05070a;
+}
+
+.kage-full-shell .threeui-background,
+.kage-full-shell .landing-page-frame {
+  width: 100% !important;
+  height: 100% !important;
+}
+
 .hero-wrapper {
   position: relative;
   width: 100%;

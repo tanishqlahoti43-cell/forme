@@ -202,13 +202,15 @@ export default function App() {
     );
   }
 
+  const isHome = currentPath === "/" && !loading && !loadError;
+
   return (
-    <div style={{ minHeight: "100vh", display: "flex", flexDirection: "column" }}>
-      <Header currentPath={currentPath} onNavigate={navigate} />
+    <div style={{ minHeight: "100vh", display: "flex", flexDirection: "column", background: "#05070a" }}>
+      {!isHome && <Header currentPath={currentPath} onNavigate={navigate} />}
       <main ref={mainRef} style={{ flex: 1 }}>
         {content}
       </main>
-      <Footer onNavigate={navigate} movieCount={movies.length} />
+      {!isHome && <Footer onNavigate={navigate} movieCount={movies.length} />}
 
       <MovieModal
         movie={selectedMovie}
