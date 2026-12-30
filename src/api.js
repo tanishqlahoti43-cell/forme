@@ -1,3 +1,5 @@
+import bundledMovies from "../data/movies.json";
+
 async function request(url, options = {}) {
   const res = await fetch(url, {
     credentials: "include",
@@ -22,13 +24,30 @@ async function request(url, options = {}) {
 }
 
 export async function fetchMovies() {
-  const data = await request("/api/movies");
-  return data.movies || [];
+  try {
+    const data = await request("/api/movies");
+    return data.movies || [];
+  } catch (err) {
+    // On static hosts like Vercel (no Express server), fall back to the bundled data/movies.json snapshot
+    if (err.status === 404 || err.status === 405 || err.name === "TypeError") {
+      return Array.isArray(bundledMovies) ? bundledMovies : [];
+    }
+    throw err;
+  }
 }
 
 export async function fetchMovie(id) {
-  const data = await request(`/api/movies/${encodeURIComponent(id)}`);
-  return data.movie;
+  try {
+    const data = await request(`/api/movies/${encodeURIComponent(id)}`);
+    return data.movie;
+  } catch (err) {
+    if (err.status === 404 || err.status === 405 || err.name === "TypeError") {
+      return (Array.isArray(bundledMovies) ? bundledMovies : []).find(
+        (m) => m.id === id
+      );
+    }
+    throw err;
+  }
 }
 
 export async function checkAdminSession() {

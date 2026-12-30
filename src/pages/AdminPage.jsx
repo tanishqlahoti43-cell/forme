@@ -71,7 +71,13 @@ export function AdminPage({ movies, onMoviesChanged }) {
       setAuthenticated(true);
       setPassword("");
     } catch (err) {
-      setAuthError(err.message || "Sign-in failed.");
+      if (err.status === 404 || err.status === 405) {
+        setAuthError(
+          "Admin edits require the local Express backend (run `npm start` on your laptop). Static deployments like Vercel are read-only."
+        );
+      } else {
+        setAuthError(err.message || "Sign-in failed.");
+      }
     }
   };
 
