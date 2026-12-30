@@ -11,6 +11,8 @@ export const MAIN_GENRES = [
   "Adventure",
 ];
 
+export const INDUSTRIES = ["Bollywood", "Hollywood", "World Cinema"];
+
 export const GENRE_SLUGS = {
   "Action": "action",
   "Comedy": "comedy",
@@ -41,14 +43,82 @@ export const GENRE_DESCRIPTIONS = {
   "Adventure": "Journeys shaped by scale, discovery, and unforgettable landscapes.",
 };
 
+export const COLLECTIONS = [
+  {
+    slug: "underrated-gems",
+    label: "Underrated Gems",
+    description: "Overlooked, cult, independent, and lesser-discussed Bollywood and Hollywood films across ten genres.",
+    style: "default",
+  },
+  {
+    slug: "popular-masterpieces",
+    label: "Popular Masterpieces",
+    description: "Iconic, widely celebrated cornerstones of Indian, Hollywood, and world cinema.",
+    style: "masterpieces",
+  },
+  {
+    slug: "cult-classics",
+    label: "Cult Classics",
+    description: "Unconventional, obsessive, and fiercely loved films with lasting underground devotion.",
+    style: "cult",
+  },
+  {
+    slug: "arthouse-cinema",
+    label: "Arthouse Cinema",
+    description: "Minimalist framing, bold authorship, and poetic storytelling built for the attentive viewer.",
+    style: "arthouse",
+  },
+  {
+    slug: "world-cinema",
+    label: "World Cinema",
+    description: "Essential films across languages, borders, and filmmaking traditions.",
+    style: "world",
+  },
+  {
+    slug: "modern-hidden-gems",
+    label: "Modern Hidden Gems",
+    description: "Contemporary discoveries for viewers already fluent in mainstream releases.",
+    style: "modern",
+  },
+  {
+    slug: "psychological-cinema",
+    label: "Psychological Cinema",
+    description: "Paranoia, obsession, identity, and fractured inner worlds.",
+    style: "cult",
+  },
+  {
+    slug: "slow-cinema",
+    label: "Slow Cinema",
+    description: "Unhurried rhythm, long takes, and quiet observation that rewards patience.",
+    style: "arthouse",
+  },
+  {
+    slug: "mind-bending",
+    label: "Mind-Bending Movies",
+    description: "Time loops, unreliable memory, parallel realities, and puzzle-box narratives.",
+    style: "cult",
+  },
+  {
+    slug: "all-time-classics",
+    label: "All-Time Classics",
+    description: "Enduring landmarks that shaped generations of filmmaking.",
+    style: "masterpieces",
+  },
+];
+
+export const SLUG_TO_COLLECTION = Object.fromEntries(
+  COLLECTIONS.map((c) => [c.slug, c])
+);
+
 export const NAV_LINKS = [
   { label: "Home", path: "/" },
   { label: "All Movies", path: "/movies" },
-  { label: "Watched", path: "/watched" },
-  { label: "Recommendations", path: "/recommendations" },
-  { label: "Hidden Gems", path: "/hidden-gems" },
-  { label: "Top Picks", path: "/top-picks" },
-  { label: "About TANIX", path: "/about" },
+  { label: "Bollywood", path: "/bollywood" },
+  { label: "Hollywood", path: "/hollywood" },
+  { label: "Masterpieces", path: "/collection/popular-masterpieces" },
+  { label: "Cult & Arthouse", path: "/collection/cult-classics" },
+  { label: "World Cinema", path: "/collection/world-cinema" },
+  { label: "About", path: "/about" },
 ];
 
 export function formatRuntime(minutes) {

@@ -3,12 +3,7 @@ import { useState } from "react";
 export function MovieCard({ movie, onSelect }) {
   const [imgError, setImgError] = useState(false);
   const showFallback = !movie.posterUrl || imgError;
-
-  const statusLabels = [];
-  if (movie.topPick) statusLabels.push("Top Pick");
-  if (movie.hiddenGem) statusLabels.push("Hidden Gem");
-  if (movie.watched) statusLabels.push("Watched");
-  else statusLabels.push("Watchlist");
+  const displayRating = movie.imdbRating ?? movie.rating ?? 0;
 
   return (
     <button
@@ -40,16 +35,20 @@ export function MovieCard({ movie, onSelect }) {
         <div className="movie-card-head">
           <h3 className="movie-card-title">{movie.title}</h3>
           <span className="movie-card-rating">
-            {Number(movie.rating || 0).toFixed(1)}
+            {displayRating ? Number(displayRating).toFixed(1) : "—"}
           </span>
         </div>
         <p className="movie-card-meta">
           {movie.year}
-          {movie.genres?.length ? ` · ${movie.genres[0]}` : ""}
-          {movie.subgenre ? ` / ${movie.subgenre}` : ""}
+          {movie.industry ? ` · ${movie.industry}` : ""}
+          {movie.language && movie.industry === "World Cinema"
+            ? ` (${movie.language})`
+            : ""}
         </p>
         <div className="movie-card-status">
-          <span>{statusLabels.slice(0, 2).join(" · ")}</span>
+          <span>
+            {(movie.genres || []).slice(0, 2).join(" / ")}
+          </span>
         </div>
       </div>
     </button>

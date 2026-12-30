@@ -1,8 +1,15 @@
 import { useEffect, useState } from "react";
-import { X, Check, Star, Sparkles, Eye, Clock } from "lucide-react";
-import { GENRE_SLUGS, formatRuntime } from "../constants.js";
+import { X, ExternalLink, Clock, Globe } from "lucide-react";
+import { GENRE_SLUGS, SLUG_TO_COLLECTION, formatRuntime } from "../constants.js";
 
-export function MovieModal({ movie, allMovies, onClose, onSelectGenre, onSelectMovie }) {
+export function MovieModal({
+  movie,
+  allMovies,
+  onClose,
+  onSelectGenre,
+  onSelectCollection,
+  onSelectMovie,
+}) {
   const [imgError, setImgError] = useState(false);
 
   useEffect(() => {
@@ -26,13 +33,14 @@ export function MovieModal({ movie, allMovies, onClose, onSelectGenre, onSelectM
   if (!movie) return null;
 
   const runtimeLabel = formatRuntime(movie.runtime);
+  const displayRating = movie.imdbRating ?? movie.rating ?? null;
   const related = (allMovies || [])
     .filter(
       (m) =>
         m.id !== movie.id &&
         m.genres?.some((g) => movie.genres?.includes(g))
     )
-    .sort((a, b) => (b.rating || 0) - (a.rating || 0))
+    .sort((a, b) => (b.imdbRating || b.rating || 0) - (a.imdbRating || a.rating || 0))
     .slice(0, 3);
 
   return (
@@ -81,8 +89,11 @@ export function MovieModal({ movie, allMovies, onClose, onSelectGenre, onSelectM
 
             <div className="modal-meta">
               <span className="modal-rating">
-                {Number(movie.rating || 0).toFixed(1)} / 10
+                IMDb {displayRating !== null ? Number(displayRating).toFixed(1) : "—"} / 10
               </span>
+              {movie.imdbVotes && (
+                <span>{Number(movie.imdbVotes).toLocaleString()} votes</span>
+              )}
               <span>{movie.year}</span>
               {movie.director && <span>Dir. {movie.director}</span>}
               {runtimeLabel && (
@@ -91,44 +102,25 @@ export function MovieModal({ movie, allMovies, onClose, onSelectGenre, onSelectM
                   {runtimeLabel}
                 </span>
               )}
-              {movie.subgenre && <span>{movie.subgenre}</span>}
             </div>
 
             <div className="modal-flags">
-              <span style={{ display: "inline-flex", alignItems: "center", gap: "0.3rem" }}>
-                {movie.watched ? <Eye size={14} /> : <Check size={14} />}
-                {movie.watched ? "Watched" : "On Watchlist"}
-              </span>
-              {movie.recommended && (
+              {movie.industry && <span>{movie.industry}</span>}
+              {(movie.country || movie.language) && (
                 <span style={{ display: "inline-flex", alignItems: "center", gap: "0.3rem" }}>
-                  <Check size={14} /> Recommended
+                  <Globe size={13} />
+                  {[movie.country, movie.language].filter(Boolean).join(" · ")}
                 </span>
               )}
-              {movie.topPick && (
-                <span
-                  style={{
-                    display: "inline-flex",
-                    alignItems: "center",
-                    gap: "0.3rem",
-                    color: "var(--cinema-red)",
-                    fontWeight: 500,
-                  }}
-                >
-                  <Star size={14} /> Top Pick
+              {movie.recognitionLevel && (
+                <span style={{ textTransform: "capitalize" }}>
+                  {movie.recognitionLevel}
                 </span>
               )}
-              {movie.hiddenGem && (
-                <span style={{ display: "inline-flex", alignItems: "center", gap: "0.3rem" }}>
-                  <Sparkles size={14} /> Hidden Gem
-                </span>
+              {movie.ratingVerifiedAt && (
+                <span>Verified {movie.ratingVerifiedAt}</span>
               )}
             </div>
-
-            {movie.personalRecommendation && (
-              <blockquote className="modal-verdict">
-                &ldquo;{movie.personalRecommendation}&rdquo;
-              </blockquote>
-            )}
 
             {movie.synopsis && (
               <>
@@ -137,10 +129,12 @@ export function MovieModal({ movie, allMovies, onClose, onSelectGenre, onSelectM
               </>
             )}
 
-            {movie.whyTanixRecommends && (
+            {(movie.whyTanixRecommends || movie.personalRecommendation) && (
               <>
-                <h3 className="modal-section-label">Why TANIX recommends it</h3>
-                <p className="modal-body-text">{movie.whyTanixRecommends}</p>
+                <h3 className="modal-section-label">Why watch</h3>
+                <p className="modal-body-text">
+                  {movie.whyTanixRecommends || movie.personalRecommendation}
+                </p>
               </>
             )}
 
@@ -159,6 +153,58 @@ export function MovieModal({ movie, allMovies, onClose, onSelectGenre, onSelectM
                     {genre}
                   </button>
                 ))}
+              </div>
+            )}
+
+            {movie.collections?.length > 0 && (
+              <div className="modal-genre-links" style={{ marginTop: "0.6rem" }}>
+                {movie.collections.map((slug) => {
+                  const col = SLUG_TO_COLLECTION[slug];
+                  if (!col) return null;
+                  return (
+                    <button
+                      key={slug}
+                      type="button"
+                      className="modal-genre-btn"
+                      style={{ borderColor: "rgba(224, 35, 28, 0.45)", color: "var(--ink-ivory)" }}
+                      onClick={() => {
+                        onClose();
+                        onSelectCollection?.(slug);
+                      }}
+                    >
+                      {col.label}
+                    </button>
+                  );
+                })}
+              </div>
+            )}
+
+            {(movie.imdbUrl || movie.tmdbUrl) && (
+              <div style={{ display: "flex", flexWrap: "wrap", gap: "0.75rem", marginTop: "1.5rem" }}>
+                {movie.imdbUrl && (
+                  <a
+                    href={movie.imdbUrl}
+                    target="_blank"
+                    rel="noreferrer"
+                    className="btn-primary"
+                    style={{ padding: "0.55rem 1rem", fontSize: "0.84rem" }}
+                  >
+                    <span>IMDb</span>
+                    <ExternalLink size={14} />
+                  </a>
+                )}
+                {movie.tmdbUrl && (
+                  <a
+                    href={movie.tmdbUrl}
+                    target="_blank"
+                    rel="noreferrer"
+                    className="btn-outline"
+                    style={{ padding: "0.55rem 1rem", fontSize: "0.84rem" }}
+                  >
+                    <span>TMDb</span>
+                    <ExternalLink size={14} />
+                  </a>
+                )}
               </div>
             )}
           </div>
@@ -213,7 +259,7 @@ export function MovieModal({ movie, allMovies, onClose, onSelectGenre, onSelectM
                       marginTop: "0.2rem",
                     }}
                   >
-                    {item.year} · {Number(item.rating || 0).toFixed(1)} / 10
+                    {item.year} · IMDb {Number(item.imdbRating || item.rating || 0).toFixed(1)}
                   </div>
                 </button>
               ))}

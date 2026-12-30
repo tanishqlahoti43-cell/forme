@@ -8,7 +8,7 @@ import { CollectionPage } from "./pages/CollectionPage.jsx";
 import { AboutPage } from "./pages/AboutPage.jsx";
 import { AdminPage } from "./pages/AdminPage.jsx";
 import { fetchMovies } from "./api.js";
-import { SLUG_TO_GENRE } from "./constants.js";
+import { SLUG_TO_GENRE, SLUG_TO_COLLECTION } from "./constants.js";
 
 function normalizePath(pathname) {
   if (!pathname || pathname === "/") return "/";
@@ -52,7 +52,6 @@ export default function App() {
     return () => window.removeEventListener("popstate", onPopState);
   }, []);
 
-  // Subtle GSAP transition on route change
   useEffect(() => {
     const reduced = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
     if (reduced || !mainRef.current) return;
@@ -80,14 +79,20 @@ export default function App() {
     [navigate]
   );
 
-  // Determine current view
+  const handleSelectCollection = useCallback(
+    (slug) => {
+      if (slug) navigate(`/collection/${slug}`);
+    },
+    [navigate]
+  );
+
   let content = null;
   if (loading) {
     content = (
       <div className="charcoal-section" style={{ minHeight: "75vh", padding: "5rem 0" }}>
         <div className="container">
           <p className="editorial-serif" style={{ fontSize: "1.15rem", color: "var(--ink-muted)" }}>
-            Loading archive from local storage...
+            Loading archive...
           </p>
         </div>
       </div>
@@ -117,8 +122,30 @@ export default function App() {
     content = (
       <CollectionPage
         title="All movies"
-        description="The complete catalogue of watched titles, recommendations, and watchlist notes."
+        description={`Complete catalogue of ${movies.length} unique films across Bollywood, Hollywood, and World Cinema — verified IMDb ratings and theatrical posters.`}
         movies={movies}
+        onNavigate={navigate}
+        onSelectMovie={setSelectedMovie}
+      />
+    );
+  } else if (currentPath === "/bollywood") {
+    content = (
+      <CollectionPage
+        title="Bollywood & Indian Cinema"
+        description="Underappreciated gems, modern masterpieces, and cult favourites from Hindi and regional Indian cinema."
+        movies={movies}
+        activeIndustry="Bollywood"
+        onNavigate={navigate}
+        onSelectMovie={setSelectedMovie}
+      />
+    );
+  } else if (currentPath === "/hollywood") {
+    content = (
+      <CollectionPage
+        title="Hollywood"
+        description="Overlooked thrillers, indie dramas, cult action, and iconic landmarks of English-language cinema."
+        movies={movies}
+        activeIndustry="Hollywood"
         onNavigate={navigate}
         onSelectMovie={setSelectedMovie}
       />
@@ -137,7 +164,7 @@ export default function App() {
     content = (
       <CollectionPage
         title="Recommendations"
-        description="Films I actively pass along to friends when they ask what to watch tonight."
+        description="Films actively curated and recommended by TANIX."
         movies={movies.filter((m) => m.recommended)}
         onNavigate={navigate}
         onSelectMovie={setSelectedMovie}
@@ -147,7 +174,7 @@ export default function App() {
     content = (
       <CollectionPage
         title="Hidden gems"
-        description="Underseen or quieter titles that rarely show up in mainstream feeds."
+        description="Overlooked, cult, and modern underseen films across Bollywood, Hollywood, and World Cinema."
         movies={movies.filter((m) => m.hiddenGem)}
         onNavigate={navigate}
         onSelectMovie={setSelectedMovie}
@@ -157,12 +184,37 @@ export default function App() {
     content = (
       <CollectionPage
         title="My top picks"
-        description="The cornerstones of the archive—films I return to and defend loudly."
+        description="Highest-rated cornerstones and all-time classics from the archive."
         movies={movies.filter((m) => m.topPick)}
         onNavigate={navigate}
         onSelectMovie={setSelectedMovie}
       />
     );
+  } else if (currentPath.startsWith("/collection/")) {
+    const slug = currentPath.replace("/collection/", "");
+    const col = SLUG_TO_COLLECTION[slug];
+    if (col) {
+      content = (
+        <CollectionPage
+          title={col.label}
+          description={col.description}
+          movies={movies}
+          activeCollection={col.slug}
+          onNavigate={navigate}
+          onSelectMovie={setSelectedMovie}
+        />
+      );
+    } else {
+      content = (
+        <CollectionPage
+          title="All movies"
+          description="Collection not found—showing the full archive."
+          movies={movies}
+          onNavigate={navigate}
+          onSelectMovie={setSelectedMovie}
+        />
+      );
+    }
   } else if (currentPath.startsWith("/genre/")) {
     const slug = currentPath.replace("/genre/", "");
     const genreName = SLUG_TO_GENRE[slug];
@@ -217,6 +269,7 @@ export default function App() {
         allMovies={movies}
         onClose={() => setSelectedMovie(null)}
         onSelectGenre={handleSelectGenre}
+        onSelectCollection={handleSelectCollection}
         onSelectMovie={setSelectedMovie}
       />
     </div>
