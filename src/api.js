@@ -88,3 +88,29 @@ export async function deleteMovie(id) {
     method: "DELETE",
   });
 }
+
+export async function setWatched(id, watched) {
+  try {
+    const data = await request(`/api/movies/${encodeURIComponent(id)}/watched`, {
+      method: "PUT",
+      body: JSON.stringify({ watched }),
+    });
+    return data.movie;
+  } catch (err) {
+    if (err.status === 404 || err.status === 405 || err.name === "TypeError") {
+      const localKey = "tanix-watched";
+      let stored = [];
+      try {
+        stored = JSON.parse(localStorage.getItem(localKey) || "[]");
+      } catch {
+        stored = [];
+      }
+      const next = watched
+        ? [...new Set([...stored, id])]
+        : stored.filter((item) => item !== id);
+      localStorage.setItem(localKey, JSON.stringify(next));
+      return { id, watched };
+    }
+    throw err;
+  }
+}

@@ -1,18 +1,20 @@
 import { useState } from "react";
+import { Check } from "lucide-react";
 
-export function MovieCard({ movie, onSelect }) {
+export function MovieCard({ movie, onSelect, onToggleWatched }) {
   const [imgError, setImgError] = useState(false);
   const showFallback = !movie.posterUrl || imgError;
   const displayRating = movie.imdbRating ?? movie.rating ?? 0;
 
   return (
-    <button
-      type="button"
-      className="movie-card gsap-poster-card"
-      onClick={() => onSelect(movie)}
-      aria-label={`Open details for ${movie.title} (${movie.year})`}
-    >
-      <div className="movie-poster-frame">
+    <article className="movie-card gsap-poster-card">
+      <button
+        type="button"
+        className="movie-open-button"
+        onClick={() => onSelect(movie)}
+        aria-label={`Open details for ${movie.title} (${movie.year})`}
+      >
+        <div className="movie-poster-frame">
         {showFallback ? (
           <div className="poster-fallback">
             <span className="poster-fallback-year">{movie.year}</span>
@@ -29,9 +31,26 @@ export function MovieCard({ movie, onSelect }) {
             onError={() => setImgError(true)}
           />
         )}
-      </div>
+        </div>
+      </button>
 
-      <div className="movie-card-info">
+      <button
+        type="button"
+        className={`watched-toggle${movie.watched ? " is-watched" : ""}`}
+        onClick={() => onToggleWatched?.(movie)}
+        aria-pressed={Boolean(movie.watched)}
+        aria-label={movie.watched ? `Mark ${movie.title} as unwatched` : `Mark ${movie.title} as watched`}
+      >
+        <Check size={14} strokeWidth={2.4} />
+        <span>{movie.watched ? "Watched" : "Mark watched"}</span>
+      </button>
+
+      <button
+        type="button"
+        className="movie-card-info"
+        onClick={() => onSelect(movie)}
+        aria-label={`Open details for ${movie.title}`}
+      >
         <div className="movie-card-head">
           <h3 className="movie-card-title">{movie.title}</h3>
           <span className="movie-card-rating">
@@ -50,7 +69,7 @@ export function MovieCard({ movie, onSelect }) {
             {(movie.genres || []).slice(0, 2).join(" / ")}
           </span>
         </div>
-      </div>
-    </button>
+      </button>
+    </article>
   );
 }

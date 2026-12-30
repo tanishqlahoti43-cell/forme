@@ -624,6 +624,45 @@ button {
   cursor: pointer;
 }
 
+.movie-open-button {
+  width: 100%;
+  padding: 0;
+  border: 0;
+  background: transparent;
+  text-align: left;
+}
+
+.movie-card-info {
+  width: 100%;
+  border: 0;
+  background: transparent;
+  padding: 0.85rem 0 0;
+  text-align: left;
+  color: inherit;
+}
+
+.watched-toggle {
+  width: fit-content;
+  min-height: 36px;
+  margin-top: 0.65rem;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.4rem;
+  padding: 0.45rem 0.65rem;
+  border: 1px solid var(--rule-dark-strong);
+  background: rgba(5, 7, 10, 0.78);
+  color: var(--ink-muted);
+  font-size: 0.78rem;
+  font-weight: 600;
+}
+
+.watched-toggle.is-watched {
+  border-color: rgba(223, 231, 224, 0.5);
+  background: var(--ink-ivory);
+  color: var(--bg-charcoal);
+}
+
 .movie-poster-frame {
   position: relative;
   width: 100%;
@@ -1316,9 +1355,61 @@ button {
   .brand-mark-sub {
     display: none;
   }
+  .header-inner {
+    gap: 0.6rem;
+  }
+  .admin-nav-btn {
+    width: 38px;
+    height: 38px;
+    justify-content: center;
+    padding: 0;
+  }
+  .admin-nav-btn span {
+    display: none;
+  }
   .movie-grid,
   .movie-grid-3 {
     grid-template-columns: 1fr;
+  }
+  .filter-toolbar {
+    align-items: stretch;
+  }
+  .filter-controls,
+  .filter-controls > * {
+    width: 100%;
+  }
+  .genre-strip {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+  .genre-chip {
+    min-height: 40px;
+    text-align: center;
+  }
+  .modal-backdrop {
+    align-items: flex-start;
+    padding: 0;
+  }
+  .modal-sheet {
+    min-height: 100dvh;
+    max-height: none;
+    border: 0;
+    padding: 4.25rem 1.1rem 2rem;
+  }
+  .modal-close {
+    position: fixed;
+    z-index: 4;
+    top: 0.75rem;
+    right: 0.75rem;
+  }
+  .modal-poster {
+    max-width: 220px;
+  }
+  .modal-title {
+    padding-right: 0;
+  }
+  .modal-watched-toggle {
+    width: 100%;
   }
   .archive-metrics {
     grid-template-columns: 1fr 1fr;

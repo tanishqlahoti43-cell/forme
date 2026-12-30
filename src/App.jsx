@@ -8,6 +8,7 @@ import { CollectionPage } from "./pages/CollectionPage.jsx";
 import { AboutPage } from "./pages/AboutPage.jsx";
 import { AdminPage } from "./pages/AdminPage.jsx";
 import { fetchMovies } from "./api.js";
+import { setWatched } from "./api.js";
 import { SLUG_TO_GENRE, SLUG_TO_COLLECTION } from "./constants.js";
 
 function normalizePath(pathname) {
@@ -23,13 +24,48 @@ export default function App() {
   const [loading, setLoading] = useState(true);
   const [loadError, setLoadError] = useState("");
   const [selectedMovie, setSelectedMovie] = useState(null);
+  const handleToggleWatched = useCallback(async (movie) => {
+    const nextWatched = !movie.watched;
+    setMovies((current) =>
+      current.map((item) =>
+        item.id === movie.id ? { ...item, watched: nextWatched } : item
+      )
+    );
+    setSelectedMovie((current) =>
+      current?.id === movie.id ? { ...current, watched: nextWatched } : current
+    );
+    try {
+      await setWatched(movie.id, nextWatched);
+    } catch (err) {
+      setMovies((current) =>
+        current.map((item) =>
+          item.id === movie.id ? { ...item, watched: Boolean(movie.watched) } : item
+        )
+      );
+      setSelectedMovie((current) =>
+        current?.id === movie.id ? { ...current, watched: Boolean(movie.watched) } : current
+      );
+    }
+  }, []);
   const mainRef = useRef(null);
 
   const loadMovies = useCallback(async () => {
     try {
       setLoadError("");
       const data = await fetchMovies();
-      setMovies(data);
+      let watchedIds = [];
+      try {
+        watchedIds = JSON.parse(localStorage.getItem("tanix-watched") || "[]");
+      } catch {
+        watchedIds = [];
+      }
+      setMovies(
+        data.map((movie) =>
+          watchedIds.includes(movie.id)
+            ? { ...movie, watched: true }
+            : movie
+        )
+      );
     } catch (err) {
       setLoadError(
         err.message ||
@@ -116,6 +152,7 @@ export default function App() {
         movies={movies}
         onNavigate={navigate}
         onSelectMovie={setSelectedMovie}
+        onToggleWatched={handleToggleWatched}
       />
     );
   } else if (currentPath === "/movies") {
@@ -126,6 +163,7 @@ export default function App() {
         movies={movies}
         onNavigate={navigate}
         onSelectMovie={setSelectedMovie}
+        onToggleWatched={handleToggleWatched}
       />
     );
   } else if (currentPath === "/bollywood") {
@@ -137,6 +175,7 @@ export default function App() {
         activeIndustry="Bollywood"
         onNavigate={navigate}
         onSelectMovie={setSelectedMovie}
+        onToggleWatched={handleToggleWatched}
       />
     );
   } else if (currentPath === "/hollywood") {
@@ -148,6 +187,7 @@ export default function App() {
         activeIndustry="Hollywood"
         onNavigate={navigate}
         onSelectMovie={setSelectedMovie}
+        onToggleWatched={handleToggleWatched}
       />
     );
   } else if (currentPath === "/watched") {
@@ -158,6 +198,7 @@ export default function App() {
         movies={movies.filter((m) => m.watched)}
         onNavigate={navigate}
         onSelectMovie={setSelectedMovie}
+        onToggleWatched={handleToggleWatched}
       />
     );
   } else if (currentPath === "/recommendations") {
@@ -168,6 +209,7 @@ export default function App() {
         movies={movies.filter((m) => m.recommended)}
         onNavigate={navigate}
         onSelectMovie={setSelectedMovie}
+        onToggleWatched={handleToggleWatched}
       />
     );
   } else if (currentPath === "/hidden-gems") {
@@ -178,6 +220,7 @@ export default function App() {
         movies={movies.filter((m) => m.hiddenGem)}
         onNavigate={navigate}
         onSelectMovie={setSelectedMovie}
+        onToggleWatched={handleToggleWatched}
       />
     );
   } else if (currentPath === "/top-picks") {
@@ -188,6 +231,7 @@ export default function App() {
         movies={movies.filter((m) => m.topPick)}
         onNavigate={navigate}
         onSelectMovie={setSelectedMovie}
+        onToggleWatched={handleToggleWatched}
       />
     );
   } else if (currentPath.startsWith("/collection/")) {
@@ -202,6 +246,7 @@ export default function App() {
           activeCollection={col.slug}
           onNavigate={navigate}
           onSelectMovie={setSelectedMovie}
+          onToggleWatched={handleToggleWatched}
         />
       );
     } else {
@@ -212,6 +257,7 @@ export default function App() {
           movies={movies}
           onNavigate={navigate}
           onSelectMovie={setSelectedMovie}
+          onToggleWatched={handleToggleWatched}
         />
       );
     }
@@ -227,6 +273,7 @@ export default function App() {
           activeGenre={genreName}
           onNavigate={navigate}
           onSelectMovie={setSelectedMovie}
+          onToggleWatched={handleToggleWatched}
         />
       );
     } else {
@@ -237,6 +284,7 @@ export default function App() {
           movies={movies}
           onNavigate={navigate}
           onSelectMovie={setSelectedMovie}
+          onToggleWatched={handleToggleWatched}
         />
       );
     }
@@ -250,6 +298,7 @@ export default function App() {
         movies={movies}
         onNavigate={navigate}
         onSelectMovie={setSelectedMovie}
+        onToggleWatched={handleToggleWatched}
       />
     );
   }
@@ -271,6 +320,8 @@ export default function App() {
         onSelectGenre={handleSelectGenre}
         onSelectCollection={handleSelectCollection}
         onSelectMovie={setSelectedMovie}
+        onToggleWatched={handleToggleWatched}
+        onToggleWatched={handleToggleWatched}
       />
     </div>
   );

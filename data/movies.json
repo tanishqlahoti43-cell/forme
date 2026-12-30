@@ -1,44 +1,5 @@
 [
   {
-    "id": "interstellar-2014",
-    "title": "Interstellar",
-    "year": 2014,
-    "industry": "Hollywood",
-    "language": "English",
-    "country": "United States",
-    "director": "",
-    "genres": [
-      "Science Fiction",
-      "Adventure",
-      "Drama"
-    ],
-    "collections": [
-      "popular-masterpieces"
-    ],
-    "recognitionLevel": "mainstream masterpiece",
-    "imdbId": "tt0816692",
-    "imdbRating": 8.7,
-    "imdbVotes": 2654052,
-    "rating": 8.7,
-    "ratingSource": "IMDb",
-    "ratingVerifiedAt": "2026-12-30",
-    "posterUrl": "https://m.media-amazon.com/images/M/MV5BYzdjMDAxZGItMjI2My00ODA1LTlkNzItOWFjMDU5ZDJlYWY3XkEyXkFqcGc@._V1_SX600.jpg",
-    "posterSource": "IMDb",
-    "imdbUrl": "https://www.imdb.com/title/tt0816692/",
-    "tmdbUrl": "https://www.themoviedb.org/movie/157336",
-    "synopsis": "A team of explorers travels through a wormhole to secure humanity's future across the stars.",
-    "personalRecommendation": "A cornerstone of modern cinema that earns its reputation on every rewatch.",
-    "whyTanixRecommends": "A cornerstone of modern cinema that earns its reputation on every rewatch.",
-    "watched": false,
-    "recommended": true,
-    "hiddenGem": false,
-    "topPick": true,
-    "featured": true,
-    "needsReview": false,
-    "createdAt": "2026-12-30T05:42:31.279Z",
-    "updatedAt": "2026-12-30T05:42:31.279Z"
-  },
-  {
     "id": "tumbbad-2018",
     "title": "Tumbbad",
     "year": 2018,
@@ -49,7 +10,8 @@
     "genres": [
       "Horror",
       "Fantasy",
-      "Crime & Mystery"
+      "Crime & Mystery",
+      "Hidden Gems"
     ],
     "collections": [
       "underrated-gems",
@@ -76,7 +38,7 @@
     "featured": true,
     "needsReview": false,
     "createdAt": "2026-12-30T05:42:31.279Z",
-    "updatedAt": "2026-12-30T05:42:31.279Z"
+    "updatedAt": "2026-12-30T06:01:38.113Z"
   },
   {
     "id": "in-the-mood-for-love-2000",
@@ -91,7 +53,6 @@
       "Drama"
     ],
     "collections": [
-      "underrated-gems",
       "cult-classics",
       "arthouse-cinema",
       "world-cinema",
@@ -109,47 +70,6 @@
     "imdbUrl": "https://www.imdb.com/title/tt0118694/",
     "tmdbUrl": "https://www.themoviedb.org/movie/843",
     "synopsis": "Two neighbours discover that their spouses are having an affair and develop a restrained emotional connection.",
-    "personalRecommendation": "Distinctive filmmaking with lingering atmosphere, visual craft, and a voice you rarely encounter in mainstream releases.",
-    "whyTanixRecommends": "Distinctive filmmaking with lingering atmosphere, visual craft, and a voice you rarely encounter in mainstream releases.",
-    "watched": false,
-    "recommended": true,
-    "hiddenGem": true,
-    "topPick": true,
-    "featured": true,
-    "needsReview": false,
-    "createdAt": "2026-12-30T05:42:31.279Z",
-    "updatedAt": "2026-12-30T05:42:31.279Z"
-  },
-  {
-    "id": "chungking-express-1994",
-    "title": "Chungking Express",
-    "year": 1994,
-    "industry": "World Cinema",
-    "language": "Cantonese",
-    "country": "Hong Kong",
-    "director": "Wong Kar-wai",
-    "genres": [
-      "Romance",
-      "Drama"
-    ],
-    "collections": [
-      "cult-classics",
-      "arthouse-cinema",
-      "world-cinema",
-      "all-time-classics"
-    ],
-    "recognitionLevel": "cult classic",
-    "imdbId": "tt0109424",
-    "imdbRating": 7.9,
-    "imdbVotes": 116006,
-    "rating": 7.9,
-    "ratingSource": "IMDb",
-    "ratingVerifiedAt": "2026-12-30",
-    "posterUrl": "https://m.media-amazon.com/images/M/MV5BNDQ4ZmYxODctZDVlZC00OTcxLWJjOGItZjRlMzk4MDA1Yjg1XkEyXkFqcGc@._V1_SX600.jpg",
-    "posterSource": "IMDb",
-    "imdbUrl": "https://www.imdb.com/title/tt0109424/",
-    "tmdbUrl": "https://www.themoviedb.org/movie/11104",
-    "synopsis": "Two separate stories of lonely Hong Kong police officers exploring love, chance encounters and urban isolation.",
     "personalRecommendation": "Distinctive filmmaking with lingering atmosphere, visual craft, and a voice you rarely encounter in mainstream releases.",
     "whyTanixRecommends": "Distinctive filmmaking with lingering atmosphere, visual craft, and a voice you rarely encounter in mainstream releases.",
     "watched": false,
@@ -172,7 +92,8 @@
     "genres": [
       "Fantasy",
       "Adventure",
-      "Drama"
+      "Drama",
+      "Hidden Gems"
     ],
     "collections": [
       "underrated-gems",
@@ -203,401 +124,45 @@
     "updatedAt": "2026-12-30T05:42:31.279Z"
   },
   {
-    "id": "the-shawshank-redemption-1994",
-    "title": "The Shawshank Redemption",
-    "year": 1994,
-    "industry": "Hollywood",
-    "language": "English",
-    "country": "United States",
-    "director": "Frank Darabont",
+    "id": "kumbalangi-nights-2019",
+    "title": "Kumbalangi Nights",
+    "year": 2019,
+    "industry": "Bollywood",
+    "language": "Malayalam",
+    "country": "India",
+    "director": "Madhu C. Narayanan",
     "genres": [
       "Drama",
-      "Crime & Mystery"
-    ],
-    "collections": [
-      "popular-masterpieces",
-      "all-time-classics"
-    ],
-    "recognitionLevel": "mainstream masterpiece",
-    "imdbId": "tt0111161",
-    "imdbRating": 9.3,
-    "imdbVotes": 3280025,
-    "rating": 9.3,
-    "ratingSource": "IMDb",
-    "ratingVerifiedAt": "2026-12-30",
-    "posterUrl": "https://m.media-amazon.com/images/M/MV5BMDAyY2FhYjctNDc5OS00MDNlLThiMGUtY2UxYWVkNGY2ZjljXkEyXkFqcGc@._V1_SX600.jpg",
-    "posterSource": "IMDb",
-    "imdbUrl": "https://www.imdb.com/title/tt0111161/",
-    "tmdbUrl": "https://www.themoviedb.org/movie/278",
-    "synopsis": "Over decades behind bars, a wrongly convicted banker builds hope and an enduring friendship.",
-    "personalRecommendation": "A cornerstone of modern cinema that earns its reputation on every rewatch.",
-    "whyTanixRecommends": "A cornerstone of modern cinema that earns its reputation on every rewatch.",
-    "watched": false,
-    "recommended": true,
-    "hiddenGem": false,
-    "topPick": true,
-    "featured": false,
-    "needsReview": false,
-    "createdAt": "2026-12-30T05:42:31.279Z",
-    "updatedAt": "2026-12-30T05:42:31.279Z"
-  },
-  {
-    "id": "the-godfather-1972",
-    "title": "The Godfather",
-    "year": 1972,
-    "industry": "Hollywood",
-    "language": "English",
-    "country": "United States",
-    "director": "Francis Ford Coppola",
-    "genres": [
-      "Crime & Mystery",
-      "Drama"
-    ],
-    "collections": [
-      "popular-masterpieces",
-      "all-time-classics"
-    ],
-    "recognitionLevel": "mainstream masterpiece",
-    "imdbId": "tt0068646",
-    "imdbRating": 9.2,
-    "imdbVotes": 2281971,
-    "rating": 9.2,
-    "ratingSource": "IMDb",
-    "ratingVerifiedAt": "2026-12-30",
-    "posterUrl": "https://m.media-amazon.com/images/M/MV5BNGEwYjgwOGQtYjg5ZS00Njc1LTk2ZGEtM2QwZWQ2NjdhZTE5XkEyXkFqcGc@._V1_SX600.jpg",
-    "posterSource": "IMDb",
-    "imdbUrl": "https://www.imdb.com/title/tt0068646/",
-    "tmdbUrl": "https://www.themoviedb.org/movie/238",
-    "synopsis": "The reluctant youngest son of a mafia patriarch is drawn into the family's criminal empire.",
-    "personalRecommendation": "A cornerstone of modern cinema that earns its reputation on every rewatch.",
-    "whyTanixRecommends": "A cornerstone of modern cinema that earns its reputation on every rewatch.",
-    "watched": false,
-    "recommended": true,
-    "hiddenGem": false,
-    "topPick": true,
-    "featured": false,
-    "needsReview": false,
-    "createdAt": "2026-12-30T05:42:31.279Z",
-    "updatedAt": "2026-12-30T05:42:31.279Z"
-  },
-  {
-    "id": "the-dark-knight-2008",
-    "title": "The Dark Knight",
-    "year": 2008,
-    "industry": "Hollywood",
-    "language": "English",
-    "country": "United States",
-    "director": "",
-    "genres": [
-      "Action",
-      "Crime & Mystery",
-      "Thriller"
-    ],
-    "collections": [
-      "popular-masterpieces"
-    ],
-    "recognitionLevel": "mainstream masterpiece",
-    "imdbId": "tt0468569",
-    "imdbRating": 9.1,
-    "imdbVotes": 3266452,
-    "rating": 9.1,
-    "ratingSource": "IMDb",
-    "ratingVerifiedAt": "2026-12-30",
-    "posterUrl": "https://m.media-amazon.com/images/M/MV5BMTMxNTMwODM0NF5BMl5BanBnXkFtZTcwODAyMTk2Mw@@._V1_SX600.jpg",
-    "posterSource": "IMDb",
-    "imdbUrl": "https://www.imdb.com/title/tt0468569/",
-    "tmdbUrl": "https://www.themoviedb.org/movie/155",
-    "synopsis": "Batman faces a chaotic mastermind who tests the moral limits of Gotham City.",
-    "personalRecommendation": "A cornerstone of modern cinema that earns its reputation on every rewatch.",
-    "whyTanixRecommends": "A cornerstone of modern cinema that earns its reputation on every rewatch.",
-    "watched": false,
-    "recommended": true,
-    "hiddenGem": false,
-    "topPick": true,
-    "featured": false,
-    "needsReview": false,
-    "createdAt": "2026-12-30T05:42:31.279Z",
-    "updatedAt": "2026-12-30T05:42:31.279Z"
-  },
-  {
-    "id": "pulp-fiction-1994",
-    "title": "Pulp Fiction",
-    "year": 1994,
-    "industry": "Hollywood",
-    "language": "English",
-    "country": "United States",
-    "director": "Quentin Tarantino",
-    "genres": [
-      "Crime & Mystery",
-      "Drama",
-      "Comedy"
-    ],
-    "collections": [
-      "popular-masterpieces",
-      "all-time-classics",
-      "cult-classics"
-    ],
-    "recognitionLevel": "mainstream masterpiece",
-    "imdbId": "tt0110912",
-    "imdbRating": 8.8,
-    "imdbVotes": 2492782,
-    "rating": 8.8,
-    "ratingSource": "IMDb",
-    "ratingVerifiedAt": "2026-12-30",
-    "posterUrl": "https://m.media-amazon.com/images/M/MV5BYTViYTE3ZGQtNDBlMC00ZTAyLTkyODMtZGRiZDg0MjA2YThkXkEyXkFqcGc@._V1_SX600.jpg",
-    "posterSource": "IMDb",
-    "imdbUrl": "https://www.imdb.com/title/tt0110912/",
-    "tmdbUrl": "https://www.themoviedb.org/movie/680",
-    "synopsis": "Interlocking stories of Los Angeles criminals collide in sharp dialogue and dark humour.",
-    "personalRecommendation": "A cornerstone of modern cinema that earns its reputation on every rewatch.",
-    "whyTanixRecommends": "A cornerstone of modern cinema that earns its reputation on every rewatch.",
-    "watched": false,
-    "recommended": true,
-    "hiddenGem": false,
-    "topPick": true,
-    "featured": false,
-    "needsReview": false,
-    "createdAt": "2026-12-30T05:42:31.279Z",
-    "updatedAt": "2026-12-30T05:42:31.279Z"
-  },
-  {
-    "id": "fight-club-1999",
-    "title": "Fight Club",
-    "year": 1999,
-    "industry": "Hollywood",
-    "language": "English",
-    "country": "United States",
-    "director": "David Fincher",
-    "genres": [
-      "Drama",
-      "Thriller"
-    ],
-    "collections": [
-      "popular-masterpieces",
-      "cult-classics",
-      "mind-bending",
-      "psychological-cinema"
-    ],
-    "recognitionLevel": "mainstream masterpiece",
-    "imdbId": "tt0137523",
-    "imdbRating": 8.8,
-    "imdbVotes": 2698062,
-    "rating": 8.8,
-    "ratingSource": "IMDb",
-    "ratingVerifiedAt": "2026-12-30",
-    "posterUrl": "https://m.media-amazon.com/images/M/MV5BOTgyOGQ1NDItNGU3Ny00MjU3LTg2YWEtNmEyYjBiMjI1Y2M5XkEyXkFqcGc@._V1_SX600.jpg",
-    "posterSource": "IMDb",
-    "imdbUrl": "https://www.imdb.com/title/tt0137523/",
-    "tmdbUrl": "https://www.themoviedb.org/movie/550",
-    "synopsis": "An insomniac office worker forms an underground club that spirals far beyond control.",
-    "personalRecommendation": "A cornerstone of modern cinema that earns its reputation on every rewatch.",
-    "whyTanixRecommends": "A cornerstone of modern cinema that earns its reputation on every rewatch.",
-    "watched": false,
-    "recommended": true,
-    "hiddenGem": false,
-    "topPick": true,
-    "featured": false,
-    "needsReview": false,
-    "createdAt": "2026-12-30T05:42:31.279Z",
-    "updatedAt": "2026-12-30T05:42:31.279Z"
-  },
-  {
-    "id": "forrest-gump-1994",
-    "title": "Forrest Gump",
-    "year": 1994,
-    "industry": "Hollywood",
-    "language": "English",
-    "country": "United States",
-    "director": "Robert Zemeckis",
-    "genres": [
-      "Drama",
+      "Comedy",
       "Romance",
-      "Comedy"
+      "Hidden Gems"
     ],
     "collections": [
-      "popular-masterpieces",
-      "all-time-classics"
+      "underrated-gems",
+      "modern-hidden-gems"
     ],
-    "recognitionLevel": "mainstream masterpiece",
-    "imdbId": "tt0109830",
-    "imdbRating": 8.8,
-    "imdbVotes": 2563851,
-    "rating": 8.8,
+    "recognitionLevel": "underappreciated",
+    "imdbId": "tt8413338",
+    "imdbRating": 8.5,
+    "imdbVotes": 22772,
+    "rating": 8.5,
     "ratingSource": "IMDb",
     "ratingVerifiedAt": "2026-12-30",
-    "posterUrl": "https://m.media-amazon.com/images/M/MV5BNDYwNzVjMTItZmU5YS00YjQ5LTljYjgtMjY2NDVmYWMyNWFmXkEyXkFqcGc@._V1_SX600.jpg",
+    "posterUrl": "https://m.media-amazon.com/images/M/MV5BYzgyNDM2ZjUtYTY4NS00NTY3LTgxODktZDNhYWI1Zjk0NmQ1XkEyXkFqcGc@._V1_SX600.jpg",
     "posterSource": "IMDb",
-    "imdbUrl": "https://www.imdb.com/title/tt0109830/",
-    "tmdbUrl": "https://www.themoviedb.org/movie/13",
-    "synopsis": "A kind-hearted man drifts through decades of American history while chasing a lifelong love.",
-    "personalRecommendation": "A cornerstone of modern cinema that earns its reputation on every rewatch.",
-    "whyTanixRecommends": "A cornerstone of modern cinema that earns its reputation on every rewatch.",
+    "imdbUrl": "https://www.imdb.com/title/tt8413338/",
+    "tmdbUrl": "https://www.themoviedb.org/movie/575351",
+    "synopsis": "Four dysfunctional brothers in a coastal village gradually learn the meaning of family.",
+    "personalRecommendation": "Selected specifically as an overlooked, rewarding modern gem worth discovering.",
+    "whyTanixRecommends": "Selected specifically as an overlooked, rewarding modern gem worth discovering.",
     "watched": false,
     "recommended": true,
-    "hiddenGem": false,
+    "hiddenGem": true,
     "topPick": true,
     "featured": false,
     "needsReview": false,
-    "createdAt": "2026-12-30T05:42:31.279Z",
-    "updatedAt": "2026-12-30T05:42:31.279Z"
-  },
-  {
-    "id": "inception-2010",
-    "title": "Inception",
-    "year": 2010,
-    "industry": "Hollywood",
-    "language": "English",
-    "country": "United States",
-    "director": "",
-    "genres": [
-      "Science Fiction",
-      "Action",
-      "Thriller"
-    ],
-    "collections": [
-      "popular-masterpieces",
-      "mind-bending"
-    ],
-    "recognitionLevel": "mainstream masterpiece",
-    "imdbId": "tt1375666",
-    "imdbRating": 8.8,
-    "imdbVotes": 2903958,
-    "rating": 8.8,
-    "ratingSource": "IMDb",
-    "ratingVerifiedAt": "2026-12-30",
-    "posterUrl": "https://m.media-amazon.com/images/M/MV5BMjAxMzY3NjcxNF5BMl5BanBnXkFtZTcwNTI5OTM0Mw@@._V1_SX600.jpg",
-    "posterSource": "IMDb",
-    "imdbUrl": "https://www.imdb.com/title/tt1375666/",
-    "tmdbUrl": "https://www.themoviedb.org/movie/27205",
-    "synopsis": "A thief who infiltrates dreams is hired to plant an idea deep inside a target's mind.",
-    "personalRecommendation": "A cornerstone of modern cinema that earns its reputation on every rewatch.",
-    "whyTanixRecommends": "A cornerstone of modern cinema that earns its reputation on every rewatch.",
-    "watched": false,
-    "recommended": true,
-    "hiddenGem": false,
-    "topPick": true,
-    "featured": false,
-    "needsReview": false,
-    "createdAt": "2026-12-30T05:42:31.279Z",
-    "updatedAt": "2026-12-30T05:42:31.279Z"
-  },
-  {
-    "id": "goodfellas-1990",
-    "title": "Goodfellas",
-    "year": 1990,
-    "industry": "Hollywood",
-    "language": "English",
-    "country": "United States",
-    "director": "Martin Scorsese",
-    "genres": [
-      "Crime & Mystery",
-      "Drama"
-    ],
-    "collections": [
-      "popular-masterpieces",
-      "all-time-classics"
-    ],
-    "recognitionLevel": "mainstream masterpiece",
-    "imdbId": "tt0099685",
-    "imdbRating": 8.7,
-    "imdbVotes": 1430173,
-    "rating": 8.7,
-    "ratingSource": "IMDb",
-    "ratingVerifiedAt": "2026-12-30",
-    "posterUrl": "https://m.media-amazon.com/images/M/MV5BN2E5NzI2ZGMtY2VjNi00YTRjLWI1MDUtZGY5OWU1MWJjZjRjXkEyXkFqcGc@._V1_SX600.jpg",
-    "posterSource": "IMDb",
-    "imdbUrl": "https://www.imdb.com/title/tt0099685/",
-    "tmdbUrl": "https://www.themoviedb.org/movie/769",
-    "synopsis": "A young man rises through the ranks of the New York mob and witnesses its glittering collapse.",
-    "personalRecommendation": "A cornerstone of modern cinema that earns its reputation on every rewatch.",
-    "whyTanixRecommends": "A cornerstone of modern cinema that earns its reputation on every rewatch.",
-    "watched": false,
-    "recommended": true,
-    "hiddenGem": false,
-    "topPick": true,
-    "featured": false,
-    "needsReview": false,
-    "createdAt": "2026-12-30T05:42:31.279Z",
-    "updatedAt": "2026-12-30T05:42:31.279Z"
-  },
-  {
-    "id": "the-matrix-1999",
-    "title": "The Matrix",
-    "year": 1999,
-    "industry": "Hollywood",
-    "language": "English",
-    "country": "United States",
-    "director": "Lilly Wachowski, Lana Wachowski",
-    "genres": [
-      "Science Fiction",
-      "Action"
-    ],
-    "collections": [
-      "popular-masterpieces",
-      "all-time-classics",
-      "mind-bending"
-    ],
-    "recognitionLevel": "mainstream masterpiece",
-    "imdbId": "tt0133093",
-    "imdbRating": 8.7,
-    "imdbVotes": 2303954,
-    "rating": 8.7,
-    "ratingSource": "IMDb",
-    "ratingVerifiedAt": "2026-12-30",
-    "posterUrl": "https://m.media-amazon.com/images/M/MV5BN2NmN2VhMTQtMDNiOS00NDlhLTliMjgtODE2ZTY0ODQyNDRhXkEyXkFqcGc@._V1_SX600.jpg",
-    "posterSource": "IMDb",
-    "imdbUrl": "https://www.imdb.com/title/tt0133093/",
-    "tmdbUrl": "https://www.themoviedb.org/movie/603",
-    "synopsis": "A computer hacker discovers reality is a simulation and joins a rebellion to free humanity.",
-    "personalRecommendation": "A cornerstone of modern cinema that earns its reputation on every rewatch.",
-    "whyTanixRecommends": "A cornerstone of modern cinema that earns its reputation on every rewatch.",
-    "watched": false,
-    "recommended": true,
-    "hiddenGem": false,
-    "topPick": true,
-    "featured": false,
-    "needsReview": false,
-    "createdAt": "2026-12-30T05:42:31.279Z",
-    "updatedAt": "2026-12-30T05:42:31.279Z"
-  },
-  {
-    "id": "se7en-1995",
-    "title": "Se7en",
-    "year": 1995,
-    "industry": "Hollywood",
-    "language": "English",
-    "country": "United States",
-    "director": "David Fincher",
-    "genres": [
-      "Crime & Mystery",
-      "Thriller"
-    ],
-    "collections": [
-      "popular-masterpieces",
-      "psychological-cinema"
-    ],
-    "recognitionLevel": "mainstream masterpiece",
-    "imdbId": "tt0114369",
-    "imdbRating": 8.6,
-    "imdbVotes": 2089882,
-    "rating": 8.6,
-    "ratingSource": "IMDb",
-    "ratingVerifiedAt": "2026-12-30",
-    "posterUrl": "https://m.media-amazon.com/images/M/MV5BY2IzNzMxZjctZjUxZi00YzAxLTk3ZjMtODFjODdhMDU5NDM1XkEyXkFqcGc@._V1_SX600.jpg",
-    "posterSource": "IMDb",
-    "imdbUrl": "https://www.imdb.com/title/tt0114369/",
-    "tmdbUrl": "https://www.themoviedb.org/movie/807",
-    "synopsis": "Two detectives hunt a methodical killer staging crimes around the seven deadly sins.",
-    "personalRecommendation": "A cornerstone of modern cinema that earns its reputation on every rewatch.",
-    "whyTanixRecommends": "A cornerstone of modern cinema that earns its reputation on every rewatch.",
-    "watched": false,
-    "recommended": true,
-    "hiddenGem": false,
-    "topPick": true,
-    "featured": false,
-    "needsReview": false,
-    "createdAt": "2026-12-30T05:42:31.279Z",
-    "updatedAt": "2026-12-30T05:42:31.279Z"
+    "createdAt": "2026-12-30T05:51:39.721Z",
+    "updatedAt": "2026-12-30T05:51:39.721Z"
   },
   {
     "id": "whiplash-2014",
@@ -679,47 +244,6 @@
     "updatedAt": "2026-12-30T05:42:31.279Z"
   },
   {
-    "id": "cinema-paradiso-1988",
-    "title": "Cinema Paradiso",
-    "year": 1988,
-    "industry": "World Cinema",
-    "language": "Italian",
-    "country": "Italy",
-    "director": "Giuseppe Tornatore",
-    "genres": [
-      "Drama",
-      "Romance"
-    ],
-    "collections": [
-      "cult-classics",
-      "arthouse-cinema",
-      "world-cinema",
-      "all-time-classics"
-    ],
-    "recognitionLevel": "cult classic",
-    "imdbId": "tt0095765",
-    "imdbRating": 8.5,
-    "imdbVotes": 324365,
-    "rating": 8.5,
-    "ratingSource": "IMDb",
-    "ratingVerifiedAt": "2026-12-30",
-    "posterUrl": "https://m.media-amazon.com/images/M/MV5BMTljNzc4YWEtYTZlMS00ODMyLWIwMTAtNWQxY2VkMDEwYTk5XkEyXkFqcGc@._V1_SX600.jpg",
-    "posterSource": "IMDb",
-    "imdbUrl": "https://www.imdb.com/title/tt0095765/",
-    "tmdbUrl": "https://www.themoviedb.org/movie/11216",
-    "synopsis": "A filmmaker remembers his childhood friendship with a cinema projectionist.",
-    "personalRecommendation": "Distinctive filmmaking with lingering atmosphere, visual craft, and a voice you rarely encounter in mainstream releases.",
-    "whyTanixRecommends": "Distinctive filmmaking with lingering atmosphere, visual craft, and a voice you rarely encounter in mainstream releases.",
-    "watched": false,
-    "recommended": true,
-    "hiddenGem": false,
-    "topPick": true,
-    "featured": false,
-    "needsReview": false,
-    "createdAt": "2026-12-30T05:42:31.279Z",
-    "updatedAt": "2026-12-30T05:42:31.279Z"
-  },
-  {
     "id": "black-friday-2004",
     "title": "Black Friday",
     "year": 2004,
@@ -750,161 +274,6 @@
     "synopsis": "A journalist investigates the events surrounding a major criminal conspiracy.",
     "personalRecommendation": "Selected for TANIX's curated Crime & Mystery shelf as an underappreciated, cult, or lesser-discussed entry worth seeking out.",
     "whyTanixRecommends": "Selected for TANIX's curated Crime & Mystery shelf as an underappreciated, cult, or lesser-discussed entry worth seeking out.",
-    "watched": false,
-    "recommended": true,
-    "hiddenGem": true,
-    "topPick": true,
-    "featured": false,
-    "needsReview": false,
-    "createdAt": "2026-12-30T05:42:31.279Z",
-    "updatedAt": "2026-12-30T05:42:31.279Z"
-  },
-  {
-    "id": "3-idiots-2009",
-    "title": "3 Idiots",
-    "year": 2009,
-    "industry": "Bollywood",
-    "language": "Hindi",
-    "country": "India",
-    "director": "Rajkumar Hirani",
-    "genres": [
-      "Comedy",
-      "Drama"
-    ],
-    "collections": [
-      "popular-masterpieces"
-    ],
-    "recognitionLevel": "mainstream masterpiece",
-    "imdbId": "tt1187043",
-    "imdbRating": 8.4,
-    "imdbVotes": 494934,
-    "rating": 8.4,
-    "ratingSource": "IMDb",
-    "ratingVerifiedAt": "2026-12-30",
-    "posterUrl": "https://m.media-amazon.com/images/M/MV5BNzc4ZWQ3NmYtODE0Ny00YTQ4LTlkZWItNTBkMGQ0MmUwMmJlXkEyXkFqcGc@._V1_SX600.jpg",
-    "posterSource": "IMDb",
-    "imdbUrl": "https://www.imdb.com/title/tt1187043/",
-    "tmdbUrl": "https://www.themoviedb.org/movie/20453",
-    "synopsis": "Two friends search for their long-lost college companion who taught them to think differently.",
-    "personalRecommendation": "A cornerstone of Indian cinema that earns its reputation on every rewatch.",
-    "whyTanixRecommends": "A cornerstone of Indian cinema that earns its reputation on every rewatch.",
-    "watched": false,
-    "recommended": true,
-    "hiddenGem": false,
-    "topPick": true,
-    "featured": false,
-    "needsReview": false,
-    "createdAt": "2026-12-30T05:42:31.279Z",
-    "updatedAt": "2026-12-30T05:42:31.279Z"
-  },
-  {
-    "id": "ijaazat-1987",
-    "title": "Ijaazat",
-    "year": 1987,
-    "industry": "Bollywood",
-    "language": "Hindi",
-    "country": "India",
-    "director": "Gulzar",
-    "genres": [
-      "Romance",
-      "Drama"
-    ],
-    "collections": [
-      "underrated-gems",
-      "all-time-classics"
-    ],
-    "recognitionLevel": "underappreciated",
-    "imdbId": "tt0091256",
-    "imdbRating": 8.3,
-    "imdbVotes": 1977,
-    "rating": 8.3,
-    "ratingSource": "IMDb",
-    "ratingVerifiedAt": "2026-12-30",
-    "posterUrl": "https://m.media-amazon.com/images/M/MV5BNDNlMjM4ODItYzE2ZS00OGI1LWJlYWQtZTExZTY1M2JjOGVlXkEyXkFqcGc@._V1_SX600.jpg",
-    "posterSource": "IMDb",
-    "imdbUrl": "https://www.imdb.com/title/tt0091256/",
-    "tmdbUrl": "https://www.themoviedb.org/movie/118133",
-    "synopsis": "A chance reunion forces two former lovers to confront their complicated history.",
-    "personalRecommendation": "Selected for TANIX's curated Romance shelf as an underappreciated, cult, or lesser-discussed entry worth seeking out.",
-    "whyTanixRecommends": "Selected for TANIX's curated Romance shelf as an underappreciated, cult, or lesser-discussed entry worth seeking out.",
-    "watched": false,
-    "recommended": true,
-    "hiddenGem": true,
-    "topPick": true,
-    "featured": false,
-    "needsReview": false,
-    "createdAt": "2026-12-30T05:42:31.279Z",
-    "updatedAt": "2026-12-30T05:42:31.279Z"
-  },
-  {
-    "id": "pyaasa-1957",
-    "title": "Pyaasa",
-    "year": 1957,
-    "industry": "Bollywood",
-    "language": "Hindi",
-    "country": "India",
-    "director": "Guru Dutt",
-    "genres": [
-      "Drama",
-      "Romance"
-    ],
-    "collections": [
-      "popular-masterpieces",
-      "all-time-classics",
-      "arthouse-cinema"
-    ],
-    "recognitionLevel": "mainstream masterpiece",
-    "imdbId": "tt0050870",
-    "imdbRating": 8.3,
-    "imdbVotes": 8575,
-    "rating": 8.3,
-    "ratingSource": "IMDb",
-    "ratingVerifiedAt": "2026-12-30",
-    "posterUrl": "https://m.media-amazon.com/images/M/MV5BNmE5ZGM4M2MtMzE0Zi00MTQ0LTkyNTgtNDc0ZmZhNmJkZGY2XkEyXkFqcGc@._V1_SX600.jpg",
-    "posterSource": "IMDb",
-    "imdbUrl": "https://www.imdb.com/title/tt0050870/",
-    "tmdbUrl": "https://www.themoviedb.org/movie/41053",
-    "synopsis": "A struggling poet searches for dignity and genuine love in a materialistic world.",
-    "personalRecommendation": "A cornerstone of Indian cinema that earns its reputation on every rewatch.",
-    "whyTanixRecommends": "A cornerstone of Indian cinema that earns its reputation on every rewatch.",
-    "watched": false,
-    "recommended": true,
-    "hiddenGem": false,
-    "topPick": true,
-    "featured": false,
-    "needsReview": false,
-    "createdAt": "2026-12-30T05:42:31.279Z",
-    "updatedAt": "2026-12-30T05:42:31.279Z"
-  },
-  {
-    "id": "dangal-2016",
-    "title": "Dangal",
-    "year": 2016,
-    "industry": "Bollywood",
-    "language": "Hindi",
-    "country": "India",
-    "director": "Nitesh Tiwari",
-    "genres": [
-      "Drama",
-      "Action"
-    ],
-    "collections": [
-      "popular-masterpieces"
-    ],
-    "recognitionLevel": "mainstream masterpiece",
-    "imdbId": "tt5074352",
-    "imdbRating": 8.3,
-    "imdbVotes": 251954,
-    "rating": 8.3,
-    "ratingSource": "IMDb",
-    "ratingVerifiedAt": "2026-12-30",
-    "posterUrl": "https://m.media-amazon.com/images/M/MV5BMTQ4MzQzMzM2Nl5BMl5BanBnXkFtZTgwMTQ1NzU3MDI@._V1_SX600.jpg",
-    "posterSource": "IMDb",
-    "imdbUrl": "https://www.imdb.com/title/tt5074352/",
-    "tmdbUrl": "https://www.themoviedb.org/movie/360814",
-    "synopsis": "A former wrestler trains his daughters to become world-class champions against convention.",
-    "personalRecommendation": "A cornerstone of Indian cinema that earns its reputation on every rewatch.",
-    "whyTanixRecommends": "A cornerstone of Indian cinema that earns its reputation on every rewatch.",
     "watched": false,
     "recommended": true,
     "hiddenGem": false,
@@ -1035,6 +404,47 @@
     "updatedAt": "2026-12-30T05:42:31.279Z"
   },
   {
+    "id": "the-secret-of-their-eyes-2009",
+    "title": "The Secret of Their Eyes",
+    "year": 2009,
+    "industry": "World Cinema",
+    "language": "Spanish",
+    "country": "Argentina",
+    "director": "Juan J. Campanella",
+    "genres": [
+      "Crime & Mystery",
+      "Drama",
+      "Thriller",
+      "Hidden Gems"
+    ],
+    "collections": [
+      "underrated-gems",
+      "modern-hidden-gems"
+    ],
+    "recognitionLevel": "underappreciated",
+    "imdbId": "tt1305806",
+    "imdbRating": 8.2,
+    "imdbVotes": 248159,
+    "rating": 8.2,
+    "ratingSource": "IMDb",
+    "ratingVerifiedAt": "2026-12-30",
+    "posterUrl": "https://m.media-amazon.com/images/M/MV5BMTgwNTI3OTczOV5BMl5BanBnXkFtZTcwMTM3MTUyMw@@._V1_SX600.jpg",
+    "posterSource": "IMDb",
+    "imdbUrl": "https://www.imdb.com/title/tt1305806/",
+    "tmdbUrl": "https://www.themoviedb.org/movie/25376",
+    "synopsis": "A retired investigator revisits an unsolved murder that still haunts him.",
+    "personalRecommendation": "Selected specifically as an overlooked, rewarding modern gem worth discovering.",
+    "whyTanixRecommends": "Selected specifically as an overlooked, rewarding modern gem worth discovering.",
+    "watched": false,
+    "recommended": true,
+    "hiddenGem": true,
+    "topPick": true,
+    "featured": false,
+    "needsReview": false,
+    "createdAt": "2026-12-30T05:51:39.721Z",
+    "updatedAt": "2026-12-30T05:51:39.721Z"
+  },
+  {
     "id": "khosla-ka-ghosla-2006",
     "title": "Khosla Ka Ghosla!",
     "year": 2006,
@@ -1044,7 +454,8 @@
     "director": "Dibakar Banerjee",
     "genres": [
       "Comedy",
-      "Drama"
+      "Drama",
+      "Hidden Gems"
     ],
     "collections": [
       "underrated-gems",
@@ -1107,47 +518,7 @@
     "whyTanixRecommends": "Selected for TANIX's curated Crime & Mystery shelf as an underappreciated, cult, or lesser-discussed entry worth seeking out.",
     "watched": false,
     "recommended": true,
-    "hiddenGem": true,
-    "topPick": true,
-    "featured": false,
-    "needsReview": false,
-    "createdAt": "2026-12-30T05:42:31.279Z",
-    "updatedAt": "2026-12-30T05:42:31.279Z"
-  },
-  {
-    "id": "zindagi-na-milegi-dobara-2011",
-    "title": "Zindagi Na Milegi Dobara",
-    "year": 2011,
-    "industry": "Bollywood",
-    "language": "Hindi",
-    "country": "India",
-    "director": "Zoya Akhtar",
-    "genres": [
-      "Adventure",
-      "Drama",
-      "Comedy"
-    ],
-    "collections": [
-      "underrated-gems",
-      "popular-masterpieces"
-    ],
-    "recognitionLevel": "mainstream masterpiece",
-    "imdbId": "tt1562872",
-    "imdbRating": 8.2,
-    "imdbVotes": 98819,
-    "rating": 8.2,
-    "ratingSource": "IMDb",
-    "ratingVerifiedAt": "2026-12-30",
-    "posterUrl": "https://m.media-amazon.com/images/M/MV5BOGIzYzg5NzItNDRkYS00NmIzLTk3NzQtZWYwY2VlZDhiYWQ4XkEyXkFqcGc@._V1_SX600.jpg",
-    "posterSource": "IMDb",
-    "imdbUrl": "https://www.imdb.com/title/tt1562872/",
-    "tmdbUrl": "https://www.themoviedb.org/movie/61202",
-    "synopsis": "Three friends take a road trip across Spain that changes their perspectives on life.",
-    "personalRecommendation": "A cornerstone of Indian cinema that earns its reputation on every rewatch.",
-    "whyTanixRecommends": "A cornerstone of Indian cinema that earns its reputation on every rewatch.",
-    "watched": false,
-    "recommended": true,
-    "hiddenGem": true,
+    "hiddenGem": false,
     "topPick": true,
     "featured": false,
     "needsReview": false,
@@ -1311,88 +682,6 @@
     "updatedAt": "2026-12-30T05:42:31.279Z"
   },
   {
-    "id": "the-truman-show-1998",
-    "title": "The Truman Show",
-    "year": 1998,
-    "industry": "Hollywood",
-    "language": "English",
-    "country": "United States",
-    "director": "Peter Weir",
-    "genres": [
-      "Drama",
-      "Science Fiction",
-      "Comedy"
-    ],
-    "collections": [
-      "popular-masterpieces",
-      "mind-bending"
-    ],
-    "recognitionLevel": "mainstream masterpiece",
-    "imdbId": "tt0120382",
-    "imdbRating": 8.2,
-    "imdbVotes": 1427530,
-    "rating": 8.2,
-    "ratingSource": "IMDb",
-    "ratingVerifiedAt": "2026-12-30",
-    "posterUrl": "https://m.media-amazon.com/images/M/MV5BNzA3ZjZlNzYtMTdjMy00NjMzLTk5ZGYtMTkyYzNiOGM1YmM3XkEyXkFqcGc@._V1_SX600.jpg",
-    "posterSource": "IMDb",
-    "imdbUrl": "https://www.imdb.com/title/tt0120382/",
-    "tmdbUrl": "https://www.themoviedb.org/movie/37165",
-    "synopsis": "An ordinary insurance salesman begins suspecting his entire life is a television broadcast.",
-    "personalRecommendation": "A cornerstone of modern cinema that earns its reputation on every rewatch.",
-    "whyTanixRecommends": "A cornerstone of modern cinema that earns its reputation on every rewatch.",
-    "watched": false,
-    "recommended": true,
-    "hiddenGem": false,
-    "topPick": true,
-    "featured": false,
-    "needsReview": false,
-    "createdAt": "2026-12-30T05:42:31.279Z",
-    "updatedAt": "2026-12-30T05:42:31.279Z"
-  },
-  {
-    "id": "a-brighter-summer-day-1991",
-    "title": "A Brighter Summer Day",
-    "year": 1991,
-    "industry": "World Cinema",
-    "language": "Mandarin",
-    "country": "Taiwan",
-    "director": "Edward Yang",
-    "genres": [
-      "Drama",
-      "Crime & Mystery"
-    ],
-    "collections": [
-      "cult-classics",
-      "arthouse-cinema",
-      "world-cinema",
-      "slow-cinema",
-      "all-time-classics"
-    ],
-    "recognitionLevel": "cult classic",
-    "imdbId": "tt0101985",
-    "imdbRating": 8.2,
-    "imdbVotes": 15691,
-    "rating": 8.2,
-    "ratingSource": "IMDb",
-    "ratingVerifiedAt": "2026-12-30",
-    "posterUrl": "https://m.media-amazon.com/images/M/MV5BMGRkNGQwOTktNWQxOS00ZDRjLThmODktNWY4NThjNDU2MjM5XkEyXkFqcGc@._V1_SX600.jpg",
-    "posterSource": "IMDb",
-    "imdbUrl": "https://www.imdb.com/title/tt0101985/",
-    "tmdbUrl": "https://www.themoviedb.org/movie/15804",
-    "synopsis": "A young teenager navigates identity, violence and social tensions in Taiwan.",
-    "personalRecommendation": "Distinctive filmmaking with lingering atmosphere, visual craft, and a voice you rarely encounter in mainstream releases.",
-    "whyTanixRecommends": "Distinctive filmmaking with lingering atmosphere, visual craft, and a voice you rarely encounter in mainstream releases.",
-    "watched": false,
-    "recommended": true,
-    "hiddenGem": false,
-    "topPick": true,
-    "featured": false,
-    "needsReview": false,
-    "createdAt": "2026-12-30T05:42:31.279Z",
-    "updatedAt": "2026-12-30T05:42:31.279Z"
-  },
-  {
     "id": "amelie-2001",
     "title": "Amélie",
     "year": 2001,
@@ -1433,6 +722,47 @@
     "updatedAt": "2026-12-30T05:42:31.279Z"
   },
   {
+    "id": "aattam-2023",
+    "title": "Aattam",
+    "year": 2023,
+    "industry": "Bollywood",
+    "language": "Malayalam",
+    "country": "India",
+    "director": "Anand Ekarshi",
+    "genres": [
+      "Drama",
+      "Thriller",
+      "Crime & Mystery",
+      "Hidden Gems"
+    ],
+    "collections": [
+      "underrated-gems",
+      "modern-hidden-gems"
+    ],
+    "recognitionLevel": "underappreciated",
+    "imdbId": "tt27302079",
+    "imdbRating": 8.1,
+    "imdbVotes": 5760,
+    "rating": 8.1,
+    "ratingSource": "IMDb",
+    "ratingVerifiedAt": "2026-12-30",
+    "posterUrl": "https://m.media-amazon.com/images/M/MV5BYTczNGRiMjQtYTM5NS00ZjEyLWEwY2MtMzE4YjdjNjYxYzcxXkEyXkFqcGc@._V1_SX600.jpg",
+    "posterSource": "IMDb",
+    "imdbUrl": "https://www.imdb.com/title/tt27302079/",
+    "tmdbUrl": "https://www.themoviedb.org/movie/957926",
+    "synopsis": "After a troupe member is assaulted, a theatre group's late-night vote reveals uncomfortable hypocrisy.",
+    "personalRecommendation": "Selected specifically as an overlooked, rewarding modern gem worth discovering.",
+    "whyTanixRecommends": "Selected specifically as an overlooked, rewarding modern gem worth discovering.",
+    "watched": false,
+    "recommended": true,
+    "hiddenGem": true,
+    "topPick": true,
+    "featured": false,
+    "needsReview": false,
+    "createdAt": "2026-12-30T05:51:39.721Z",
+    "updatedAt": "2026-12-30T05:51:39.721Z"
+  },
+  {
     "id": "the-grand-budapest-hotel-2014",
     "title": "The Grand Budapest Hotel",
     "year": 2014,
@@ -1446,7 +776,6 @@
       "Crime & Mystery"
     ],
     "collections": [
-      "underrated-gems",
       "cult-classics",
       "arthouse-cinema"
     ],
@@ -1466,7 +795,7 @@
     "whyTanixRecommends": "Distinctive filmmaking with lingering atmosphere, visual craft, and a voice you rarely encounter in mainstream releases.",
     "watched": false,
     "recommended": true,
-    "hiddenGem": true,
+    "hiddenGem": false,
     "topPick": false,
     "featured": false,
     "needsReview": false,
@@ -1482,7 +811,8 @@
     "country": "India",
     "director": "Vikramaditya Motwane",
     "genres": [
-      "Drama"
+      "Drama",
+      "Hidden Gems"
     ],
     "collections": [
       "underrated-gems",
@@ -1520,7 +850,8 @@
     "country": "India",
     "director": "Neeraj Ghaywan",
     "genres": [
-      "Drama"
+      "Drama",
+      "Hidden Gems"
     ],
     "collections": [
       "underrated-gems",
@@ -1550,45 +881,6 @@
     "updatedAt": "2026-12-30T05:42:31.279Z"
   },
   {
-    "id": "before-sunrise-1995",
-    "title": "Before Sunrise",
-    "year": 1995,
-    "industry": "Hollywood",
-    "language": "English",
-    "country": "United States",
-    "director": "Richard Linklater",
-    "genres": [
-      "Romance",
-      "Drama"
-    ],
-    "collections": [
-      "underrated-gems",
-      "modern-hidden-gems"
-    ],
-    "recognitionLevel": "underappreciated",
-    "imdbId": "tt0112471",
-    "imdbRating": 8.1,
-    "imdbVotes": 389106,
-    "rating": 8.1,
-    "ratingSource": "IMDb",
-    "ratingVerifiedAt": "2026-12-30",
-    "posterUrl": "https://m.media-amazon.com/images/M/MV5BZDZhZmI1ZTUtYWI3NC00NTMwLTk3NWMtNDc0OGNjM2I0ZjlmXkEyXkFqcGc@._V1_SX600.jpg",
-    "posterSource": "IMDb",
-    "imdbUrl": "https://www.imdb.com/title/tt0112471/",
-    "tmdbUrl": "https://www.themoviedb.org/movie/76",
-    "synopsis": "Two strangers spend one night walking and talking through Vienna.",
-    "personalRecommendation": "A sharp, rewarding modern discovery for viewers ready to step past standard recommendation feeds.",
-    "whyTanixRecommends": "A sharp, rewarding modern discovery for viewers ready to step past standard recommendation feeds.",
-    "watched": false,
-    "recommended": true,
-    "hiddenGem": true,
-    "topPick": false,
-    "featured": false,
-    "needsReview": false,
-    "createdAt": "2026-12-30T05:42:31.279Z",
-    "updatedAt": "2026-12-30T05:42:31.279Z"
-  },
-  {
     "id": "talvar-2015",
     "title": "Talvar",
     "year": 2015,
@@ -1599,7 +891,8 @@
     "genres": [
       "Crime & Mystery",
       "Drama",
-      "Thriller"
+      "Thriller",
+      "Hidden Gems"
     ],
     "collections": [
       "underrated-gems"
@@ -1622,46 +915,6 @@
     "recommended": true,
     "hiddenGem": true,
     "topPick": false,
-    "featured": false,
-    "needsReview": false,
-    "createdAt": "2026-12-30T05:42:31.279Z",
-    "updatedAt": "2026-12-30T05:42:31.279Z"
-  },
-  {
-    "id": "sholay-1975",
-    "title": "Sholay",
-    "year": 1975,
-    "industry": "Bollywood",
-    "language": "Hindi",
-    "country": "India",
-    "director": "Ramesh Sippy",
-    "genres": [
-      "Action",
-      "Adventure",
-      "Drama"
-    ],
-    "collections": [
-      "popular-masterpieces",
-      "all-time-classics"
-    ],
-    "recognitionLevel": "mainstream masterpiece",
-    "imdbId": "tt0073707",
-    "imdbRating": 8.1,
-    "imdbVotes": 64537,
-    "rating": 8.1,
-    "ratingSource": "IMDb",
-    "ratingVerifiedAt": "2026-12-30",
-    "posterUrl": "https://m.media-amazon.com/images/M/MV5BNmI1NTRmMWQtNDJlZC00MGIzLWEwYzctYTQwNTI2NWNjM2MwXkEyXkFqcGc@._V1_SX600.jpg",
-    "posterSource": "IMDb",
-    "imdbUrl": "https://www.imdb.com/title/tt0073707/",
-    "tmdbUrl": "https://www.themoviedb.org/movie/12259",
-    "synopsis": "Two outlaws are hired by a retired police officer to capture a ruthless bandit terrorising a village.",
-    "personalRecommendation": "A cornerstone of Indian cinema that earns its reputation on every rewatch.",
-    "whyTanixRecommends": "A cornerstone of Indian cinema that earns its reputation on every rewatch.",
-    "watched": false,
-    "recommended": true,
-    "hiddenGem": false,
-    "topPick": true,
     "featured": false,
     "needsReview": false,
     "createdAt": "2026-12-30T05:42:31.279Z",
@@ -1739,45 +992,6 @@
     "recommended": true,
     "hiddenGem": false,
     "topPick": false,
-    "featured": false,
-    "needsReview": false,
-    "createdAt": "2026-12-30T05:42:31.279Z",
-    "updatedAt": "2026-12-30T05:42:31.279Z"
-  },
-  {
-    "id": "mughal-e-azam-1960",
-    "title": "Mughal-e-Azam",
-    "year": 1960,
-    "industry": "Bollywood",
-    "language": "Hindi",
-    "country": "India",
-    "director": "K. Asif",
-    "genres": [
-      "Drama",
-      "Romance"
-    ],
-    "collections": [
-      "popular-masterpieces",
-      "all-time-classics"
-    ],
-    "recognitionLevel": "mainstream masterpiece",
-    "imdbId": "tt0054098",
-    "imdbRating": 8.1,
-    "imdbVotes": 9857,
-    "rating": 8.1,
-    "ratingSource": "IMDb",
-    "ratingVerifiedAt": "2026-12-30",
-    "posterUrl": "https://m.media-amazon.com/images/M/MV5BMjhkODdhZTEtOGMxYS00NjNkLTllYjMtZDNmMjhjNGNmOTRiXkEyXkFqcGc@._V1_SX600.jpg",
-    "posterSource": "IMDb",
-    "imdbUrl": "https://www.imdb.com/title/tt0054098/",
-    "tmdbUrl": "https://www.themoviedb.org/movie/44519",
-    "synopsis": "A Mughal prince defies his emperor father over his forbidden love for a court dancer.",
-    "personalRecommendation": "A cornerstone of Indian cinema that earns its reputation on every rewatch.",
-    "whyTanixRecommends": "A cornerstone of Indian cinema that earns its reputation on every rewatch.",
-    "watched": false,
-    "recommended": true,
-    "hiddenGem": false,
-    "topPick": true,
     "featured": false,
     "needsReview": false,
     "createdAt": "2026-12-30T05:42:31.279Z",
@@ -1864,47 +1078,6 @@
     "updatedAt": "2026-12-30T05:42:31.279Z"
   },
   {
-    "id": "tokyo-story-1953",
-    "title": "Tokyo Story",
-    "year": 1953,
-    "industry": "World Cinema",
-    "language": "Japanese",
-    "country": "Japan",
-    "director": "Yasujirō Ozu",
-    "genres": [
-      "Drama"
-    ],
-    "collections": [
-      "cult-classics",
-      "arthouse-cinema",
-      "world-cinema",
-      "slow-cinema",
-      "all-time-classics"
-    ],
-    "recognitionLevel": "cult classic",
-    "imdbId": "tt0046438",
-    "imdbRating": 8.1,
-    "imdbVotes": 79770,
-    "rating": 8.1,
-    "ratingSource": "IMDb",
-    "ratingVerifiedAt": "2026-12-30",
-    "posterUrl": "https://m.media-amazon.com/images/M/MV5BODdkNzcxZjItMDU2Yy00Y2JlLWFkYTQtNzIwM2Q4MWU5MTU2XkEyXkFqcGc@._V1_SX600.jpg",
-    "posterSource": "IMDb",
-    "imdbUrl": "https://www.imdb.com/title/tt0046438/",
-    "tmdbUrl": "https://www.themoviedb.org/movie/18148",
-    "synopsis": "Elderly parents visit their adult children and confront generational distance.",
-    "personalRecommendation": "Distinctive filmmaking with lingering atmosphere, visual craft, and a voice you rarely encounter in mainstream releases.",
-    "whyTanixRecommends": "Distinctive filmmaking with lingering atmosphere, visual craft, and a voice you rarely encounter in mainstream releases.",
-    "watched": false,
-    "recommended": true,
-    "hiddenGem": false,
-    "topPick": true,
-    "featured": false,
-    "needsReview": false,
-    "createdAt": "2026-12-30T05:42:31.279Z",
-    "updatedAt": "2026-12-30T05:42:31.279Z"
-  },
-  {
     "id": "the-handmaiden-2016",
     "title": "The Handmaiden",
     "year": 2016,
@@ -1947,47 +1120,6 @@
     "updatedAt": "2026-12-30T05:42:31.279Z"
   },
   {
-    "id": "the-seventh-seal-1957",
-    "title": "The Seventh Seal",
-    "year": 1957,
-    "industry": "World Cinema",
-    "language": "Swedish",
-    "country": "Sweden",
-    "director": "Ingmar Bergman",
-    "genres": [
-      "Drama",
-      "Fantasy"
-    ],
-    "collections": [
-      "cult-classics",
-      "arthouse-cinema",
-      "world-cinema",
-      "all-time-classics"
-    ],
-    "recognitionLevel": "cult classic",
-    "imdbId": "tt0050976",
-    "imdbRating": 8.1,
-    "imdbVotes": 220160,
-    "rating": 8.1,
-    "ratingSource": "IMDb",
-    "ratingVerifiedAt": "2026-12-30",
-    "posterUrl": "https://m.media-amazon.com/images/M/MV5BZDlmYTkzOWUtODQ0MS00MmM4LWE3ZjMtYTEwNGUwMmJkYzIxXkEyXkFqcGc@._V1_SX600.jpg",
-    "posterSource": "IMDb",
-    "imdbUrl": "https://www.imdb.com/title/tt0050976/",
-    "tmdbUrl": "https://www.themoviedb.org/movie/490",
-    "synopsis": "A knight confronts mortality and faith during a journey through medieval Europe.",
-    "personalRecommendation": "Distinctive filmmaking with lingering atmosphere, visual craft, and a voice you rarely encounter in mainstream releases.",
-    "whyTanixRecommends": "Distinctive filmmaking with lingering atmosphere, visual craft, and a voice you rarely encounter in mainstream releases.",
-    "watched": false,
-    "recommended": true,
-    "hiddenGem": false,
-    "topPick": true,
-    "featured": false,
-    "needsReview": false,
-    "createdAt": "2026-12-30T05:42:31.279Z",
-    "updatedAt": "2026-12-30T05:42:31.279Z"
-  },
-  {
     "id": "before-sunset-2004",
     "title": "Before Sunset",
     "year": 2004,
@@ -1999,9 +1131,7 @@
       "Romance",
       "Drama"
     ],
-    "collections": [
-      "modern-hidden-gems"
-    ],
+    "collections": [],
     "recognitionLevel": "underappreciated",
     "imdbId": "tt0381681",
     "imdbRating": 8.1,
@@ -2018,7 +1148,7 @@
     "whyTanixRecommends": "A sharp, rewarding modern discovery for viewers ready to step past standard recommendation feeds.",
     "watched": false,
     "recommended": true,
-    "hiddenGem": true,
+    "hiddenGem": false,
     "topPick": false,
     "featured": false,
     "needsReview": false,
@@ -2036,7 +1166,8 @@
     "genres": [
       "Action",
       "Drama",
-      "Crime & Mystery"
+      "Crime & Mystery",
+      "Hidden Gems"
     ],
     "collections": [
       "underrated-gems",
@@ -2074,7 +1205,8 @@
     "country": "India",
     "director": "Anand Gandhi",
     "genres": [
-      "Drama"
+      "Drama",
+      "Hidden Gems"
     ],
     "collections": [
       "underrated-gems",
@@ -2105,45 +1237,6 @@
     "updatedAt": "2026-12-30T05:42:31.279Z"
   },
   {
-    "id": "the-straight-story-1999",
-    "title": "The Straight Story",
-    "year": 1999,
-    "industry": "Hollywood",
-    "language": "English",
-    "country": "United States",
-    "director": "David Lynch",
-    "genres": [
-      "Drama",
-      "Adventure"
-    ],
-    "collections": [
-      "underrated-gems",
-      "slow-cinema"
-    ],
-    "recognitionLevel": "underappreciated",
-    "imdbId": "tt0166896",
-    "imdbRating": 8,
-    "imdbVotes": 111242,
-    "rating": 8,
-    "ratingSource": "IMDb",
-    "ratingVerifiedAt": "2026-12-30",
-    "posterUrl": "https://m.media-amazon.com/images/M/MV5BZjdjNWZhY2UtMDRiYS00M2NhLThiZmQtYTA0MzI4ZWIyYzY4XkEyXkFqcGc@._V1_SX600.jpg",
-    "posterSource": "IMDb",
-    "imdbUrl": "https://www.imdb.com/title/tt0166896/",
-    "tmdbUrl": "https://www.themoviedb.org/movie/404",
-    "synopsis": "An elderly man travels across states on a lawn mower to visit his estranged brother.",
-    "personalRecommendation": "Selected for TANIX's curated Drama shelf as an underappreciated, cult, or lesser-discussed entry worth seeking out.",
-    "whyTanixRecommends": "Selected for TANIX's curated Drama shelf as an underappreciated, cult, or lesser-discussed entry worth seeking out.",
-    "watched": false,
-    "recommended": true,
-    "hiddenGem": true,
-    "topPick": false,
-    "featured": false,
-    "needsReview": false,
-    "createdAt": "2026-12-30T05:42:31.279Z",
-    "updatedAt": "2026-12-30T05:42:31.279Z"
-  },
-  {
     "id": "the-invisible-guest-2016",
     "title": "The Invisible Guest",
     "year": 2016,
@@ -2153,7 +1246,8 @@
     "director": "Oriol Paulo",
     "genres": [
       "Crime & Mystery",
-      "Thriller"
+      "Thriller",
+      "Hidden Gems"
     ],
     "collections": [
       "underrated-gems",
@@ -2223,132 +1317,122 @@
     "updatedAt": "2026-12-30T05:42:31.279Z"
   },
   {
-    "id": "perfect-blue-1997",
-    "title": "Perfect Blue",
-    "year": 1997,
-    "industry": "World Cinema",
-    "language": "Japanese",
-    "country": "Japan",
-    "director": "Satoshi Kon",
+    "id": "hazaaron-khwaishein-aisi-2003",
+    "title": "Hazaaron Khwaishein Aisi",
+    "year": 2003,
+    "industry": "Bollywood",
+    "language": "Hindi",
+    "country": "India",
+    "director": "Sudhir Mishra",
     "genres": [
-      "Thriller",
-      "Horror",
-      "Crime & Mystery"
+      "Drama",
+      "Hidden Gems"
     ],
     "collections": [
-      "cult-classics",
-      "arthouse-cinema",
-      "world-cinema",
-      "psychological-cinema",
-      "mind-bending"
+      "underrated-gems",
+      "modern-hidden-gems"
     ],
-    "recognitionLevel": "cult classic",
-    "imdbId": "tt0156887",
-    "imdbRating": 8,
-    "imdbVotes": 130758,
-    "rating": 8,
+    "recognitionLevel": "underappreciated",
+    "imdbId": "tt0411469",
+    "imdbRating": 7.9,
+    "imdbVotes": 5700,
+    "rating": 7.9,
     "ratingSource": "IMDb",
     "ratingVerifiedAt": "2026-12-30",
-    "posterUrl": "https://m.media-amazon.com/images/M/MV5BYjkyZjY1OWItNjYyNC00ZjlhLTgwOTAtMGNiYTFmYTNmZDI3XkEyXkFqcGc@._V1_SX600.jpg",
+    "posterUrl": "https://m.media-amazon.com/images/M/MV5BNjcwNjA4NjAtN2E3OC00YzNmLTlkYjQtZGU0ZWRjNjZkZGZkXkEyXkFqcGc@._V1_SX600.jpg",
     "posterSource": "IMDb",
-    "imdbUrl": "https://www.imdb.com/title/tt0156887/",
-    "tmdbUrl": "https://www.themoviedb.org/movie/10494",
-    "synopsis": "A former pop idol becomes trapped in a disturbing psychological mystery.",
-    "personalRecommendation": "Distinctive filmmaking with lingering atmosphere, visual craft, and a voice you rarely encounter in mainstream releases.",
-    "whyTanixRecommends": "Distinctive filmmaking with lingering atmosphere, visual craft, and a voice you rarely encounter in mainstream releases.",
+    "imdbUrl": "https://www.imdb.com/title/tt0411469/",
+    "tmdbUrl": "https://www.themoviedb.org/movie/21557",
+    "synopsis": "Three idealistic young friends confront love, politics, and disillusionment during India's Emergency era.",
+    "personalRecommendation": "Selected specifically as an overlooked, rewarding modern gem worth discovering.",
+    "whyTanixRecommends": "Selected specifically as an overlooked, rewarding modern gem worth discovering.",
     "watched": false,
     "recommended": true,
-    "hiddenGem": false,
+    "hiddenGem": true,
     "topPick": false,
     "featured": false,
     "needsReview": false,
-    "createdAt": "2026-12-30T05:42:31.279Z",
-    "updatedAt": "2026-12-30T05:42:31.279Z"
+    "createdAt": "2026-12-30T05:51:39.721Z",
+    "updatedAt": "2026-12-30T05:51:39.721Z"
   },
   {
-    "id": "stalker-1979",
-    "title": "Stalker",
-    "year": 1979,
-    "industry": "World Cinema",
-    "language": "Russian",
-    "country": "Soviet Union",
-    "director": "Andrei Tarkovsky",
+    "id": "kadvi-hawa-2017",
+    "title": "Kadvi Hawa",
+    "year": 2017,
+    "industry": "Bollywood",
+    "language": "Hindi",
+    "country": "India",
+    "director": "Nila Madhab Panda",
     "genres": [
-      "Science Fiction",
       "Drama",
-      "Adventure"
+      "Hidden Gems"
     ],
     "collections": [
-      "cult-classics",
-      "arthouse-cinema",
-      "world-cinema",
-      "slow-cinema",
-      "all-time-classics"
+      "underrated-gems",
+      "modern-hidden-gems"
     ],
-    "recognitionLevel": "cult classic",
-    "imdbId": "tt0079944",
-    "imdbRating": 8,
-    "imdbVotes": 159839,
-    "rating": 8,
+    "recognitionLevel": "underappreciated",
+    "imdbId": "tt6143422",
+    "imdbRating": 7.9,
+    "imdbVotes": 1818,
+    "rating": 7.9,
     "ratingSource": "IMDb",
     "ratingVerifiedAt": "2026-12-30",
-    "posterUrl": "https://m.media-amazon.com/images/M/MV5BMDIzMDRiYjgtM2U1Yy00MjlhLTliODMtM2E5NDI5Njc3YmZkXkEyXkFqcGc@._V1_SX600.jpg",
+    "posterUrl": "https://m.media-amazon.com/images/M/MV5BNDFjYmM4ZmItZGUyNy00MTIzLThkZjQtNGEzYTY3ZGExOThmXkEyXkFqcGc@._V1_SX600.jpg",
     "posterSource": "IMDb",
-    "imdbUrl": "https://www.imdb.com/title/tt0079944/",
-    "tmdbUrl": "https://www.themoviedb.org/movie/1398",
-    "synopsis": "Three men journey into a mysterious forbidden territory known as the Zone.",
-    "personalRecommendation": "Distinctive filmmaking with lingering atmosphere, visual craft, and a voice you rarely encounter in mainstream releases.",
-    "whyTanixRecommends": "Distinctive filmmaking with lingering atmosphere, visual craft, and a voice you rarely encounter in mainstream releases.",
+    "imdbUrl": "https://www.imdb.com/title/tt6143422/",
+    "tmdbUrl": "https://www.themoviedb.org/movie/488445",
+    "synopsis": "A blind elderly father and a debt collector form an unlikely bond amid relentless drought.",
+    "personalRecommendation": "Selected specifically as an overlooked, rewarding modern gem worth discovering.",
+    "whyTanixRecommends": "Selected specifically as an overlooked, rewarding modern gem worth discovering.",
     "watched": false,
     "recommended": true,
-    "hiddenGem": false,
-    "topPick": true,
+    "hiddenGem": true,
+    "topPick": false,
     "featured": false,
     "needsReview": false,
-    "createdAt": "2026-12-30T05:42:31.279Z",
-    "updatedAt": "2026-12-30T05:42:31.279Z"
+    "createdAt": "2026-12-30T05:51:39.721Z",
+    "updatedAt": "2026-12-30T05:51:39.721Z"
   },
   {
-    "id": "persona-1966",
-    "title": "Persona",
-    "year": 1966,
+    "id": "shoplifters-2018",
+    "title": "Shoplifters",
+    "year": 2018,
     "industry": "World Cinema",
-    "language": "Swedish",
-    "country": "Sweden",
-    "director": "Ingmar Bergman",
+    "language": "Japanese",
+    "country": "Japan",
+    "director": "Hirokazu Kore-eda",
     "genres": [
       "Drama",
-      "Thriller"
+      "Crime & Mystery",
+      "Hidden Gems"
     ],
     "collections": [
-      "cult-classics",
-      "arthouse-cinema",
-      "world-cinema",
-      "psychological-cinema",
-      "all-time-classics"
+      "underrated-gems",
+      "modern-hidden-gems"
     ],
-    "recognitionLevel": "cult classic",
-    "imdbId": "tt0060827",
-    "imdbRating": 8,
-    "imdbVotes": 143602,
-    "rating": 8,
+    "recognitionLevel": "underappreciated",
+    "imdbId": "tt8075192",
+    "imdbRating": 7.9,
+    "imdbVotes": 97877,
+    "rating": 7.9,
     "ratingSource": "IMDb",
     "ratingVerifiedAt": "2026-12-30",
-    "posterUrl": "https://m.media-amazon.com/images/M/MV5BYTRhNzkzMDktZDNlNi00MDIwLWFiNjAtNTlmYjZjYWZlMTEzXkEyXkFqcGc@._V1_SX600.jpg",
+    "posterUrl": "https://m.media-amazon.com/images/M/MV5BMjY2NGZlZDUtMDUwMi00YTUxLTljNzEtZTE3YjAyNTQyNzU5XkEyXkFqcGc@._V1_SX600.jpg",
     "posterSource": "IMDb",
-    "imdbUrl": "https://www.imdb.com/title/tt0060827/",
-    "tmdbUrl": "https://www.themoviedb.org/movie/797",
-    "synopsis": "A nurse and her patient develop a strange psychological relationship.",
-    "personalRecommendation": "Distinctive filmmaking with lingering atmosphere, visual craft, and a voice you rarely encounter in mainstream releases.",
-    "whyTanixRecommends": "Distinctive filmmaking with lingering atmosphere, visual craft, and a voice you rarely encounter in mainstream releases.",
+    "imdbUrl": "https://www.imdb.com/title/tt8075192/",
+    "tmdbUrl": "https://www.themoviedb.org/movie/505192",
+    "synopsis": "A tight-knit family of petty thieves takes in a neglected young girl during a harsh Tokyo winter.",
+    "personalRecommendation": "Selected specifically as an overlooked, rewarding modern gem worth discovering.",
+    "whyTanixRecommends": "Selected specifically as an overlooked, rewarding modern gem worth discovering.",
     "watched": false,
     "recommended": true,
-    "hiddenGem": false,
-    "topPick": true,
+    "hiddenGem": true,
+    "topPick": false,
     "featured": false,
     "needsReview": false,
-    "createdAt": "2026-12-30T05:42:31.279Z",
-    "updatedAt": "2026-12-30T05:42:31.279Z"
+    "createdAt": "2026-12-30T05:51:39.721Z",
+    "updatedAt": "2026-12-30T05:51:39.721Z"
   },
   {
     "id": "in-bruges-2008",
@@ -2361,7 +1445,8 @@
     "genres": [
       "Comedy",
       "Crime & Mystery",
-      "Drama"
+      "Drama",
+      "Hidden Gems"
     ],
     "collections": [
       "underrated-gems",
@@ -2400,7 +1485,8 @@
     "director": "Rajat Kapoor",
     "genres": [
       "Drama",
-      "Comedy"
+      "Comedy",
+      "Hidden Gems"
     ],
     "collections": [
       "underrated-gems",
@@ -2438,7 +1524,8 @@
     "country": "United States",
     "director": "Destin Daniel Cretton",
     "genres": [
-      "Drama"
+      "Drama",
+      "Hidden Gems"
     ],
     "collections": [
       "underrated-gems"
@@ -2477,9 +1564,7 @@
     "genres": [
       "Drama"
     ],
-    "collections": [
-      "underrated-gems"
-    ],
+    "collections": [],
     "recognitionLevel": "underappreciated",
     "imdbId": "tt1125849",
     "imdbRating": 7.9,
@@ -2496,7 +1581,7 @@
     "whyTanixRecommends": "Selected for TANIX's curated Drama shelf as an underappreciated, cult, or lesser-discussed entry worth seeking out.",
     "watched": false,
     "recommended": true,
-    "hiddenGem": true,
+    "hiddenGem": false,
     "topPick": false,
     "featured": false,
     "needsReview": false,
@@ -2514,7 +1599,8 @@
     "genres": [
       "Thriller",
       "Crime & Mystery",
-      "Drama"
+      "Drama",
+      "Hidden Gems"
     ],
     "collections": [
       "underrated-gems",
@@ -2556,9 +1642,7 @@
       "Drama",
       "Adventure"
     ],
-    "collections": [
-      "underrated-gems"
-    ],
+    "collections": [],
     "recognitionLevel": "underappreciated",
     "imdbId": "tt0319061",
     "imdbRating": 7.9,
@@ -2575,7 +1659,7 @@
     "whyTanixRecommends": "Selected for TANIX's curated Fantasy shelf as an underappreciated, cult, or lesser-discussed entry worth seeking out.",
     "watched": false,
     "recommended": true,
-    "hiddenGem": true,
+    "hiddenGem": false,
     "topPick": false,
     "featured": false,
     "needsReview": false,
@@ -2637,9 +1721,7 @@
       "Romance",
       "Drama"
     ],
-    "collections": [
-      "modern-hidden-gems"
-    ],
+    "collections": [],
     "recognitionLevel": "underappreciated",
     "imdbId": "tt2209418",
     "imdbRating": 7.9,
@@ -2656,7 +1738,7 @@
     "whyTanixRecommends": "A sharp, rewarding modern discovery for viewers ready to step past standard recommendation feeds.",
     "watched": false,
     "recommended": true,
-    "hiddenGem": true,
+    "hiddenGem": false,
     "topPick": false,
     "featured": false,
     "needsReview": false,
@@ -2673,7 +1755,8 @@
     "director": "Alexander Payne",
     "genres": [
       "Comedy",
-      "Drama"
+      "Drama",
+      "Hidden Gems"
     ],
     "collections": [
       "modern-hidden-gems"
@@ -2712,7 +1795,8 @@
     "genres": [
       "Action",
       "Crime & Mystery",
-      "Thriller"
+      "Thriller",
+      "Hidden Gems"
     ],
     "collections": [
       "underrated-gems",
@@ -2773,7 +1857,7 @@
     "whyTanixRecommends": "A cornerstone of Indian cinema that earns its reputation on every rewatch.",
     "watched": false,
     "recommended": true,
-    "hiddenGem": true,
+    "hiddenGem": false,
     "topPick": false,
     "featured": false,
     "needsReview": false,
@@ -2790,7 +1874,8 @@
     "director": "Shashant Shah",
     "genres": [
       "Comedy",
-      "Drama"
+      "Drama",
+      "Hidden Gems"
     ],
     "collections": [
       "underrated-gems"
@@ -2831,9 +1916,7 @@
       "Adventure",
       "Drama"
     ],
-    "collections": [
-      "underrated-gems"
-    ],
+    "collections": [],
     "recognitionLevel": "underappreciated",
     "imdbId": "tt4698684",
     "imdbRating": 7.8,
@@ -2850,7 +1933,7 @@
     "whyTanixRecommends": "Selected for TANIX's curated Comedy shelf as an underappreciated, cult, or lesser-discussed entry worth seeking out.",
     "watched": false,
     "recommended": true,
-    "hiddenGem": true,
+    "hiddenGem": false,
     "topPick": false,
     "featured": false,
     "needsReview": false,
@@ -2867,7 +1950,8 @@
     "director": "Ritesh Batra",
     "genres": [
       "Drama",
-      "Romance"
+      "Romance",
+      "Hidden Gems"
     ],
     "collections": [
       "underrated-gems",
@@ -2905,7 +1989,8 @@
     "country": "United States",
     "director": "Kenneth Lonergan",
     "genres": [
-      "Drama"
+      "Drama",
+      "Hidden Gems"
     ],
     "collections": [
       "underrated-gems"
@@ -2934,46 +2019,6 @@
     "updatedAt": "2026-12-30T05:42:31.279Z"
   },
   {
-    "id": "kaun-1999",
-    "title": "Kaun?",
-    "year": 1999,
-    "industry": "Bollywood",
-    "language": "Hindi",
-    "country": "India",
-    "director": "Ram Gopal Varma",
-    "genres": [
-      "Thriller",
-      "Horror"
-    ],
-    "collections": [
-      "underrated-gems",
-      "psychological-cinema",
-      "cult-classics"
-    ],
-    "recognitionLevel": "cult classic",
-    "imdbId": "tt0195002",
-    "imdbRating": 7.8,
-    "imdbVotes": 6524,
-    "rating": 7.8,
-    "ratingSource": "IMDb",
-    "ratingVerifiedAt": "2026-12-30",
-    "posterUrl": "https://m.media-amazon.com/images/M/MV5BN2UyNWY3MzItMjVjMi00ZDc4LWFjMzctZjNmNzU5Zjg4MzkwXkEyXkFqcGc@._V1_SX600.jpg",
-    "posterSource": "IMDb",
-    "imdbUrl": "https://www.imdb.com/title/tt0195002/",
-    "tmdbUrl": "https://www.themoviedb.org/movie/142412",
-    "synopsis": "A woman alone at home becomes increasingly suspicious of unexpected visitors.",
-    "personalRecommendation": "Distinctive filmmaking with lingering atmosphere, visual craft, and a voice you rarely encounter in mainstream releases.",
-    "whyTanixRecommends": "Distinctive filmmaking with lingering atmosphere, visual craft, and a voice you rarely encounter in mainstream releases.",
-    "watched": false,
-    "recommended": true,
-    "hiddenGem": true,
-    "topPick": false,
-    "featured": false,
-    "needsReview": false,
-    "createdAt": "2026-12-30T05:42:31.279Z",
-    "updatedAt": "2026-12-30T05:42:31.279Z"
-  },
-  {
     "id": "moon-2009",
     "title": "Moon",
     "year": 2009,
@@ -2983,7 +2028,8 @@
     "director": "Duncan Jones",
     "genres": [
       "Science Fiction",
-      "Drama"
+      "Drama",
+      "Hidden Gems"
     ],
     "collections": [
       "underrated-gems",
@@ -3022,7 +2068,8 @@
     "director": "Richard Schenkman",
     "genres": [
       "Science Fiction",
-      "Drama"
+      "Drama",
+      "Hidden Gems"
     ],
     "collections": [
       "modern-hidden-gems",
@@ -3061,7 +2108,8 @@
     "director": "Celine Song",
     "genres": [
       "Romance",
-      "Drama"
+      "Drama",
+      "Hidden Gems"
     ],
     "collections": [
       "modern-hidden-gems",
@@ -3091,6 +2139,47 @@
     "updatedAt": "2026-12-30T05:42:31.279Z"
   },
   {
+    "id": "bramayugam-2024",
+    "title": "Bramayugam",
+    "year": 2024,
+    "industry": "Bollywood",
+    "language": "Malayalam",
+    "country": "India",
+    "director": "Rahul Sadasivan",
+    "genres": [
+      "Horror",
+      "Thriller",
+      "Fantasy",
+      "Hidden Gems"
+    ],
+    "collections": [
+      "underrated-gems",
+      "modern-hidden-gems"
+    ],
+    "recognitionLevel": "underappreciated",
+    "imdbId": "tt27431598",
+    "imdbRating": 7.7,
+    "imdbVotes": 19359,
+    "rating": 7.7,
+    "ratingSource": "IMDb",
+    "ratingVerifiedAt": "2026-12-30",
+    "posterUrl": "https://m.media-amazon.com/images/M/MV5BNmZkZjQ5YzItOGQ0MC00ZmVlLWIxNjgtYzU2MmYzYjFmZWI2XkEyXkFqcGc@._V1_SX600.jpg",
+    "posterSource": "IMDb",
+    "imdbUrl": "https://www.imdb.com/title/tt27431598/",
+    "tmdbUrl": "https://www.themoviedb.org/movie/1166133",
+    "synopsis": "A fugitive folk singer takes shelter in a decaying mansion ruled by a sinister master.",
+    "personalRecommendation": "Selected specifically as an overlooked, rewarding modern gem worth discovering.",
+    "whyTanixRecommends": "Selected specifically as an overlooked, rewarding modern gem worth discovering.",
+    "watched": false,
+    "recommended": true,
+    "hiddenGem": true,
+    "topPick": false,
+    "featured": false,
+    "needsReview": false,
+    "createdAt": "2026-12-30T05:51:39.721Z",
+    "updatedAt": "2026-12-30T05:51:39.721Z"
+  },
+  {
     "id": "sir-2018",
     "title": "Sir",
     "year": 2018,
@@ -3100,7 +2189,8 @@
     "director": "Rohena Gera",
     "genres": [
       "Drama",
-      "Romance"
+      "Romance",
+      "Hidden Gems"
     ],
     "collections": [
       "underrated-gems",
@@ -3138,7 +2228,8 @@
     "country": "United States",
     "director": "Darius Marder",
     "genres": [
-      "Drama"
+      "Drama",
+      "Hidden Gems"
     ],
     "collections": [
       "underrated-gems"
@@ -3177,7 +2268,8 @@
     "genres": [
       "Thriller",
       "Crime & Mystery",
-      "Drama"
+      "Drama",
+      "Hidden Gems"
     ],
     "collections": [
       "underrated-gems"
@@ -3216,7 +2308,8 @@
     "genres": [
       "Romance",
       "Comedy",
-      "Drama"
+      "Drama",
+      "Hidden Gems"
     ],
     "collections": [
       "underrated-gems"
@@ -3254,7 +2347,8 @@
     "director": "Rituparno Ghosh",
     "genres": [
       "Romance",
-      "Drama"
+      "Drama",
+      "Hidden Gems"
     ],
     "collections": [
       "underrated-gems",
@@ -3293,7 +2387,8 @@
     "director": "Felix van Groeningen",
     "genres": [
       "Romance",
-      "Drama"
+      "Drama",
+      "Hidden Gems"
     ],
     "collections": [
       "underrated-gems",
@@ -3323,86 +2418,6 @@
     "updatedAt": "2026-12-30T05:42:31.279Z"
   },
   {
-    "id": "mr-india-1987",
-    "title": "Mr. India",
-    "year": 1987,
-    "industry": "Bollywood",
-    "language": "Hindi",
-    "country": "India",
-    "director": "Shekhar Kapur",
-    "genres": [
-      "Science Fiction",
-      "Action",
-      "Adventure"
-    ],
-    "collections": [
-      "underrated-gems",
-      "all-time-classics"
-    ],
-    "recognitionLevel": "mainstream classic",
-    "imdbId": "tt0093578",
-    "imdbRating": 7.7,
-    "imdbVotes": 21001,
-    "rating": 7.7,
-    "ratingSource": "IMDb",
-    "ratingVerifiedAt": "2026-12-30",
-    "posterUrl": "https://m.media-amazon.com/images/M/MV5BNzJiNjEyZGMtMWEyOC00YzI2LWE3MWMtZDNmMGU5MzRhMjYxXkEyXkFqcGc@._V1_SX600.jpg",
-    "posterSource": "IMDb",
-    "imdbUrl": "https://www.imdb.com/title/tt0093578/",
-    "tmdbUrl": "https://www.themoviedb.org/movie/41903",
-    "synopsis": "A struggling musician discovers an invisibility device and uses it against a powerful villain.",
-    "personalRecommendation": "Selected for TANIX's curated Science Fiction shelf as an underappreciated, cult, or lesser-discussed entry worth seeking out.",
-    "whyTanixRecommends": "Selected for TANIX's curated Science Fiction shelf as an underappreciated, cult, or lesser-discussed entry worth seeking out.",
-    "watched": false,
-    "recommended": true,
-    "hiddenGem": true,
-    "topPick": true,
-    "featured": false,
-    "needsReview": false,
-    "createdAt": "2026-12-30T05:42:31.279Z",
-    "updatedAt": "2026-12-30T05:42:31.279Z"
-  },
-  {
-    "id": "gattaca-1997",
-    "title": "Gattaca",
-    "year": 1997,
-    "industry": "Hollywood",
-    "language": "English",
-    "country": "United States",
-    "director": "Andrew Niccol",
-    "genres": [
-      "Science Fiction",
-      "Drama",
-      "Thriller"
-    ],
-    "collections": [
-      "underrated-gems",
-      "all-time-classics"
-    ],
-    "recognitionLevel": "underappreciated",
-    "imdbId": "tt0119177",
-    "imdbRating": 7.7,
-    "imdbVotes": 354122,
-    "rating": 7.7,
-    "ratingSource": "IMDb",
-    "ratingVerifiedAt": "2026-12-30",
-    "posterUrl": "https://m.media-amazon.com/images/M/MV5BZjQxNTc3YzQtZDA5ZC00MmM5LWE3NGYtMGE0Yjk3MDYwODVlXkEyXkFqcGc@._V1_SX600.jpg",
-    "posterSource": "IMDb",
-    "imdbUrl": "https://www.imdb.com/title/tt0119177/",
-    "tmdbUrl": "https://www.themoviedb.org/movie/782",
-    "synopsis": "A man born outside genetic privilege attempts to enter a society ruled by genetic selection.",
-    "personalRecommendation": "Selected for TANIX's curated Science Fiction shelf as an underappreciated, cult, or lesser-discussed entry worth seeking out.",
-    "whyTanixRecommends": "Selected for TANIX's curated Science Fiction shelf as an underappreciated, cult, or lesser-discussed entry worth seeking out.",
-    "watched": false,
-    "recommended": true,
-    "hiddenGem": true,
-    "topPick": true,
-    "featured": false,
-    "needsReview": false,
-    "createdAt": "2026-12-30T05:42:31.279Z",
-    "updatedAt": "2026-12-30T05:42:31.279Z"
-  },
-  {
     "id": "eega-2012",
     "title": "Eega",
     "year": 2012,
@@ -3413,7 +2428,8 @@
     "genres": [
       "Fantasy",
       "Action",
-      "Comedy"
+      "Comedy",
+      "Hidden Gems"
     ],
     "collections": [
       "underrated-gems",
@@ -3453,7 +2469,8 @@
     "director": "Walter Salles",
     "genres": [
       "Adventure",
-      "Drama"
+      "Drama",
+      "Hidden Gems"
     ],
     "collections": [
       "underrated-gems",
@@ -3493,7 +2510,8 @@
     "genres": [
       "Drama",
       "Romance",
-      "Comedy"
+      "Comedy",
+      "Hidden Gems"
     ],
     "collections": [
       "modern-hidden-gems",
@@ -3533,7 +2551,8 @@
     "director": "Vikramaditya Motwane",
     "genres": [
       "Action",
-      "Crime & Mystery"
+      "Crime & Mystery",
+      "Hidden Gems"
     ],
     "collections": [
       "underrated-gems"
@@ -3570,7 +2589,8 @@
     "country": "India",
     "director": "Sagar Ballary",
     "genres": [
-      "Comedy"
+      "Comedy",
+      "Hidden Gems"
     ],
     "collections": [
       "underrated-gems",
@@ -3609,7 +2629,8 @@
     "director": "Dibakar Banerjee",
     "genres": [
       "Comedy",
-      "Crime & Mystery"
+      "Crime & Mystery",
+      "Hidden Gems"
     ],
     "collections": [
       "underrated-gems",
@@ -3649,7 +2670,8 @@
     "genres": [
       "Comedy",
       "Crime & Mystery",
-      "Action"
+      "Action",
+      "Hidden Gems"
     ],
     "collections": [
       "underrated-gems",
@@ -3688,7 +2710,8 @@
     "director": "Jemaine Clement, Taika Waititi",
     "genres": [
       "Comedy",
-      "Horror"
+      "Horror",
+      "Hidden Gems"
     ],
     "collections": [
       "underrated-gems",
@@ -3727,7 +2750,8 @@
     "director": "Shoojit Sircar",
     "genres": [
       "Drama",
-      "Romance"
+      "Romance",
+      "Hidden Gems"
     ],
     "collections": [
       "underrated-gems",
@@ -3766,7 +2790,8 @@
     "director": "Tom McCarthy",
     "genres": [
       "Drama",
-      "Comedy"
+      "Comedy",
+      "Hidden Gems"
     ],
     "collections": [
       "underrated-gems"
@@ -3803,7 +2828,8 @@
     "country": "United States",
     "director": "Sean Baker",
     "genres": [
-      "Drama"
+      "Drama",
+      "Hidden Gems"
     ],
     "collections": [
       "underrated-gems",
@@ -3842,7 +2868,8 @@
     "director": "Raj Kumar Gupta",
     "genres": [
       "Thriller",
-      "Crime & Mystery"
+      "Crime & Mystery",
+      "Hidden Gems"
     ],
     "collections": [
       "underrated-gems"
@@ -3871,46 +2898,6 @@
     "updatedAt": "2026-12-30T05:42:31.279Z"
   },
   {
-    "id": "the-vanishing-1988",
-    "title": "The Vanishing",
-    "year": 1988,
-    "industry": "Hollywood",
-    "language": "Dutch",
-    "country": "Netherlands",
-    "director": "George Sluizer",
-    "genres": [
-      "Thriller",
-      "Crime & Mystery"
-    ],
-    "collections": [
-      "underrated-gems",
-      "world-cinema",
-      "psychological-cinema"
-    ],
-    "recognitionLevel": "underappreciated",
-    "imdbId": "tt0096163",
-    "imdbRating": 7.6,
-    "imdbVotes": 58284,
-    "rating": 7.6,
-    "ratingSource": "IMDb",
-    "ratingVerifiedAt": "2026-12-30",
-    "posterUrl": "https://m.media-amazon.com/images/M/MV5BZTdlMmViNGMtMzJmZC00YTJlLTg3MDMtYTFmNWI1MTlkNzU1XkEyXkFqcGc@._V1_SX600.jpg",
-    "posterSource": "IMDb",
-    "imdbUrl": "https://www.imdb.com/title/tt0096163/",
-    "tmdbUrl": "https://www.themoviedb.org/movie/8740",
-    "synopsis": "A man becomes obsessed with discovering what happened to his missing girlfriend.",
-    "personalRecommendation": "Selected for TANIX's curated Thriller shelf as an underappreciated, cult, or lesser-discussed entry worth seeking out.",
-    "whyTanixRecommends": "Selected for TANIX's curated Thriller shelf as an underappreciated, cult, or lesser-discussed entry worth seeking out.",
-    "watched": false,
-    "recommended": true,
-    "hiddenGem": true,
-    "topPick": false,
-    "featured": false,
-    "needsReview": false,
-    "createdAt": "2026-12-30T05:42:31.279Z",
-    "updatedAt": "2026-12-30T05:42:31.279Z"
-  },
-  {
     "id": "laila-majnu-2018",
     "title": "Laila Majnu",
     "year": 2018,
@@ -3920,7 +2907,8 @@
     "director": "",
     "genres": [
       "Romance",
-      "Drama"
+      "Drama",
+      "Hidden Gems"
     ],
     "collections": [
       "underrated-gems",
@@ -3960,7 +2948,8 @@
     "genres": [
       "Romance",
       "Comedy",
-      "Drama"
+      "Drama",
+      "Hidden Gems"
     ],
     "collections": [
       "underrated-gems"
@@ -3999,7 +2988,8 @@
     "genres": [
       "Fantasy",
       "Adventure",
-      "Romance"
+      "Romance",
+      "Hidden Gems"
     ],
     "collections": [
       "underrated-gems"
@@ -4038,7 +3028,8 @@
     "genres": [
       "Crime & Mystery",
       "Thriller",
-      "Action"
+      "Action",
+      "Hidden Gems"
     ],
     "collections": [
       "underrated-gems",
@@ -4077,7 +3068,8 @@
     "director": "Aneesh Chaganty",
     "genres": [
       "Crime & Mystery",
-      "Thriller"
+      "Thriller",
+      "Hidden Gems"
     ],
     "collections": [
       "underrated-gems"
@@ -4116,7 +3108,8 @@
     "genres": [
       "Adventure",
       "Comedy",
-      "Drama"
+      "Drama",
+      "Hidden Gems"
     ],
     "collections": [
       "underrated-gems"
@@ -4155,7 +3148,8 @@
     "genres": [
       "Adventure",
       "Thriller",
-      "Drama"
+      "Drama",
+      "Hidden Gems"
     ],
     "collections": [
       "underrated-gems"
@@ -4192,7 +3186,8 @@
     "country": "United Kingdom",
     "director": "Charlotte Wells",
     "genres": [
-      "Drama"
+      "Drama",
+      "Hidden Gems"
     ],
     "collections": [
       "modern-hidden-gems",
@@ -4235,7 +3230,6 @@
       "Comedy"
     ],
     "collections": [
-      "modern-hidden-gems",
       "world-cinema"
     ],
     "recognitionLevel": "underappreciated",
@@ -4254,7 +3248,7 @@
     "whyTanixRecommends": "A sharp, rewarding modern discovery for viewers ready to step past standard recommendation feeds.",
     "watched": false,
     "recommended": true,
-    "hiddenGem": true,
+    "hiddenGem": false,
     "topPick": false,
     "featured": false,
     "needsReview": false,
@@ -4275,7 +3269,6 @@
       "Drama"
     ],
     "collections": [
-      "modern-hidden-gems",
       "world-cinema"
     ],
     "recognitionLevel": "underappreciated",
@@ -4294,12 +3287,53 @@
     "whyTanixRecommends": "A sharp, rewarding modern discovery for viewers ready to step past standard recommendation feeds.",
     "watched": false,
     "recommended": true,
-    "hiddenGem": true,
+    "hiddenGem": false,
     "topPick": false,
     "featured": false,
     "needsReview": false,
     "createdAt": "2026-12-30T05:42:31.279Z",
     "updatedAt": "2026-12-30T05:42:31.279Z"
+  },
+  {
+    "id": "titli-2014",
+    "title": "Titli",
+    "year": 2014,
+    "industry": "Bollywood",
+    "language": "Hindi",
+    "country": "India",
+    "director": "Kanu Behl",
+    "genres": [
+      "Crime & Mystery",
+      "Drama",
+      "Thriller",
+      "Hidden Gems"
+    ],
+    "collections": [
+      "underrated-gems",
+      "modern-hidden-gems"
+    ],
+    "recognitionLevel": "underappreciated",
+    "imdbId": "tt3019620",
+    "imdbRating": 7.5,
+    "imdbVotes": 5981,
+    "rating": 7.5,
+    "ratingSource": "IMDb",
+    "ratingVerifiedAt": "2026-12-30",
+    "posterUrl": "https://m.media-amazon.com/images/M/MV5BNDE1OTA0OTE3NV5BMl5BanBnXkFtZTgwMzgyNTE4MTE@._V1_SX600.jpg",
+    "posterSource": "IMDb",
+    "imdbUrl": "https://www.imdb.com/title/tt3019620/",
+    "tmdbUrl": "https://www.themoviedb.org/movie/266038",
+    "synopsis": "The youngest brother in a violent carjacking family plots a desperate escape from Delhi's fringes.",
+    "personalRecommendation": "Selected specifically as an overlooked, rewarding modern gem worth discovering.",
+    "whyTanixRecommends": "Selected specifically as an overlooked, rewarding modern gem worth discovering.",
+    "watched": false,
+    "recommended": true,
+    "hiddenGem": true,
+    "topPick": false,
+    "featured": false,
+    "needsReview": false,
+    "createdAt": "2026-12-30T05:51:39.721Z",
+    "updatedAt": "2026-12-30T05:51:39.721Z"
   },
   {
     "id": "upgrade-2018",
@@ -4312,7 +3346,8 @@
     "genres": [
       "Action",
       "Science Fiction",
-      "Thriller"
+      "Thriller",
+      "Hidden Gems"
     ],
     "collections": [
       "underrated-gems",
@@ -4351,7 +3386,8 @@
     "director": "Subhash Kapoor",
     "genres": [
       "Comedy",
-      "Crime & Mystery"
+      "Crime & Mystery",
+      "Hidden Gems"
     ],
     "collections": [
       "underrated-gems"
@@ -4389,7 +3425,8 @@
     "director": "Shimit Amin",
     "genres": [
       "Comedy",
-      "Drama"
+      "Drama",
+      "Hidden Gems"
     ],
     "collections": [
       "underrated-gems"
@@ -4427,7 +3464,8 @@
     "director": "Habib Faisal",
     "genres": [
       "Comedy",
-      "Drama"
+      "Drama",
+      "Hidden Gems"
     ],
     "collections": [
       "underrated-gems"
@@ -4468,9 +3506,7 @@
       "Adventure",
       "Comedy"
     ],
-    "collections": [
-      "underrated-gems"
-    ],
+    "collections": [],
     "recognitionLevel": "underappreciated",
     "imdbId": "tt4364194",
     "imdbRating": 7.5,
@@ -4487,7 +3523,7 @@
     "whyTanixRecommends": "Selected for TANIX's curated Drama shelf as an underappreciated, cult, or lesser-discussed entry worth seeking out.",
     "watched": false,
     "recommended": true,
-    "hiddenGem": true,
+    "hiddenGem": false,
     "topPick": false,
     "featured": false,
     "needsReview": false,
@@ -4504,7 +3540,8 @@
     "director": "Navdeep Singh",
     "genres": [
       "Thriller",
-      "Crime & Mystery"
+      "Crime & Mystery",
+      "Hidden Gems"
     ],
     "collections": [
       "underrated-gems",
@@ -4543,7 +3580,8 @@
     "director": "Sriram Raghavan",
     "genres": [
       "Thriller",
-      "Crime & Mystery"
+      "Crime & Mystery",
+      "Hidden Gems"
     ],
     "collections": [
       "underrated-gems"
@@ -4572,84 +3610,6 @@
     "updatedAt": "2026-12-30T05:42:31.279Z"
   },
   {
-    "id": "a-simple-plan-1998",
-    "title": "A Simple Plan",
-    "year": 1998,
-    "industry": "Hollywood",
-    "language": "English",
-    "country": "United States",
-    "director": "Sam Raimi",
-    "genres": [
-      "Thriller",
-      "Crime & Mystery"
-    ],
-    "collections": [
-      "underrated-gems",
-      "psychological-cinema"
-    ],
-    "recognitionLevel": "underappreciated",
-    "imdbId": "tt0120324",
-    "imdbRating": 7.5,
-    "imdbVotes": 86209,
-    "rating": 7.5,
-    "ratingSource": "IMDb",
-    "ratingVerifiedAt": "2026-12-30",
-    "posterUrl": "https://m.media-amazon.com/images/M/MV5BM2RiZGE0MGYtMmUxZS00NjZhLWJmNGEtMDNlN2RmMGFmOGJkXkEyXkFqcGc@._V1_SX600.jpg",
-    "posterSource": "IMDb",
-    "imdbUrl": "https://www.imdb.com/title/tt0120324/",
-    "tmdbUrl": "https://www.themoviedb.org/movie/10223",
-    "synopsis": "Three people discover stolen money and become trapped in escalating paranoia.",
-    "personalRecommendation": "Selected for TANIX's curated Thriller shelf as an underappreciated, cult, or lesser-discussed entry worth seeking out.",
-    "whyTanixRecommends": "Selected for TANIX's curated Thriller shelf as an underappreciated, cult, or lesser-discussed entry worth seeking out.",
-    "watched": false,
-    "recommended": true,
-    "hiddenGem": true,
-    "topPick": false,
-    "featured": false,
-    "needsReview": false,
-    "createdAt": "2026-12-30T05:42:31.279Z",
-    "updatedAt": "2026-12-30T05:42:31.279Z"
-  },
-  {
-    "id": "blood-simple-1984",
-    "title": "Blood Simple",
-    "year": 1984,
-    "industry": "Hollywood",
-    "language": "English",
-    "country": "United States",
-    "director": "Joel Coen, Ethan Coen",
-    "genres": [
-      "Thriller",
-      "Crime & Mystery"
-    ],
-    "collections": [
-      "underrated-gems",
-      "cult-classics"
-    ],
-    "recognitionLevel": "cult classic",
-    "imdbId": "tt0086979",
-    "imdbRating": 7.5,
-    "imdbVotes": 116276,
-    "rating": 7.5,
-    "ratingSource": "IMDb",
-    "ratingVerifiedAt": "2026-12-30",
-    "posterUrl": "https://m.media-amazon.com/images/M/MV5BNTYxNWY5ODktYWRkOC00NDdkLWIwOGQtOWY5YWQ1N2Q3OWViXkEyXkFqcGc@._V1_SX600.jpg",
-    "posterSource": "IMDb",
-    "imdbUrl": "https://www.imdb.com/title/tt0086979/",
-    "tmdbUrl": "https://www.themoviedb.org/movie/11368",
-    "synopsis": "A murder-for-hire scheme spirals into betrayal and confusion.",
-    "personalRecommendation": "Distinctive filmmaking with lingering atmosphere, visual craft, and a voice you rarely encounter in mainstream releases.",
-    "whyTanixRecommends": "Distinctive filmmaking with lingering atmosphere, visual craft, and a voice you rarely encounter in mainstream releases.",
-    "watched": false,
-    "recommended": true,
-    "hiddenGem": true,
-    "topPick": false,
-    "featured": false,
-    "needsReview": false,
-    "createdAt": "2026-12-30T05:42:31.279Z",
-    "updatedAt": "2026-12-30T05:42:31.279Z"
-  },
-  {
     "id": "the-guilty-2018",
     "title": "The Guilty",
     "year": 2018,
@@ -4659,7 +3619,8 @@
     "director": "Gustav Möller",
     "genres": [
       "Thriller",
-      "Crime & Mystery"
+      "Crime & Mystery",
+      "Hidden Gems"
     ],
     "collections": [
       "underrated-gems",
@@ -4699,7 +3660,8 @@
     "genres": [
       "Romance",
       "Comedy",
-      "Drama"
+      "Drama",
+      "Hidden Gems"
     ],
     "collections": [
       "underrated-gems"
@@ -4738,7 +3700,8 @@
     "genres": [
       "Fantasy",
       "Comedy",
-      "Horror"
+      "Horror",
+      "Hidden Gems"
     ],
     "collections": [
       "underrated-gems",
@@ -4777,7 +3740,8 @@
     "director": "Tomm Moore, Nora Twomey",
     "genres": [
       "Fantasy",
-      "Adventure"
+      "Adventure",
+      "Hidden Gems"
     ],
     "collections": [
       "underrated-gems",
@@ -4816,7 +3780,8 @@
     "director": "Manish Gupta",
     "genres": [
       "Crime & Mystery",
-      "Thriller"
+      "Thriller",
+      "Hidden Gems"
     ],
     "collections": [
       "underrated-gems"
@@ -4845,46 +3810,6 @@
     "updatedAt": "2026-12-30T05:42:31.279Z"
   },
   {
-    "id": "the-long-goodbye-1973",
-    "title": "The Long Goodbye",
-    "year": 1973,
-    "industry": "Hollywood",
-    "language": "English",
-    "country": "United States",
-    "director": "Robert Altman",
-    "genres": [
-      "Crime & Mystery",
-      "Drama"
-    ],
-    "collections": [
-      "underrated-gems",
-      "cult-classics",
-      "all-time-classics"
-    ],
-    "recognitionLevel": "cult classic",
-    "imdbId": "tt0070334",
-    "imdbRating": 7.5,
-    "imdbVotes": 46095,
-    "rating": 7.5,
-    "ratingSource": "IMDb",
-    "ratingVerifiedAt": "2026-12-30",
-    "posterUrl": "https://m.media-amazon.com/images/M/MV5BMGQwZTBjMGQtNjUzMy00Zjg1LWE5OTktNmM4MjNhZmUxZjk4XkEyXkFqcGc@._V1_SX600.jpg",
-    "posterSource": "IMDb",
-    "imdbUrl": "https://www.imdb.com/title/tt0070334/",
-    "tmdbUrl": "https://www.themoviedb.org/movie/1847",
-    "synopsis": "A private detective becomes involved in a murder investigation.",
-    "personalRecommendation": "Distinctive filmmaking with lingering atmosphere, visual craft, and a voice you rarely encounter in mainstream releases.",
-    "whyTanixRecommends": "Distinctive filmmaking with lingering atmosphere, visual craft, and a voice you rarely encounter in mainstream releases.",
-    "watched": false,
-    "recommended": true,
-    "hiddenGem": true,
-    "topPick": true,
-    "featured": false,
-    "needsReview": false,
-    "createdAt": "2026-12-30T05:42:31.279Z",
-    "updatedAt": "2026-12-30T05:42:31.279Z"
-  },
-  {
     "id": "trapped-2016",
     "title": "Trapped",
     "year": 2016,
@@ -4895,7 +3820,8 @@
     "genres": [
       "Adventure",
       "Thriller",
-      "Drama"
+      "Drama",
+      "Hidden Gems"
     ],
     "collections": [
       "underrated-gems",
@@ -4934,7 +3860,8 @@
     "director": "Pakhi Tyrewala",
     "genres": [
       "Adventure",
-      "Drama"
+      "Drama",
+      "Hidden Gems"
     ],
     "collections": [
       "underrated-gems",
@@ -4964,85 +3891,123 @@
     "updatedAt": "2026-12-30T05:42:31.279Z"
   },
   {
-    "id": "fallen-angels-1995",
-    "title": "Fallen Angels",
-    "year": 1995,
-    "industry": "World Cinema",
-    "language": "Cantonese",
-    "country": "Hong Kong",
-    "director": "Wong Kar-wai",
+    "id": "ramprasad-ki-tehrvi-2019",
+    "title": "Ramprasad Ki Tehrvi",
+    "year": 2019,
+    "industry": "Bollywood",
+    "language": "Hindi",
+    "country": "India",
+    "director": "Seema Bhargav",
     "genres": [
-      "Crime & Mystery",
       "Drama",
-      "Romance"
-    ],
-    "collections": [
-      "cult-classics",
-      "arthouse-cinema",
-      "world-cinema"
-    ],
-    "recognitionLevel": "cult classic",
-    "imdbId": "tt0112913",
-    "imdbRating": 7.5,
-    "imdbVotes": 62644,
-    "rating": 7.5,
-    "ratingSource": "IMDb",
-    "ratingVerifiedAt": "2026-12-30",
-    "posterUrl": "https://m.media-amazon.com/images/M/MV5BMWI3MDk4N2ItNzU2NS00Zjc5LWIxMDYtMGNmZmM2YzMzMDk3XkEyXkFqcGc@._V1_SX600.jpg",
-    "posterSource": "IMDb",
-    "imdbUrl": "https://www.imdb.com/title/tt0112913/",
-    "tmdbUrl": "https://www.themoviedb.org/movie/11220",
-    "synopsis": "Interconnected lives of criminals and lonely individuals unfold through the neon-lit streets of Hong Kong.",
-    "personalRecommendation": "Distinctive filmmaking with lingering atmosphere, visual craft, and a voice you rarely encounter in mainstream releases.",
-    "whyTanixRecommends": "Distinctive filmmaking with lingering atmosphere, visual craft, and a voice you rarely encounter in mainstream releases.",
-    "watched": false,
-    "recommended": true,
-    "hiddenGem": false,
-    "topPick": false,
-    "featured": false,
-    "needsReview": false,
-    "createdAt": "2026-12-30T05:42:31.279Z",
-    "updatedAt": "2026-12-30T05:42:31.279Z"
-  },
-  {
-    "id": "thief-1981",
-    "title": "Thief",
-    "year": 1981,
-    "industry": "Hollywood",
-    "language": "English",
-    "country": "United States",
-    "director": "Michael Mann",
-    "genres": [
-      "Action",
-      "Crime & Mystery",
-      "Thriller"
+      "Comedy",
+      "Hidden Gems"
     ],
     "collections": [
       "underrated-gems",
-      "cult-classics"
+      "modern-hidden-gems"
     ],
-    "recognitionLevel": "cult classic",
-    "imdbId": "tt0083190",
+    "recognitionLevel": "underappreciated",
+    "imdbId": "tt10196464",
     "imdbRating": 7.4,
-    "imdbVotes": 53622,
+    "imdbVotes": 7296,
     "rating": 7.4,
     "ratingSource": "IMDb",
     "ratingVerifiedAt": "2026-12-30",
-    "posterUrl": "https://m.media-amazon.com/images/M/MV5BNzk2MGQ3NjMtNDc4Yy00NzEwLTk5ZDQtNzYwMjhmMzcwN2JiXkEyXkFqcGc@._V1_SX600.jpg",
+    "posterUrl": "https://m.media-amazon.com/images/M/MV5BZjRkMzEzYWYtMjNhYy00MzgyLWI5YzgtOTNiZjg3YTZmOTQwXkEyXkFqcGc@._V1_SX600.jpg",
     "posterSource": "IMDb",
-    "imdbUrl": "https://www.imdb.com/title/tt0083190/",
-    "tmdbUrl": "https://www.themoviedb.org/movie/11524",
-    "synopsis": "A professional safecracker attempts one final major heist.",
-    "personalRecommendation": "Distinctive filmmaking with lingering atmosphere, visual craft, and a voice you rarely encounter in mainstream releases.",
-    "whyTanixRecommends": "Distinctive filmmaking with lingering atmosphere, visual craft, and a voice you rarely encounter in mainstream releases.",
+    "imdbUrl": "https://www.imdb.com/title/tt10196464/",
+    "tmdbUrl": "https://www.themoviedb.org/movie/643807",
+    "synopsis": "A sprawling Indian family reunites for thirteen days of mourning, exposing unspoken rivalries and warmth.",
+    "personalRecommendation": "Selected specifically as an overlooked, rewarding modern gem worth discovering.",
+    "whyTanixRecommends": "Selected specifically as an overlooked, rewarding modern gem worth discovering.",
     "watched": false,
     "recommended": true,
     "hiddenGem": true,
     "topPick": false,
     "featured": false,
     "needsReview": false,
-    "createdAt": "2026-12-30T05:42:31.279Z",
-    "updatedAt": "2026-12-30T05:42:31.279Z"
+    "createdAt": "2026-12-30T05:51:39.721Z",
+    "updatedAt": "2026-12-30T05:51:39.721Z"
+  },
+  {
+    "id": "the-rider-2017",
+    "title": "The Rider",
+    "year": 2017,
+    "industry": "Hollywood",
+    "language": "English",
+    "country": "United States",
+    "director": "Chloé Zhao",
+    "genres": [
+      "Drama",
+      "Hidden Gems"
+    ],
+    "collections": [
+      "underrated-gems",
+      "modern-hidden-gems"
+    ],
+    "recognitionLevel": "underappreciated",
+    "imdbId": "tt6217608",
+    "imdbRating": 7.4,
+    "imdbVotes": 22531,
+    "rating": 7.4,
+    "ratingSource": "IMDb",
+    "ratingVerifiedAt": "2026-12-30",
+    "posterUrl": "https://m.media-amazon.com/images/M/MV5BMjQ3ODM5MjY2N15BMl5BanBnXkFtZTgwOTU5MjM4NDM@._V1_SX600.jpg",
+    "posterSource": "IMDb",
+    "imdbUrl": "https://www.imdb.com/title/tt6217608/",
+    "tmdbUrl": "https://www.themoviedb.org/movie/453278",
+    "synopsis": "After a near-fatal rodeo injury, a young cowboy searches for a new identity on the plains.",
+    "personalRecommendation": "Selected specifically as an overlooked, rewarding modern gem worth discovering.",
+    "whyTanixRecommends": "Selected specifically as an overlooked, rewarding modern gem worth discovering.",
+    "watched": false,
+    "recommended": true,
+    "hiddenGem": true,
+    "topPick": false,
+    "featured": false,
+    "needsReview": false,
+    "createdAt": "2026-12-30T05:51:39.721Z",
+    "updatedAt": "2026-12-30T05:51:39.721Z"
+  },
+  {
+    "id": "nocturnal-animals-2016",
+    "title": "Nocturnal Animals",
+    "year": 2016,
+    "industry": "Hollywood",
+    "language": "English",
+    "country": "United States",
+    "director": "Tom Ford",
+    "genres": [
+      "Thriller",
+      "Drama",
+      "Hidden Gems"
+    ],
+    "collections": [
+      "underrated-gems",
+      "modern-hidden-gems"
+    ],
+    "recognitionLevel": "underappreciated",
+    "imdbId": "tt4550098",
+    "imdbRating": 7.4,
+    "imdbVotes": 352660,
+    "rating": 7.4,
+    "ratingSource": "IMDb",
+    "ratingVerifiedAt": "2026-12-30",
+    "posterUrl": "https://m.media-amazon.com/images/M/MV5BMTYwMzMwMzgxNl5BMl5BanBnXkFtZTgwMTA0MTUzMDI@._V1_SX600.jpg",
+    "posterSource": "IMDb",
+    "imdbUrl": "https://www.imdb.com/title/tt4550098/",
+    "tmdbUrl": "https://www.themoviedb.org/movie/340666",
+    "synopsis": "An art gallery owner is shaken by a violent novel sent to her by her estranged ex-husband.",
+    "personalRecommendation": "Selected specifically as an overlooked, rewarding modern gem worth discovering.",
+    "whyTanixRecommends": "Selected specifically as an overlooked, rewarding modern gem worth discovering.",
+    "watched": false,
+    "recommended": true,
+    "hiddenGem": true,
+    "topPick": false,
+    "featured": false,
+    "needsReview": false,
+    "createdAt": "2026-12-30T05:51:39.721Z",
+    "updatedAt": "2026-12-30T05:51:39.721Z"
   },
   {
     "id": "the-nice-guys-2016",
@@ -5058,7 +4023,6 @@
       "Action"
     ],
     "collections": [
-      "underrated-gems",
       "cult-classics"
     ],
     "recognitionLevel": "cult classic",
@@ -5077,7 +4041,7 @@
     "whyTanixRecommends": "Distinctive filmmaking with lingering atmosphere, visual craft, and a voice you rarely encounter in mainstream releases.",
     "watched": false,
     "recommended": true,
-    "hiddenGem": true,
+    "hiddenGem": false,
     "topPick": true,
     "featured": false,
     "needsReview": false,
@@ -5094,7 +4058,8 @@
     "director": "Shane Black",
     "genres": [
       "Comedy",
-      "Crime & Mystery"
+      "Crime & Mystery",
+      "Hidden Gems"
     ],
     "collections": [
       "underrated-gems",
@@ -5133,7 +4098,8 @@
     "director": "Konkona Sen Sharma",
     "genres": [
       "Drama",
-      "Thriller"
+      "Thriller",
+      "Hidden Gems"
     ],
     "collections": [
       "underrated-gems",
@@ -5173,7 +4139,8 @@
     "director": "Vikram Kumar",
     "genres": [
       "Thriller",
-      "Horror"
+      "Horror",
+      "Hidden Gems"
     ],
     "collections": [
       "underrated-gems",
@@ -5203,47 +4170,6 @@
     "updatedAt": "2026-12-30T05:42:31.279Z"
   },
   {
-    "id": "jacob-s-ladder-1990",
-    "title": "Jacob's Ladder",
-    "year": 1990,
-    "industry": "Hollywood",
-    "language": "English",
-    "country": "United States",
-    "director": "Adrian Lyne",
-    "genres": [
-      "Horror",
-      "Thriller"
-    ],
-    "collections": [
-      "underrated-gems",
-      "psychological-cinema",
-      "mind-bending",
-      "cult-classics"
-    ],
-    "recognitionLevel": "cult classic",
-    "imdbId": "tt0099871",
-    "imdbRating": 7.4,
-    "imdbVotes": 132695,
-    "rating": 7.4,
-    "ratingSource": "IMDb",
-    "ratingVerifiedAt": "2026-12-30",
-    "posterUrl": "https://m.media-amazon.com/images/M/MV5BNjUwMTU2ODgxOF5BMl5BanBnXkFtZTgwMjU1NTk4NjE@._V1_SX600.jpg",
-    "posterSource": "IMDb",
-    "imdbUrl": "https://www.imdb.com/title/tt0099871/",
-    "tmdbUrl": "https://www.themoviedb.org/movie/2291",
-    "synopsis": "A Vietnam veteran struggles to distinguish reality from terrifying hallucinations.",
-    "personalRecommendation": "Distinctive filmmaking with lingering atmosphere, visual craft, and a voice you rarely encounter in mainstream releases.",
-    "whyTanixRecommends": "Distinctive filmmaking with lingering atmosphere, visual craft, and a voice you rarely encounter in mainstream releases.",
-    "watched": false,
-    "recommended": true,
-    "hiddenGem": true,
-    "topPick": false,
-    "featured": false,
-    "needsReview": false,
-    "createdAt": "2026-12-30T05:42:31.279Z",
-    "updatedAt": "2026-12-30T05:42:31.279Z"
-  },
-  {
     "id": "socha-na-tha-2005",
     "title": "Socha Na Tha",
     "year": 2005,
@@ -5253,7 +4179,8 @@
     "director": "Imtiaz Ali",
     "genres": [
       "Romance",
-      "Comedy"
+      "Comedy",
+      "Hidden Gems"
     ],
     "collections": [
       "underrated-gems"
@@ -5291,7 +4218,8 @@
     "director": "Onir",
     "genres": [
       "Romance",
-      "Drama"
+      "Drama",
+      "Hidden Gems"
     ],
     "collections": [
       "underrated-gems"
@@ -5329,7 +4257,8 @@
     "director": "Michael Spierig, Peter Spierig",
     "genres": [
       "Science Fiction",
-      "Thriller"
+      "Thriller",
+      "Hidden Gems"
     ],
     "collections": [
       "underrated-gems",
@@ -5359,46 +4288,6 @@
     "updatedAt": "2026-12-30T05:42:31.279Z"
   },
   {
-    "id": "the-city-of-lost-children-1995",
-    "title": "The City of Lost Children",
-    "year": 1995,
-    "industry": "Hollywood",
-    "language": "French",
-    "country": "France",
-    "director": "Jean-Pierre Jeunet, Marc Caro",
-    "genres": [
-      "Fantasy",
-      "Science Fiction"
-    ],
-    "collections": [
-      "underrated-gems",
-      "cult-classics",
-      "world-cinema"
-    ],
-    "recognitionLevel": "cult classic",
-    "imdbId": "tt0112682",
-    "imdbRating": 7.4,
-    "imdbVotes": 75853,
-    "rating": 7.4,
-    "ratingSource": "IMDb",
-    "ratingVerifiedAt": "2026-12-30",
-    "posterUrl": "https://m.media-amazon.com/images/M/MV5BMTc5YWUxOGUtYWQ2OC00ZTMyLWI5MTktNjNkZjNmZTA1OWYyXkEyXkFqcGc@._V1_SX600.jpg",
-    "posterSource": "IMDb",
-    "imdbUrl": "https://www.imdb.com/title/tt0112682/",
-    "tmdbUrl": "https://www.themoviedb.org/movie/902",
-    "synopsis": "A strange scientist steals children's dreams in a surreal fantasy world.",
-    "personalRecommendation": "Distinctive filmmaking with lingering atmosphere, visual craft, and a voice you rarely encounter in mainstream releases.",
-    "whyTanixRecommends": "Distinctive filmmaking with lingering atmosphere, visual craft, and a voice you rarely encounter in mainstream releases.",
-    "watched": false,
-    "recommended": true,
-    "hiddenGem": true,
-    "topPick": false,
-    "featured": false,
-    "needsReview": false,
-    "createdAt": "2026-12-30T05:42:31.279Z",
-    "updatedAt": "2026-12-30T05:42:31.279Z"
-  },
-  {
     "id": "a-monster-calls-2016",
     "title": "A Monster Calls",
     "year": 2016,
@@ -5408,7 +4297,8 @@
     "director": "J. A. Bayona",
     "genres": [
       "Fantasy",
-      "Drama"
+      "Drama",
+      "Hidden Gems"
     ],
     "collections": [
       "underrated-gems"
@@ -5447,7 +4337,8 @@
     "genres": [
       "Crime & Mystery",
       "Comedy",
-      "Thriller"
+      "Thriller",
+      "Hidden Gems"
     ],
     "collections": [
       "underrated-gems"
@@ -5560,6 +4451,46 @@
     "updatedAt": "2026-12-30T05:42:31.279Z"
   },
   {
+    "id": "take-shelter-2011",
+    "title": "Take Shelter",
+    "year": 2011,
+    "industry": "Hollywood",
+    "language": "English",
+    "country": "United States",
+    "director": "Jeff Nichols",
+    "genres": [
+      "Drama",
+      "Thriller",
+      "Hidden Gems"
+    ],
+    "collections": [
+      "underrated-gems",
+      "modern-hidden-gems"
+    ],
+    "recognitionLevel": "underappreciated",
+    "imdbId": "tt1675192",
+    "imdbRating": 7.3,
+    "imdbVotes": 118931,
+    "rating": 7.3,
+    "ratingSource": "IMDb",
+    "ratingVerifiedAt": "2026-12-30",
+    "posterUrl": "https://m.media-amazon.com/images/M/MV5BNzgzODA5MTU3MF5BMl5BanBnXkFtZTcwODY4MDEwNg@@._V1_SX600.jpg",
+    "posterSource": "IMDb",
+    "imdbUrl": "https://www.imdb.com/title/tt1675192/",
+    "tmdbUrl": "https://www.themoviedb.org/movie/64720",
+    "synopsis": "Plagued by apocalyptic visions, a family man pours his savings into a storm shelter.",
+    "personalRecommendation": "Selected specifically as an overlooked, rewarding modern gem worth discovering.",
+    "whyTanixRecommends": "Selected specifically as an overlooked, rewarding modern gem worth discovering.",
+    "watched": false,
+    "recommended": true,
+    "hiddenGem": true,
+    "topPick": false,
+    "featured": false,
+    "needsReview": false,
+    "createdAt": "2026-12-30T05:51:39.721Z",
+    "updatedAt": "2026-12-30T05:51:39.721Z"
+  },
+  {
     "id": "mard-ko-dard-nahi-hota-2018",
     "title": "Mard Ko Dard Nahi Hota",
     "year": 2018,
@@ -5569,7 +4500,8 @@
     "director": "Vasan Bala",
     "genres": [
       "Action",
-      "Comedy"
+      "Comedy",
+      "Hidden Gems"
     ],
     "collections": [
       "underrated-gems",
@@ -5609,7 +4541,8 @@
     "genres": [
       "Action",
       "Drama",
-      "Romance"
+      "Romance",
+      "Hidden Gems"
     ],
     "collections": [
       "underrated-gems",
@@ -5648,7 +4581,8 @@
     "director": "Armando Iannucci",
     "genres": [
       "Comedy",
-      "Drama"
+      "Drama",
+      "Hidden Gems"
     ],
     "collections": [
       "underrated-gems"
@@ -5686,7 +4620,8 @@
     "director": "Derek Cianfrance",
     "genres": [
       "Drama",
-      "Romance"
+      "Romance",
+      "Hidden Gems"
     ],
     "collections": [
       "underrated-gems"
@@ -5723,7 +4658,8 @@
     "country": "United States",
     "director": "Jim Jarmusch",
     "genres": [
-      "Drama"
+      "Drama",
+      "Hidden Gems"
     ],
     "collections": [
       "underrated-gems",
@@ -5763,7 +4699,8 @@
     "director": "Anurag Kashyap",
     "genres": [
       "Thriller",
-      "Drama"
+      "Drama",
+      "Hidden Gems"
     ],
     "collections": [
       "underrated-gems",
@@ -5804,7 +4741,8 @@
     "director": "Anurag Kashyap",
     "genres": [
       "Thriller",
-      "Crime & Mystery"
+      "Crime & Mystery",
+      "Hidden Gems"
     ],
     "collections": [
       "underrated-gems",
@@ -5844,7 +4782,8 @@
     "genres": [
       "Thriller",
       "Crime & Mystery",
-      "Drama"
+      "Drama",
+      "Hidden Gems"
     ],
     "collections": [
       "underrated-gems",
@@ -5883,7 +4822,8 @@
     "director": "Prawaal Raman",
     "genres": [
       "Horror",
-      "Thriller"
+      "Thriller",
+      "Hidden Gems"
     ],
     "collections": [
       "underrated-gems",
@@ -5926,10 +4866,7 @@
       "Comedy",
       "Drama"
     ],
-    "collections": [
-      "underrated-gems",
-      "modern-hidden-gems"
-    ],
+    "collections": [],
     "recognitionLevel": "underappreciated",
     "imdbId": "tt0359950",
     "imdbRating": 7.3,
@@ -5946,7 +4883,7 @@
     "whyTanixRecommends": "A sharp, rewarding modern discovery for viewers ready to step past standard recommendation feeds.",
     "watched": false,
     "recommended": true,
-    "hiddenGem": true,
+    "hiddenGem": false,
     "topPick": false,
     "featured": false,
     "needsReview": false,
@@ -5963,7 +4900,8 @@
     "director": "Emilio Estevez",
     "genres": [
       "Adventure",
-      "Drama"
+      "Drama",
+      "Hidden Gems"
     ],
     "collections": [
       "underrated-gems"
@@ -6001,7 +4939,8 @@
     "director": "Steven Spielberg",
     "genres": [
       "Adventure",
-      "Crime & Mystery"
+      "Crime & Mystery",
+      "Hidden Gems"
     ],
     "collections": [
       "underrated-gems"
@@ -6040,7 +4979,8 @@
     "genres": [
       "Horror",
       "Thriller",
-      "Drama"
+      "Drama",
+      "Hidden Gems"
     ],
     "collections": [
       "modern-hidden-gems",
@@ -6072,43 +5012,44 @@
     "updatedAt": "2026-12-30T05:42:31.279Z"
   },
   {
-    "id": "ronin-1998",
-    "title": "Ronin",
-    "year": 1998,
-    "industry": "Hollywood",
-    "language": "English",
-    "country": "United States",
-    "director": "John Frankenheimer",
+    "id": "eeb-allay-ooo-2019",
+    "title": "Eeb Allay Ooo!",
+    "year": 2019,
+    "industry": "Bollywood",
+    "language": "Hindi",
+    "country": "India",
+    "director": "",
     "genres": [
-      "Action",
-      "Thriller",
-      "Crime & Mystery"
+      "Comedy",
+      "Drama",
+      "Hidden Gems"
     ],
     "collections": [
-      "underrated-gems"
+      "underrated-gems",
+      "modern-hidden-gems"
     ],
     "recognitionLevel": "underappreciated",
-    "imdbId": "tt0122690",
+    "imdbId": "tt9343754",
     "imdbRating": 7.2,
-    "imdbVotes": 211728,
+    "imdbVotes": 1932,
     "rating": 7.2,
     "ratingSource": "IMDb",
     "ratingVerifiedAt": "2026-12-30",
-    "posterUrl": "https://m.media-amazon.com/images/M/MV5BYzU0MDEwOGMtZWFlMy00ZjllLWFmMWQtYWIxN2M1YmU5ZWQwXkEyXkFqcGc@._V1_SX600.jpg",
+    "posterUrl": "https://m.media-amazon.com/images/M/MV5BZDQ0ZjhkNjctNjZkMC00ZDY5LWE2M2MtZWEyNDg1N2Y4ZjIzXkEyXkFqcGc@._V1_SX600.jpg",
     "posterSource": "IMDb",
-    "imdbUrl": "https://www.imdb.com/title/tt0122690/",
-    "tmdbUrl": "https://www.themoviedb.org/movie/8195",
-    "synopsis": "Former intelligence operatives compete to steal a mysterious briefcase.",
-    "personalRecommendation": "Selected for TANIX's curated Action shelf as an underappreciated, cult, or lesser-discussed entry worth seeking out.",
-    "whyTanixRecommends": "Selected for TANIX's curated Action shelf as an underappreciated, cult, or lesser-discussed entry worth seeking out.",
+    "imdbUrl": "https://www.imdb.com/title/tt9343754/",
+    "tmdbUrl": "https://www.themoviedb.org/movie/638665",
+    "synopsis": "A migrant in Delhi takes a bizarre job scaring monkeys away from government buildings.",
+    "personalRecommendation": "Selected specifically as an overlooked, rewarding modern gem worth discovering.",
+    "whyTanixRecommends": "Selected specifically as an overlooked, rewarding modern gem worth discovering.",
     "watched": false,
     "recommended": true,
     "hiddenGem": true,
     "topPick": false,
     "featured": false,
     "needsReview": false,
-    "createdAt": "2026-12-30T05:42:31.279Z",
-    "updatedAt": "2026-12-30T05:42:31.279Z"
+    "createdAt": "2026-12-30T05:51:39.721Z",
+    "updatedAt": "2026-12-30T05:51:39.721Z"
   },
   {
     "id": "the-man-from-u-n-c-l-e-2015",
@@ -6121,7 +5062,8 @@
     "genres": [
       "Comedy",
       "Action",
-      "Adventure"
+      "Adventure",
+      "Hidden Gems"
     ],
     "collections": [
       "underrated-gems"
@@ -6159,7 +5101,8 @@
     "director": "Chris Morris",
     "genres": [
       "Comedy",
-      "Crime & Mystery"
+      "Crime & Mystery",
+      "Hidden Gems"
     ],
     "collections": [
       "underrated-gems",
@@ -6198,7 +5141,8 @@
     "director": "Navdeep Singh",
     "genres": [
       "Thriller",
-      "Crime & Mystery"
+      "Crime & Mystery",
+      "Hidden Gems"
     ],
     "collections": [
       "underrated-gems"
@@ -6236,7 +5180,8 @@
     "director": "Neil Marshall",
     "genres": [
       "Horror",
-      "Adventure"
+      "Adventure",
+      "Hidden Gems"
     ],
     "collections": [
       "underrated-gems",
@@ -6276,7 +5221,8 @@
     "genres": [
       "Romance",
       "Comedy",
-      "Adventure"
+      "Adventure",
+      "Hidden Gems"
     ],
     "collections": [
       "underrated-gems"
@@ -6305,45 +5251,6 @@
     "updatedAt": "2026-12-30T05:42:31.279Z"
   },
   {
-    "id": "koi-mil-gaya-2003",
-    "title": "Koi... Mil Gaya",
-    "year": 2003,
-    "industry": "Bollywood",
-    "language": "Hindi",
-    "country": "India",
-    "director": "Rakesh Roshan",
-    "genres": [
-      "Science Fiction",
-      "Drama"
-    ],
-    "collections": [
-      "underrated-gems",
-      "popular-masterpieces"
-    ],
-    "recognitionLevel": "mainstream classic",
-    "imdbId": "tt0254481",
-    "imdbRating": 7.2,
-    "imdbVotes": 32621,
-    "rating": 7.2,
-    "ratingSource": "IMDb",
-    "ratingVerifiedAt": "2026-12-30",
-    "posterUrl": "https://m.media-amazon.com/images/M/MV5BMjkwM2IyZmUtNjdmZi00MWY5LWFiZWYtM2E0NmU3ZjQ4OWUyXkEyXkFqcGc@._V1_SX600.jpg",
-    "posterSource": "IMDb",
-    "imdbUrl": "https://www.imdb.com/title/tt0254481/",
-    "tmdbUrl": "https://www.themoviedb.org/movie/25516",
-    "synopsis": "A young man befriends an extraterrestrial visitor.",
-    "personalRecommendation": "A cornerstone of Indian cinema that earns its reputation on every rewatch.",
-    "whyTanixRecommends": "A cornerstone of Indian cinema that earns its reputation on every rewatch.",
-    "watched": false,
-    "recommended": true,
-    "hiddenGem": true,
-    "topPick": false,
-    "featured": false,
-    "needsReview": false,
-    "createdAt": "2026-12-30T05:42:31.279Z",
-    "updatedAt": "2026-12-30T05:42:31.279Z"
-  },
-  {
     "id": "sunshine-2007",
     "title": "Sunshine",
     "year": 2007,
@@ -6353,7 +5260,8 @@
     "director": "Danny Boyle",
     "genres": [
       "Science Fiction",
-      "Thriller"
+      "Thriller",
+      "Hidden Gems"
     ],
     "collections": [
       "underrated-gems"
@@ -6382,46 +5290,6 @@
     "updatedAt": "2026-12-30T05:42:31.279Z"
   },
   {
-    "id": "strange-days-1995",
-    "title": "Strange Days",
-    "year": 1995,
-    "industry": "Hollywood",
-    "language": "English",
-    "country": "United States",
-    "director": "Kathryn Bigelow",
-    "genres": [
-      "Science Fiction",
-      "Thriller",
-      "Crime & Mystery"
-    ],
-    "collections": [
-      "underrated-gems",
-      "cult-classics"
-    ],
-    "recognitionLevel": "cult classic",
-    "imdbId": "tt0114558",
-    "imdbRating": 7.2,
-    "imdbVotes": 87872,
-    "rating": 7.2,
-    "ratingSource": "IMDb",
-    "ratingVerifiedAt": "2026-12-30",
-    "posterUrl": "https://m.media-amazon.com/images/M/MV5BNzk1NGY4ZGUtYzllYy00ODM0LTljNmItYTY5NGI4YWQxNTQxXkEyXkFqcGc@._V1_SX600.jpg",
-    "posterSource": "IMDb",
-    "imdbUrl": "https://www.imdb.com/title/tt0114558/",
-    "tmdbUrl": "https://www.themoviedb.org/movie/281",
-    "synopsis": "A black-market dealer of recorded experiences uncovers a dangerous conspiracy.",
-    "personalRecommendation": "Distinctive filmmaking with lingering atmosphere, visual craft, and a voice you rarely encounter in mainstream releases.",
-    "whyTanixRecommends": "Distinctive filmmaking with lingering atmosphere, visual craft, and a voice you rarely encounter in mainstream releases.",
-    "watched": false,
-    "recommended": true,
-    "hiddenGem": true,
-    "topPick": false,
-    "featured": false,
-    "needsReview": false,
-    "createdAt": "2026-12-30T05:42:31.279Z",
-    "updatedAt": "2026-12-30T05:42:31.279Z"
-  },
-  {
     "id": "ittefaq-2017",
     "title": "Ittefaq",
     "year": 2017,
@@ -6431,7 +5299,8 @@
     "director": "",
     "genres": [
       "Crime & Mystery",
-      "Thriller"
+      "Thriller",
+      "Hidden Gems"
     ],
     "collections": [
       "underrated-gems"
@@ -6469,7 +5338,8 @@
     "director": "Kogonada",
     "genres": [
       "Drama",
-      "Romance"
+      "Romance",
+      "Hidden Gems"
     ],
     "collections": [
       "modern-hidden-gems",
@@ -6500,6 +5370,85 @@
     "updatedAt": "2026-12-30T05:42:31.279Z"
   },
   {
+    "id": "soni-2018",
+    "title": "Soni",
+    "year": 2018,
+    "industry": "Bollywood",
+    "language": "Hindi",
+    "country": "India",
+    "director": "",
+    "genres": [
+      "Drama",
+      "Crime & Mystery",
+      "Hidden Gems"
+    ],
+    "collections": [
+      "underrated-gems",
+      "modern-hidden-gems"
+    ],
+    "recognitionLevel": "underappreciated",
+    "imdbId": "tt6078866",
+    "imdbRating": 7.1,
+    "imdbVotes": 3238,
+    "rating": 7.1,
+    "ratingSource": "IMDb",
+    "ratingVerifiedAt": "2026-12-30",
+    "posterUrl": "https://m.media-amazon.com/images/M/MV5BOTM2MjIwODktZTcwMS00MTUwLTliYWQtYjU5ZDJlY2FhZTVkXkEyXkFqcGc@._V1_SX600.jpg",
+    "posterSource": "IMDb",
+    "imdbUrl": "https://www.imdb.com/title/tt6078866/",
+    "tmdbUrl": "https://www.themoviedb.org/movie/539036",
+    "synopsis": "A hot-headed policewoman and her calm superintendent navigate crime and everyday prejudice in Delhi.",
+    "personalRecommendation": "Selected specifically as an overlooked, rewarding modern gem worth discovering.",
+    "whyTanixRecommends": "Selected specifically as an overlooked, rewarding modern gem worth discovering.",
+    "watched": false,
+    "recommended": true,
+    "hiddenGem": true,
+    "topPick": false,
+    "featured": false,
+    "needsReview": false,
+    "createdAt": "2026-12-30T05:51:39.721Z",
+    "updatedAt": "2026-12-30T05:51:39.721Z"
+  },
+  {
+    "id": "leave-no-trace-2018",
+    "title": "Leave No Trace",
+    "year": 2018,
+    "industry": "Hollywood",
+    "language": "English",
+    "country": "United States",
+    "director": "Debra Granik",
+    "genres": [
+      "Drama",
+      "Hidden Gems"
+    ],
+    "collections": [
+      "underrated-gems",
+      "modern-hidden-gems"
+    ],
+    "recognitionLevel": "underappreciated",
+    "imdbId": "tt3892172",
+    "imdbRating": 7.1,
+    "imdbVotes": 71416,
+    "rating": 7.1,
+    "ratingSource": "IMDb",
+    "ratingVerifiedAt": "2026-12-30",
+    "posterUrl": "https://m.media-amazon.com/images/M/MV5BMjE3OTI1MTU0OV5BMl5BanBnXkFtZTgwNTg1MzkzNTM@._V1_SX600.jpg",
+    "posterSource": "IMDb",
+    "imdbUrl": "https://www.imdb.com/title/tt3892172/",
+    "tmdbUrl": "https://www.themoviedb.org/movie/443463",
+    "synopsis": "A father and daughter living off the grid in Oregon are forced to confront modern society.",
+    "personalRecommendation": "Selected specifically as an overlooked, rewarding modern gem worth discovering.",
+    "whyTanixRecommends": "Selected specifically as an overlooked, rewarding modern gem worth discovering.",
+    "watched": false,
+    "recommended": true,
+    "hiddenGem": true,
+    "topPick": false,
+    "featured": false,
+    "needsReview": false,
+    "createdAt": "2026-12-30T05:51:39.721Z",
+    "updatedAt": "2026-12-30T05:51:39.721Z"
+  },
+  {
     "id": "khuda-haafiz-2020",
     "title": "Khuda Haafiz",
     "year": 2020,
@@ -6509,7 +5458,8 @@
     "director": "Faruk Kabir",
     "genres": [
       "Action",
-      "Thriller"
+      "Thriller",
+      "Hidden Gems"
     ],
     "collections": [
       "underrated-gems"
@@ -6547,7 +5497,8 @@
     "director": "Pete Travis",
     "genres": [
       "Action",
-      "Science Fiction"
+      "Science Fiction",
+      "Hidden Gems"
     ],
     "collections": [
       "underrated-gems",
@@ -6585,7 +5536,8 @@
     "country": "India",
     "director": "Shubhashish Bhutiani",
     "genres": [
-      "Drama"
+      "Drama",
+      "Hidden Gems"
     ],
     "collections": [
       "underrated-gems",
@@ -6625,7 +5577,8 @@
     "director": "Jeremy Saulnier",
     "genres": [
       "Thriller",
-      "Crime & Mystery"
+      "Crime & Mystery",
+      "Hidden Gems"
     ],
     "collections": [
       "underrated-gems"
@@ -6654,84 +5607,6 @@
     "updatedAt": "2026-12-30T05:42:31.279Z"
   },
   {
-    "id": "the-changeling-1980",
-    "title": "The Changeling",
-    "year": 1980,
-    "industry": "Hollywood",
-    "language": "English",
-    "country": "Canada",
-    "director": "Peter Medak",
-    "genres": [
-      "Horror",
-      "Crime & Mystery"
-    ],
-    "collections": [
-      "underrated-gems",
-      "all-time-classics"
-    ],
-    "recognitionLevel": "underappreciated",
-    "imdbId": "tt0080516",
-    "imdbRating": 7.1,
-    "imdbVotes": 46096,
-    "rating": 7.1,
-    "ratingSource": "IMDb",
-    "ratingVerifiedAt": "2026-12-30",
-    "posterUrl": "https://m.media-amazon.com/images/M/MV5BNjMzZWFmZWEtNWE0My00MDcwLTg4YzItMTczOTJkN2Q2NGY0XkEyXkFqcGc@._V1_SX600.jpg",
-    "posterSource": "IMDb",
-    "imdbUrl": "https://www.imdb.com/title/tt0080516/",
-    "tmdbUrl": "https://www.themoviedb.org/movie/13550",
-    "synopsis": "A composer moves into a mansion haunted by a disturbing past.",
-    "personalRecommendation": "Selected for TANIX's curated Horror shelf as an underappreciated, cult, or lesser-discussed entry worth seeking out.",
-    "whyTanixRecommends": "Selected for TANIX's curated Horror shelf as an underappreciated, cult, or lesser-discussed entry worth seeking out.",
-    "watched": false,
-    "recommended": true,
-    "hiddenGem": true,
-    "topPick": true,
-    "featured": false,
-    "needsReview": false,
-    "createdAt": "2026-12-30T05:42:31.279Z",
-    "updatedAt": "2026-12-30T05:42:31.279Z"
-  },
-  {
-    "id": "black-christmas-1974",
-    "title": "Black Christmas",
-    "year": 1974,
-    "industry": "Hollywood",
-    "language": "English",
-    "country": "Canada",
-    "director": "Bob Clark",
-    "genres": [
-      "Horror",
-      "Thriller"
-    ],
-    "collections": [
-      "underrated-gems",
-      "cult-classics"
-    ],
-    "recognitionLevel": "cult classic",
-    "imdbId": "tt0071222",
-    "imdbRating": 7.1,
-    "imdbVotes": 58850,
-    "rating": 7.1,
-    "ratingSource": "IMDb",
-    "ratingVerifiedAt": "2026-12-30",
-    "posterUrl": "https://m.media-amazon.com/images/M/MV5BYmM3NWMwOWYtZWMwZS00OWE2LWE3NjEtZjZiZjU3NmU1MzY1XkEyXkFqcGc@._V1_SX600.jpg",
-    "posterSource": "IMDb",
-    "imdbUrl": "https://www.imdb.com/title/tt0071222/",
-    "tmdbUrl": "https://www.themoviedb.org/movie/16938",
-    "synopsis": "Sorority members receive threatening calls during their winter break.",
-    "personalRecommendation": "Distinctive filmmaking with lingering atmosphere, visual craft, and a voice you rarely encounter in mainstream releases.",
-    "whyTanixRecommends": "Distinctive filmmaking with lingering atmosphere, visual craft, and a voice you rarely encounter in mainstream releases.",
-    "watched": false,
-    "recommended": true,
-    "hiddenGem": true,
-    "topPick": false,
-    "featured": false,
-    "needsReview": false,
-    "createdAt": "2026-12-30T05:42:31.279Z",
-    "updatedAt": "2026-12-30T05:42:31.279Z"
-  },
-  {
     "id": "coherence-2013",
     "title": "Coherence",
     "year": 2013,
@@ -6741,7 +5616,8 @@
     "director": "James Ward Byrkit",
     "genres": [
       "Science Fiction",
-      "Thriller"
+      "Thriller",
+      "Hidden Gems"
     ],
     "collections": [
       "underrated-gems",
@@ -6772,46 +5648,6 @@
     "updatedAt": "2026-12-30T05:42:31.279Z"
   },
   {
-    "id": "the-adventures-of-baron-munchausen-1988",
-    "title": "The Adventures of Baron Munchausen",
-    "year": 1988,
-    "industry": "Hollywood",
-    "language": "English",
-    "country": "United Kingdom",
-    "director": "Terry Gilliam",
-    "genres": [
-      "Fantasy",
-      "Adventure",
-      "Comedy"
-    ],
-    "collections": [
-      "underrated-gems",
-      "cult-classics"
-    ],
-    "recognitionLevel": "cult classic",
-    "imdbId": "tt0096764",
-    "imdbRating": 7.1,
-    "imdbVotes": 60747,
-    "rating": 7.1,
-    "ratingSource": "IMDb",
-    "ratingVerifiedAt": "2026-12-30",
-    "posterUrl": "https://m.media-amazon.com/images/M/MV5BODY3NzNkMjQtNzliNi00MjdhLWI2NmEtMTY0NDM2ZWI3YTI2XkEyXkFqcGc@._V1_SX600.jpg",
-    "posterSource": "IMDb",
-    "imdbUrl": "https://www.imdb.com/title/tt0096764/",
-    "tmdbUrl": "https://www.themoviedb.org/movie/14506",
-    "synopsis": "An eccentric storyteller leads an extraordinary journey through impossible adventures.",
-    "personalRecommendation": "Distinctive filmmaking with lingering atmosphere, visual craft, and a voice you rarely encounter in mainstream releases.",
-    "whyTanixRecommends": "Distinctive filmmaking with lingering atmosphere, visual craft, and a voice you rarely encounter in mainstream releases.",
-    "watched": false,
-    "recommended": true,
-    "hiddenGem": true,
-    "topPick": false,
-    "featured": false,
-    "needsReview": false,
-    "createdAt": "2026-12-30T05:42:31.279Z",
-    "updatedAt": "2026-12-30T05:42:31.279Z"
-  },
-  {
     "id": "brick-2005",
     "title": "Brick",
     "year": 2005,
@@ -6821,7 +5657,8 @@
     "director": "Rian Johnson",
     "genres": [
       "Crime & Mystery",
-      "Thriller"
+      "Thriller",
+      "Hidden Gems"
     ],
     "collections": [
       "underrated-gems",
@@ -6860,7 +5697,8 @@
     "director": "Joachim Rønning, Espen Sandberg",
     "genres": [
       "Adventure",
-      "Drama"
+      "Drama",
+      "Hidden Gems"
     ],
     "collections": [
       "underrated-gems",
@@ -6899,7 +5737,8 @@
     "director": "John Curran",
     "genres": [
       "Adventure",
-      "Drama"
+      "Drama",
+      "Hidden Gems"
     ],
     "collections": [
       "underrated-gems",
@@ -6970,6 +5809,46 @@
     "updatedAt": "2026-12-30T05:42:31.279Z"
   },
   {
+    "id": "sulemani-keeda-2014",
+    "title": "Sulemani Keeda",
+    "year": 2014,
+    "industry": "Bollywood",
+    "language": "Hindi",
+    "country": "India",
+    "director": "Amit Masurkar",
+    "genres": [
+      "Comedy",
+      "Drama",
+      "Hidden Gems"
+    ],
+    "collections": [
+      "underrated-gems",
+      "modern-hidden-gems"
+    ],
+    "recognitionLevel": "underappreciated",
+    "imdbId": "tt2679480",
+    "imdbRating": 7,
+    "imdbVotes": 2712,
+    "rating": 7,
+    "ratingSource": "IMDb",
+    "ratingVerifiedAt": "2026-12-30",
+    "posterUrl": "https://m.media-amazon.com/images/M/MV5BMTUzOTEzOTgwOF5BMl5BanBnXkFtZTgwMDk1OTA1MzE@._V1_SX600.jpg",
+    "posterSource": "IMDb",
+    "imdbUrl": "https://www.imdb.com/title/tt2679480/",
+    "tmdbUrl": "https://www.themoviedb.org/movie/264206",
+    "synopsis": "Two struggling screenwriters wander Mumbai chasing their big break and questioning their friendships.",
+    "personalRecommendation": "Selected specifically as an overlooked, rewarding modern gem worth discovering.",
+    "whyTanixRecommends": "Selected specifically as an overlooked, rewarding modern gem worth discovering.",
+    "watched": false,
+    "recommended": true,
+    "hiddenGem": true,
+    "topPick": false,
+    "featured": false,
+    "needsReview": false,
+    "createdAt": "2026-12-30T05:51:39.721Z",
+    "updatedAt": "2026-12-30T05:51:39.721Z"
+  },
+  {
     "id": "mithya-2008",
     "title": "Mithya",
     "year": 2008,
@@ -6979,7 +5858,8 @@
     "director": "Rajat Kapoor",
     "genres": [
       "Comedy",
-      "Crime & Mystery"
+      "Crime & Mystery",
+      "Hidden Gems"
     ],
     "collections": [
       "underrated-gems"
@@ -7017,7 +5897,8 @@
     "director": "Joel Edgerton",
     "genres": [
       "Thriller",
-      "Crime & Mystery"
+      "Crime & Mystery",
+      "Hidden Gems"
     ],
     "collections": [
       "underrated-gems",
@@ -7047,44 +5928,6 @@
     "updatedAt": "2026-12-30T05:42:31.279Z"
   },
   {
-    "id": "raat-1992",
-    "title": "Raat",
-    "year": 1992,
-    "industry": "Bollywood",
-    "language": "Hindi",
-    "country": "India",
-    "director": "Ram Gopal Varma",
-    "genres": [
-      "Horror"
-    ],
-    "collections": [
-      "underrated-gems",
-      "cult-classics"
-    ],
-    "recognitionLevel": "cult classic",
-    "imdbId": "tt0266875",
-    "imdbRating": 7,
-    "imdbVotes": 1615,
-    "rating": 7,
-    "ratingSource": "IMDb",
-    "ratingVerifiedAt": "2026-12-30",
-    "posterUrl": "https://m.media-amazon.com/images/M/MV5BN2RmMDAwYTMtY2MyYi00OTkzLTlmNzgtMGQ2YTViNmYwNjhmXkEyXkFqcGc@._V1_SX600.jpg",
-    "posterSource": "IMDb",
-    "imdbUrl": "https://www.imdb.com/title/tt0266875/",
-    "tmdbUrl": "https://www.themoviedb.org/movie/228012",
-    "synopsis": "A family experiences terrifying events after moving into a new house.",
-    "personalRecommendation": "Distinctive filmmaking with lingering atmosphere, visual craft, and a voice you rarely encounter in mainstream releases.",
-    "whyTanixRecommends": "Distinctive filmmaking with lingering atmosphere, visual craft, and a voice you rarely encounter in mainstream releases.",
-    "watched": false,
-    "recommended": true,
-    "hiddenGem": true,
-    "topPick": false,
-    "featured": false,
-    "needsReview": false,
-    "createdAt": "2026-12-30T05:42:31.279Z",
-    "updatedAt": "2026-12-30T05:42:31.279Z"
-  },
-  {
     "id": "the-witch-2015",
     "title": "The Witch",
     "year": 2015,
@@ -7094,7 +5937,8 @@
     "director": "Robert Eggers",
     "genres": [
       "Horror",
-      "Drama"
+      "Drama",
+      "Hidden Gems"
     ],
     "collections": [
       "underrated-gems",
@@ -7134,7 +5978,8 @@
     "director": "Pål Aasdal, Martin Ledang",
     "genres": [
       "Romance",
-      "Drama"
+      "Drama",
+      "Hidden Gems"
     ],
     "collections": [
       "underrated-gems"
@@ -7172,7 +6017,8 @@
     "director": "James Ponsoldt",
     "genres": [
       "Romance",
-      "Drama"
+      "Drama",
+      "Hidden Gems"
     ],
     "collections": [
       "underrated-gems"
@@ -7211,7 +6057,8 @@
     "genres": [
       "Romance",
       "Science Fiction",
-      "Comedy"
+      "Comedy",
+      "Hidden Gems"
     ],
     "collections": [
       "underrated-gems",
@@ -7250,7 +6097,8 @@
     "director": "Robbie Grewal",
     "genres": [
       "Crime & Mystery",
-      "Thriller"
+      "Thriller",
+      "Hidden Gems"
     ],
     "collections": [
       "underrated-gems"
@@ -7289,7 +6137,8 @@
     "genres": [
       "Action",
       "Horror",
-      "Thriller"
+      "Thriller",
+      "Hidden Gems"
     ],
     "collections": [
       "underrated-gems",
@@ -7329,7 +6178,8 @@
     "genres": [
       "Action",
       "Thriller",
-      "Crime & Mystery"
+      "Crime & Mystery",
+      "Hidden Gems"
     ],
     "collections": [
       "underrated-gems",
@@ -7369,7 +6219,8 @@
     "genres": [
       "Action",
       "Crime & Mystery",
-      "Thriller"
+      "Thriller",
+      "Hidden Gems"
     ],
     "collections": [
       "underrated-gems",
@@ -7408,7 +6259,8 @@
     "director": "Shashant Shah",
     "genres": [
       "Comedy",
-      "Adventure"
+      "Adventure",
+      "Hidden Gems"
     ],
     "collections": [
       "underrated-gems"
@@ -7447,7 +6299,8 @@
     "genres": [
       "Crime & Mystery",
       "Comedy",
-      "Drama"
+      "Drama",
+      "Hidden Gems"
     ],
     "collections": [
       "underrated-gems"
@@ -7485,7 +6338,8 @@
     "director": "Ritesh Batra",
     "genres": [
       "Drama",
-      "Romance"
+      "Romance",
+      "Hidden Gems"
     ],
     "collections": [
       "underrated-gems",
@@ -7524,7 +6378,8 @@
     "country": "United Kingdom",
     "director": "Matt Palmer",
     "genres": [
-      "Thriller"
+      "Thriller",
+      "Hidden Gems"
     ],
     "collections": [
       "underrated-gems",
@@ -7563,7 +6418,8 @@
     "director": "Robert Connolly",
     "genres": [
       "Thriller",
-      "Crime & Mystery"
+      "Crime & Mystery",
+      "Hidden Gems"
     ],
     "collections": [
       "underrated-gems"
@@ -7601,7 +6457,8 @@
     "director": "Pawan Kripalani",
     "genres": [
       "Horror",
-      "Thriller"
+      "Thriller",
+      "Hidden Gems"
     ],
     "collections": [
       "underrated-gems",
@@ -7640,7 +6497,8 @@
     "director": "André Øvredal",
     "genres": [
       "Horror",
-      "Crime & Mystery"
+      "Crime & Mystery",
+      "Hidden Gems"
     ],
     "collections": [
       "underrated-gems"
@@ -7679,7 +6537,8 @@
     "genres": [
       "Science Fiction",
       "Action",
-      "Thriller"
+      "Thriller",
+      "Hidden Gems"
     ],
     "collections": [
       "underrated-gems"
@@ -7708,47 +6567,6 @@
     "updatedAt": "2026-12-30T05:42:31.279Z"
   },
   {
-    "id": "existenz-1999",
-    "title": "eXistenZ",
-    "year": 1999,
-    "industry": "Hollywood",
-    "language": "English",
-    "country": "Canada",
-    "director": "David Cronenberg",
-    "genres": [
-      "Science Fiction",
-      "Thriller",
-      "Horror"
-    ],
-    "collections": [
-      "underrated-gems",
-      "mind-bending",
-      "cult-classics"
-    ],
-    "recognitionLevel": "cult classic",
-    "imdbId": "tt0120907",
-    "imdbRating": 6.8,
-    "imdbVotes": 115641,
-    "rating": 6.8,
-    "ratingSource": "IMDb",
-    "ratingVerifiedAt": "2026-12-30",
-    "posterUrl": "https://m.media-amazon.com/images/M/MV5BZjk3MGRhN2EtN2IyYi00NjFkLWFmNTUtNWI3MzZiYjI2ZjRkXkEyXkFqcGc@._V1_SX600.jpg",
-    "posterSource": "IMDb",
-    "imdbUrl": "https://www.imdb.com/title/tt0120907/",
-    "tmdbUrl": "https://www.themoviedb.org/movie/1946",
-    "synopsis": "A game designer and trainee become trapped in a virtual reality experience.",
-    "personalRecommendation": "Distinctive filmmaking with lingering atmosphere, visual craft, and a voice you rarely encounter in mainstream releases.",
-    "whyTanixRecommends": "Distinctive filmmaking with lingering atmosphere, visual craft, and a voice you rarely encounter in mainstream releases.",
-    "watched": false,
-    "recommended": true,
-    "hiddenGem": true,
-    "topPick": false,
-    "featured": false,
-    "needsReview": false,
-    "createdAt": "2026-12-30T05:42:31.279Z",
-    "updatedAt": "2026-12-30T05:42:31.279Z"
-  },
-  {
     "id": "kedarnath-2018",
     "title": "Kedarnath",
     "year": 2018,
@@ -7759,7 +6577,8 @@
     "genres": [
       "Adventure",
       "Romance",
-      "Drama"
+      "Drama",
+      "Hidden Gems"
     ],
     "collections": [
       "underrated-gems"
@@ -7837,7 +6656,8 @@
     "director": "Denis Villeneuve",
     "genres": [
       "Thriller",
-      "Crime & Mystery"
+      "Crime & Mystery",
+      "Hidden Gems"
     ],
     "collections": [
       "modern-hidden-gems",
@@ -7868,6 +6688,46 @@
     "updatedAt": "2026-12-30T05:42:31.279Z"
   },
   {
+    "id": "primer-2004",
+    "title": "Primer",
+    "year": 2004,
+    "industry": "Hollywood",
+    "language": "English",
+    "country": "United States",
+    "director": "Shane Carruth",
+    "genres": [
+      "Science Fiction",
+      "Thriller",
+      "Hidden Gems"
+    ],
+    "collections": [
+      "underrated-gems",
+      "modern-hidden-gems"
+    ],
+    "recognitionLevel": "underappreciated",
+    "imdbId": "tt0390384",
+    "imdbRating": 6.7,
+    "imdbVotes": 124172,
+    "rating": 6.7,
+    "ratingSource": "IMDb",
+    "ratingVerifiedAt": "2026-12-30",
+    "posterUrl": "https://m.media-amazon.com/images/M/MV5BZTRmZDlmNzUtNjM2NS00MjBjLWFmNjQtMTczMWNkZTdiOGZmXkEyXkFqcGc@._V1_SX600.jpg",
+    "posterSource": "IMDb",
+    "imdbUrl": "https://www.imdb.com/title/tt0390384/",
+    "tmdbUrl": "https://www.themoviedb.org/movie/14337",
+    "synopsis": "Two garage engineers accidentally build a machine with staggering temporal consequences.",
+    "personalRecommendation": "Selected specifically as an overlooked, rewarding modern gem worth discovering.",
+    "whyTanixRecommends": "Selected specifically as an overlooked, rewarding modern gem worth discovering.",
+    "watched": false,
+    "recommended": true,
+    "hiddenGem": true,
+    "topPick": false,
+    "featured": false,
+    "needsReview": false,
+    "createdAt": "2026-12-30T05:51:39.721Z",
+    "updatedAt": "2026-12-30T05:51:39.721Z"
+  },
+  {
     "id": "the-guest-2014",
     "title": "The Guest",
     "year": 2014,
@@ -7877,7 +6737,8 @@
     "director": "Adam Wingard",
     "genres": [
       "Action",
-      "Thriller"
+      "Thriller",
+      "Hidden Gems"
     ],
     "collections": [
       "underrated-gems",
@@ -7918,7 +6779,8 @@
     "genres": [
       "Romance",
       "Drama",
-      "Science Fiction"
+      "Science Fiction",
+      "Hidden Gems"
     ],
     "collections": [
       "underrated-gems"
@@ -7956,7 +6818,8 @@
     "director": "Andrew Patterson",
     "genres": [
       "Science Fiction",
-      "Crime & Mystery"
+      "Crime & Mystery",
+      "Hidden Gems"
     ],
     "collections": [
       "underrated-gems"
@@ -7994,7 +6857,8 @@
     "director": "Terry Gilliam",
     "genres": [
       "Fantasy",
-      "Adventure"
+      "Adventure",
+      "Hidden Gems"
     ],
     "collections": [
       "underrated-gems"
@@ -8033,7 +6897,8 @@
     "genres": [
       "Crime & Mystery",
       "Thriller",
-      "Drama"
+      "Drama",
+      "Hidden Gems"
     ],
     "collections": [
       "underrated-gems",
@@ -8072,7 +6937,8 @@
     "director": "Dev Benegal",
     "genres": [
       "Adventure",
-      "Drama"
+      "Drama",
+      "Hidden Gems"
     ],
     "collections": [
       "underrated-gems",
@@ -8111,7 +6977,8 @@
     "director": "Girish Malik",
     "genres": [
       "Adventure",
-      "Drama"
+      "Drama",
+      "Hidden Gems"
     ],
     "collections": [
       "underrated-gems",
@@ -8151,7 +7018,8 @@
     "genres": [
       "Action",
       "Crime & Mystery",
-      "Thriller"
+      "Thriller",
+      "Hidden Gems"
     ],
     "collections": [
       "underrated-gems",
@@ -8190,7 +7058,8 @@
     "director": "Michael Davis",
     "genres": [
       "Action",
-      "Comedy"
+      "Comedy",
+      "Hidden Gems"
     ],
     "collections": [
       "underrated-gems",
@@ -8229,7 +7098,8 @@
     "director": "Karyn Kusama",
     "genres": [
       "Thriller",
-      "Horror"
+      "Horror",
+      "Hidden Gems"
     ],
     "collections": [
       "underrated-gems",
@@ -8267,7 +7137,8 @@
     "country": "India",
     "director": "Prosit Roy",
     "genres": [
-      "Horror"
+      "Horror",
+      "Hidden Gems"
     ],
     "collections": [
       "underrated-gems"
@@ -8305,7 +7176,8 @@
     "director": "Drake Doremus",
     "genres": [
       "Romance",
-      "Drama"
+      "Drama",
+      "Hidden Gems"
     ],
     "collections": [
       "underrated-gems"
@@ -8343,7 +7215,8 @@
     "director": "James Gray",
     "genres": [
       "Adventure",
-      "Drama"
+      "Drama",
+      "Hidden Gems"
     ],
     "collections": [
       "underrated-gems",
@@ -8373,6 +7246,88 @@
     "updatedAt": "2026-12-30T05:42:31.279Z"
   },
   {
+    "id": "sound-of-my-voice-2011",
+    "title": "Sound of My Voice",
+    "year": 2011,
+    "industry": "Hollywood",
+    "language": "English",
+    "country": "United States",
+    "director": "Zal Batmanglij",
+    "genres": [
+      "Science Fiction",
+      "Thriller",
+      "Crime & Mystery",
+      "Hidden Gems"
+    ],
+    "collections": [
+      "underrated-gems",
+      "modern-hidden-gems"
+    ],
+    "recognitionLevel": "underappreciated",
+    "imdbId": "tt1748207",
+    "imdbRating": 6.5,
+    "imdbVotes": 24078,
+    "rating": 6.5,
+    "ratingSource": "IMDb",
+    "ratingVerifiedAt": "2026-12-30",
+    "posterUrl": "https://m.media-amazon.com/images/M/MV5BMTExMzcwODc5NDBeQTJeQWpwZ15BbWU3MDQ2MzU2NTc@._V1_SX600.jpg",
+    "posterSource": "IMDb",
+    "imdbUrl": "https://www.imdb.com/title/tt1748207/",
+    "tmdbUrl": "https://www.themoviedb.org/movie/86812",
+    "synopsis": "Two documentary filmmakers infiltrate a secretive group led by a woman claiming to be from the future.",
+    "personalRecommendation": "Selected specifically as an overlooked, rewarding modern gem worth discovering.",
+    "whyTanixRecommends": "Selected specifically as an overlooked, rewarding modern gem worth discovering.",
+    "watched": false,
+    "recommended": true,
+    "hiddenGem": true,
+    "topPick": false,
+    "featured": false,
+    "needsReview": false,
+    "createdAt": "2026-12-30T05:51:39.721Z",
+    "updatedAt": "2026-12-30T05:51:39.721Z"
+  },
+  {
+    "id": "the-endless-2017",
+    "title": "The Endless",
+    "year": 2017,
+    "industry": "Hollywood",
+    "language": "English",
+    "country": "United States",
+    "director": "Aaron Moorhead, Justin Benson",
+    "genres": [
+      "Science Fiction",
+      "Horror",
+      "Thriller",
+      "Hidden Gems"
+    ],
+    "collections": [
+      "underrated-gems",
+      "modern-hidden-gems"
+    ],
+    "recognitionLevel": "underappreciated",
+    "imdbId": "tt3986820",
+    "imdbRating": 6.5,
+    "imdbVotes": 59947,
+    "rating": 6.5,
+    "ratingSource": "IMDb",
+    "ratingVerifiedAt": "2026-12-30",
+    "posterUrl": "https://m.media-amazon.com/images/M/MV5BNjA5OTI1MjgwMl5BMl5BanBnXkFtZTgwMDU2NzY2NDM@._V1_SX600.jpg",
+    "posterSource": "IMDb",
+    "imdbUrl": "https://www.imdb.com/title/tt3986820/",
+    "tmdbUrl": "https://www.themoviedb.org/movie/430231",
+    "synopsis": "Two brothers return to the isolated camp they fled a decade earlier and uncover unsettling anomalies.",
+    "personalRecommendation": "Selected specifically as an overlooked, rewarding modern gem worth discovering.",
+    "whyTanixRecommends": "Selected specifically as an overlooked, rewarding modern gem worth discovering.",
+    "watched": false,
+    "recommended": true,
+    "hiddenGem": true,
+    "topPick": false,
+    "featured": false,
+    "needsReview": false,
+    "createdAt": "2026-12-30T05:51:39.721Z",
+    "updatedAt": "2026-12-30T05:51:39.721Z"
+  },
+  {
     "id": "force-2011",
     "title": "Force",
     "year": 2011,
@@ -8382,7 +7337,8 @@
     "director": "Nishikant Kamat",
     "genres": [
       "Action",
-      "Thriller"
+      "Thriller",
+      "Hidden Gems"
     ],
     "collections": [
       "underrated-gems"
@@ -8421,7 +7377,8 @@
     "genres": [
       "Fantasy",
       "Comedy",
-      "Drama"
+      "Drama",
+      "Hidden Gems"
     ],
     "collections": [
       "underrated-gems"
@@ -8463,7 +7420,6 @@
       "Drama"
     ],
     "collections": [
-      "underrated-gems",
       "arthouse-cinema",
       "slow-cinema"
     ],
@@ -8483,7 +7439,7 @@
     "whyTanixRecommends": "Distinctive filmmaking with lingering atmosphere, visual craft, and a voice you rarely encounter in mainstream releases.",
     "watched": false,
     "recommended": true,
-    "hiddenGem": true,
+    "hiddenGem": false,
     "topPick": false,
     "featured": false,
     "needsReview": false,
@@ -8501,7 +7457,8 @@
     "genres": [
       "Crime & Mystery",
       "Thriller",
-      "Horror"
+      "Horror",
+      "Hidden Gems"
     ],
     "collections": [
       "underrated-gems",
@@ -8531,6 +7488,47 @@
     "updatedAt": "2026-12-30T05:42:31.279Z"
   },
   {
+    "id": "the-rover-2014",
+    "title": "The Rover",
+    "year": 2014,
+    "industry": "Hollywood",
+    "language": "English",
+    "country": "Australia",
+    "director": "David Michôd",
+    "genres": [
+      "Crime & Mystery",
+      "Drama",
+      "Thriller",
+      "Hidden Gems"
+    ],
+    "collections": [
+      "underrated-gems",
+      "modern-hidden-gems"
+    ],
+    "recognitionLevel": "underappreciated",
+    "imdbId": "tt2345737",
+    "imdbRating": 6.4,
+    "imdbVotes": 55717,
+    "rating": 6.4,
+    "ratingSource": "IMDb",
+    "ratingVerifiedAt": "2026-12-30",
+    "posterUrl": "https://m.media-amazon.com/images/M/MV5BMjE4MTc1MzMxN15BMl5BanBnXkFtZTgwMzc4NDA4MTE@._V1_SX600.jpg",
+    "posterSource": "IMDb",
+    "imdbUrl": "https://www.imdb.com/title/tt2345737/",
+    "tmdbUrl": "https://www.themoviedb.org/movie/157845",
+    "synopsis": "Ten years after economic collapse, a ruthless drifter hunts the gang that stole his car.",
+    "personalRecommendation": "Selected specifically as an overlooked, rewarding modern gem worth discovering.",
+    "whyTanixRecommends": "Selected specifically as an overlooked, rewarding modern gem worth discovering.",
+    "watched": false,
+    "recommended": true,
+    "hiddenGem": true,
+    "topPick": false,
+    "featured": false,
+    "needsReview": false,
+    "createdAt": "2026-12-30T05:51:39.721Z",
+    "updatedAt": "2026-12-30T05:51:39.721Z"
+  },
+  {
     "id": "bhoot-2003",
     "title": "Bhoot",
     "year": 2003,
@@ -8540,7 +7538,8 @@
     "director": "Ram Gopal Varma",
     "genres": [
       "Horror",
-      "Thriller"
+      "Thriller",
+      "Hidden Gems"
     ],
     "collections": [
       "underrated-gems"
@@ -8577,7 +7576,8 @@
     "country": "India",
     "director": "Prawaal Raman",
     "genres": [
-      "Horror"
+      "Horror",
+      "Hidden Gems"
     ],
     "collections": [
       "underrated-gems",
@@ -8616,7 +7616,8 @@
     "director": "Amol Palekar",
     "genres": [
       "Fantasy",
-      "Romance"
+      "Romance",
+      "Hidden Gems"
     ],
     "collections": [
       "underrated-gems"
@@ -8655,7 +7656,8 @@
     "genres": [
       "Adventure",
       "Crime & Mystery",
-      "Comedy"
+      "Comedy",
+      "Hidden Gems"
     ],
     "collections": [
       "underrated-gems"
@@ -8694,7 +7696,8 @@
     "genres": [
       "Comedy",
       "Drama",
-      "Thriller"
+      "Thriller",
+      "Hidden Gems"
     ],
     "collections": [
       "modern-hidden-gems",
@@ -8733,7 +7736,8 @@
     "country": "India",
     "director": "Dilip Ghosh",
     "genres": [
-      "Action"
+      "Action",
+      "Hidden Gems"
     ],
     "collections": [
       "underrated-gems"
@@ -8771,7 +7775,8 @@
     "director": "Pella Kågerman, Hugo Lilja",
     "genres": [
       "Science Fiction",
-      "Drama"
+      "Drama",
+      "Hidden Gems"
     ],
     "collections": [
       "underrated-gems",
@@ -8812,7 +7817,8 @@
     "genres": [
       "Science Fiction",
       "Adventure",
-      "Thriller"
+      "Thriller",
+      "Hidden Gems"
     ],
     "collections": [
       "underrated-gems"
@@ -8841,45 +7847,6 @@
     "updatedAt": "2026-12-30T05:42:31.279Z"
   },
   {
-    "id": "legend-1985",
-    "title": "Legend",
-    "year": 1985,
-    "industry": "Hollywood",
-    "language": "English",
-    "country": "United States",
-    "director": "Ridley Scott",
-    "genres": [
-      "Fantasy",
-      "Adventure"
-    ],
-    "collections": [
-      "underrated-gems",
-      "cult-classics"
-    ],
-    "recognitionLevel": "cult classic",
-    "imdbId": "tt0089469",
-    "imdbRating": 6.3,
-    "imdbVotes": 82202,
-    "rating": 6.3,
-    "ratingSource": "IMDb",
-    "ratingVerifiedAt": "2026-12-30",
-    "posterUrl": "https://m.media-amazon.com/images/M/MV5BYTc0MGI5MmItZGIwOS00NGZmLWJjZWUtMjAxYzFkOTJkNWVmXkEyXkFqcGc@._V1_SX600.jpg",
-    "posterSource": "IMDb",
-    "imdbUrl": "https://www.imdb.com/title/tt0089469/",
-    "tmdbUrl": "https://www.themoviedb.org/movie/11976",
-    "synopsis": "A young hero must confront a dark force threatening a magical world.",
-    "personalRecommendation": "Distinctive filmmaking with lingering atmosphere, visual craft, and a voice you rarely encounter in mainstream releases.",
-    "whyTanixRecommends": "Distinctive filmmaking with lingering atmosphere, visual craft, and a voice you rarely encounter in mainstream releases.",
-    "watched": false,
-    "recommended": true,
-    "hiddenGem": true,
-    "topPick": false,
-    "featured": false,
-    "needsReview": false,
-    "createdAt": "2026-12-30T05:42:31.279Z",
-    "updatedAt": "2026-12-30T05:42:31.279Z"
-  },
-  {
     "id": "pizza-2014",
     "title": "Pizza",
     "year": 2014,
@@ -8889,7 +7856,8 @@
     "director": "Akshay Akkineni",
     "genres": [
       "Horror",
-      "Thriller"
+      "Thriller",
+      "Hidden Gems"
     ],
     "collections": [
       "underrated-gems"
@@ -8927,7 +7895,8 @@
     "director": "",
     "genres": [
       "Horror",
-      "Drama"
+      "Drama",
+      "Hidden Gems"
     ],
     "collections": [
       "underrated-gems",
@@ -8967,7 +7936,8 @@
     "director": "David Prior",
     "genres": [
       "Horror",
-      "Crime & Mystery"
+      "Crime & Mystery",
+      "Hidden Gems"
     ],
     "collections": [
       "underrated-gems",
@@ -8997,45 +7967,6 @@
     "updatedAt": "2026-12-30T05:42:31.279Z"
   },
   {
-    "id": "teri-baaton-mein-aisa-uljha-jiya-2024",
-    "title": "Teri Baaton Mein Aisa Uljha Jiya",
-    "year": 2024,
-    "industry": "Bollywood",
-    "language": "Hindi",
-    "country": "India",
-    "director": "Aradhana Sah, Amit Joshi",
-    "genres": [
-      "Science Fiction",
-      "Romance",
-      "Comedy"
-    ],
-    "collections": [
-      "underrated-gems"
-    ],
-    "recognitionLevel": "mainstream",
-    "imdbId": "tt27459160",
-    "imdbRating": 6.2,
-    "imdbVotes": 56278,
-    "rating": 6.2,
-    "ratingSource": "IMDb",
-    "ratingVerifiedAt": "2026-12-30",
-    "posterUrl": "https://m.media-amazon.com/images/M/MV5BOThmN2E5MjctMjZjNC00M2U1LTkxZTMtMzQ3MjM0ODIzNjAxXkEyXkFqcGc@._V1_SX600.jpg",
-    "posterSource": "IMDb",
-    "imdbUrl": "https://www.imdb.com/title/tt27459160/",
-    "tmdbUrl": "https://www.themoviedb.org/movie/1110390",
-    "synopsis": "A robotics engineer develops feelings for an unusually advanced humanoid robot.",
-    "personalRecommendation": "Selected for TANIX's curated Science Fiction shelf as an underappreciated, cult, or lesser-discussed entry worth seeking out.",
-    "whyTanixRecommends": "Selected for TANIX's curated Science Fiction shelf as an underappreciated, cult, or lesser-discussed entry worth seeking out.",
-    "watched": false,
-    "recommended": true,
-    "hiddenGem": true,
-    "topPick": false,
-    "featured": false,
-    "needsReview": false,
-    "createdAt": "2026-12-30T05:42:31.279Z",
-    "updatedAt": "2026-12-30T05:42:31.279Z"
-  },
-  {
     "id": "meri-pyaari-bindu-2017",
     "title": "Meri Pyaari Bindu",
     "year": 2017,
@@ -9045,7 +7976,8 @@
     "director": "",
     "genres": [
       "Romance",
-      "Drama"
+      "Drama",
+      "Hidden Gems"
     ],
     "collections": [
       "underrated-gems"
@@ -9084,7 +8016,8 @@
     "genres": [
       "Fantasy",
       "Adventure",
-      "Comedy"
+      "Comedy",
+      "Hidden Gems"
     ],
     "collections": [
       "underrated-gems"
@@ -9123,7 +8056,8 @@
     "genres": [
       "Fantasy",
       "Romance",
-      "Comedy"
+      "Comedy",
+      "Hidden Gems"
     ],
     "collections": [
       "underrated-gems"
@@ -9160,7 +8094,8 @@
     "country": "Canada",
     "director": "Oz Perkins",
     "genres": [
-      "Horror"
+      "Horror",
+      "Hidden Gems"
     ],
     "collections": [
       "underrated-gems",
@@ -9201,7 +8136,8 @@
     "genres": [
       "Romance",
       "Comedy",
-      "Drama"
+      "Drama",
+      "Hidden Gems"
     ],
     "collections": [
       "underrated-gems"
@@ -9239,7 +8175,8 @@
     "director": "Chuck Russell",
     "genres": [
       "Action",
-      "Adventure"
+      "Adventure",
+      "Hidden Gems"
     ],
     "collections": [
       "underrated-gems"
@@ -9277,7 +8214,8 @@
     "director": "",
     "genres": [
       "Science Fiction",
-      "Drama"
+      "Drama",
+      "Hidden Gems"
     ],
     "collections": [
       "underrated-gems"
@@ -9315,7 +8253,8 @@
     "director": "Abhishek Kapoor",
     "genres": [
       "Romance",
-      "Drama"
+      "Drama",
+      "Hidden Gems"
     ],
     "collections": [
       "underrated-gems"
@@ -9344,83 +8283,6 @@
     "updatedAt": "2026-12-30T05:42:31.279Z"
   },
   {
-    "id": "ra-one-2011",
-    "title": "Ra.One",
-    "year": 2011,
-    "industry": "Bollywood",
-    "language": "Hindi",
-    "country": "India",
-    "director": "Anubhav Sinha",
-    "genres": [
-      "Science Fiction",
-      "Action"
-    ],
-    "collections": [
-      "underrated-gems"
-    ],
-    "recognitionLevel": "mainstream",
-    "imdbId": "tt1562871",
-    "imdbRating": 5.1,
-    "imdbVotes": 53631,
-    "rating": 5.1,
-    "ratingSource": "IMDb",
-    "ratingVerifiedAt": "2026-12-30",
-    "posterUrl": "https://m.media-amazon.com/images/M/MV5BMzcyMjMxOTg4MF5BMl5BanBnXkFtZTcwNzEwMDE5Ng@@._V1_SX600.jpg",
-    "posterSource": "IMDb",
-    "imdbUrl": "https://www.imdb.com/title/tt1562871/",
-    "tmdbUrl": "https://www.themoviedb.org/movie/41517",
-    "synopsis": "A video-game villain escapes into the real world.",
-    "personalRecommendation": "Selected for TANIX's curated Science Fiction shelf as an underappreciated, cult, or lesser-discussed entry worth seeking out.",
-    "whyTanixRecommends": "Selected for TANIX's curated Science Fiction shelf as an underappreciated, cult, or lesser-discussed entry worth seeking out.",
-    "watched": false,
-    "recommended": true,
-    "hiddenGem": true,
-    "topPick": false,
-    "featured": false,
-    "needsReview": false,
-    "createdAt": "2026-12-30T05:42:31.279Z",
-    "updatedAt": "2026-12-30T05:42:31.279Z"
-  },
-  {
-    "id": "ajooba-1991",
-    "title": "Ajooba",
-    "year": 1991,
-    "industry": "Bollywood",
-    "language": "Hindi",
-    "country": "India",
-    "director": "Shyam Ramsay, Tulsi Ramsay",
-    "genres": [
-      "Fantasy",
-      "Adventure",
-      "Action"
-    ],
-    "collections": [
-      "underrated-gems"
-    ],
-    "recognitionLevel": "underappreciated",
-    "imdbId": "tt0259842",
-    "imdbRating": 5,
-    "imdbVotes": 49,
-    "rating": 5,
-    "ratingSource": "IMDb",
-    "ratingVerifiedAt": "2026-12-30",
-    "posterUrl": "https://m.media-amazon.com/images/M/MV5BNmI3YWJlYjYtNTlhYi00YmY4LTg0NzUtY2Q4YzI0NzAzNzQ3XkEyXkFqcGc@._V1_SX600.jpg",
-    "posterSource": "IMDb",
-    "imdbUrl": "https://www.imdb.com/title/tt0259842/",
-    "tmdbUrl": "https://www.themoviedb.org/movie/383656",
-    "synopsis": "A masked hero becomes involved in a fantastical adventure.",
-    "personalRecommendation": "Selected for TANIX's curated Fantasy shelf as an underappreciated, cult, or lesser-discussed entry worth seeking out.",
-    "whyTanixRecommends": "Selected for TANIX's curated Fantasy shelf as an underappreciated, cult, or lesser-discussed entry worth seeking out.",
-    "watched": false,
-    "recommended": true,
-    "hiddenGem": true,
-    "topPick": false,
-    "featured": false,
-    "needsReview": false,
-    "createdAt": "2026-12-30T05:42:31.279Z",
-    "updatedAt": "2026-12-30T05:42:31.279Z"
-  },
-  {
     "id": "the-world-s-end-2013",
     "title": "The World's End",
     "year": 2013,
@@ -9434,7 +8296,6 @@
       "Action"
     ],
     "collections": [
-      "underrated-gems",
       "cult-classics"
     ],
     "recognitionLevel": "cult classic",
@@ -9453,7 +8314,7 @@
     "whyTanixRecommends": "Distinctive filmmaking with lingering atmosphere, visual craft, and a voice you rarely encounter in mainstream releases.",
     "watched": false,
     "recommended": true,
-    "hiddenGem": true,
+    "hiddenGem": false,
     "topPick": false,
     "featured": false,
     "needsReview": false,
@@ -9471,7 +8332,8 @@
     "genres": [
       "Adventure",
       "Horror",
-      "Thriller"
+      "Thriller",
+      "Hidden Gems"
     ],
     "collections": [
       "underrated-gems"
@@ -9510,7 +8372,8 @@
     "genres": [
       "Fantasy",
       "Adventure",
-      "Comedy"
+      "Comedy",
+      "Hidden Gems"
     ],
     "collections": [
       "underrated-gems"
@@ -9539,45 +8402,6 @@
     "updatedAt": "2026-12-30T05:42:31.279Z"
   },
   {
-    "id": "action-replayy-2010",
-    "title": "Action Replayy",
-    "year": 2010,
-    "industry": "Bollywood",
-    "language": "Hindi",
-    "country": "India",
-    "director": "Vipul Amrutlal Shah",
-    "genres": [
-      "Science Fiction",
-      "Comedy",
-      "Romance"
-    ],
-    "collections": [
-      "underrated-gems"
-    ],
-    "recognitionLevel": "mainstream",
-    "imdbId": "tt1396208",
-    "imdbRating": 4.5,
-    "imdbVotes": 8357,
-    "rating": 4.5,
-    "ratingSource": "IMDb",
-    "ratingVerifiedAt": "2026-12-30",
-    "posterUrl": "https://m.media-amazon.com/images/M/MV5BMTMyMDc1MDIwMl5BMl5BanBnXkFtZTcwNDUyMDgwNA@@._V1_SX600.jpg",
-    "posterSource": "IMDb",
-    "imdbUrl": "https://www.imdb.com/title/tt1396208/",
-    "tmdbUrl": "https://www.themoviedb.org/movie/49679",
-    "synopsis": "A young man travels back in time to change his parents' relationship.",
-    "personalRecommendation": "Selected for TANIX's curated Science Fiction shelf as an underappreciated, cult, or lesser-discussed entry worth seeking out.",
-    "whyTanixRecommends": "Selected for TANIX's curated Science Fiction shelf as an underappreciated, cult, or lesser-discussed entry worth seeking out.",
-    "watched": false,
-    "recommended": true,
-    "hiddenGem": true,
-    "topPick": false,
-    "featured": false,
-    "needsReview": false,
-    "createdAt": "2026-12-30T05:42:31.279Z",
-    "updatedAt": "2026-12-30T05:42:31.279Z"
-  },
-  {
     "id": "jaane-hoga-kya-2006",
     "title": "Jaane Hoga Kya",
     "year": 2006,
@@ -9587,7 +8411,8 @@
     "director": "Glenn, Ankush",
     "genres": [
       "Science Fiction",
-      "Thriller"
+      "Thriller",
+      "Hidden Gems"
     ],
     "collections": [
       "underrated-gems"
@@ -9616,83 +8441,6 @@
     "updatedAt": "2026-12-30T05:42:31.279Z"
   },
   {
-    "id": "a-flying-jatt-2016",
-    "title": "A Flying Jatt",
-    "year": 2016,
-    "industry": "Bollywood",
-    "language": "Hindi",
-    "country": "India",
-    "director": "Remo D'Souza",
-    "genres": [
-      "Science Fiction",
-      "Action",
-      "Comedy"
-    ],
-    "collections": [
-      "underrated-gems"
-    ],
-    "recognitionLevel": "mainstream",
-    "imdbId": "tt5235880",
-    "imdbRating": 3.2,
-    "imdbVotes": 6632,
-    "rating": 3.2,
-    "ratingSource": "IMDb",
-    "ratingVerifiedAt": "2026-12-30",
-    "posterUrl": "https://m.media-amazon.com/images/M/MV5BNGYzYTQ3Y2MtNzUxNS00ZmM2LWE1NzktOTk2ZGE1MjFhMDA0XkEyXkFqcGc@._V1_SX600.jpg",
-    "posterSource": "IMDb",
-    "imdbUrl": "https://www.imdb.com/title/tt5235880/",
-    "tmdbUrl": "https://www.themoviedb.org/movie/396643",
-    "synopsis": "A reluctant superhero discovers his extraordinary abilities.",
-    "personalRecommendation": "Selected for TANIX's curated Science Fiction shelf as an underappreciated, cult, or lesser-discussed entry worth seeking out.",
-    "whyTanixRecommends": "Selected for TANIX's curated Science Fiction shelf as an underappreciated, cult, or lesser-discussed entry worth seeking out.",
-    "watched": false,
-    "recommended": true,
-    "hiddenGem": true,
-    "topPick": false,
-    "featured": false,
-    "needsReview": false,
-    "createdAt": "2026-12-30T05:42:31.279Z",
-    "updatedAt": "2026-12-30T05:42:31.279Z"
-  },
-  {
-    "id": "love-story-2050-2008",
-    "title": "Love Story 2050",
-    "year": 2008,
-    "industry": "Bollywood",
-    "language": "Hindi",
-    "country": "India",
-    "director": "Harry Baweja",
-    "genres": [
-      "Science Fiction",
-      "Romance"
-    ],
-    "collections": [
-      "underrated-gems"
-    ],
-    "recognitionLevel": "cult curiosity",
-    "imdbId": "tt0490170",
-    "imdbRating": 2.7,
-    "imdbVotes": 2859,
-    "rating": 2.7,
-    "ratingSource": "IMDb",
-    "ratingVerifiedAt": "2026-12-30",
-    "posterUrl": "https://m.media-amazon.com/images/M/MV5BMTBjM2Y3NjEtYWE4My00M2Y5LTkzZDctZmZhZmQyOTljYjMxXkEyXkFqcGc@._V1_SX600.jpg",
-    "posterSource": "IMDb",
-    "imdbUrl": "https://www.imdb.com/title/tt0490170/",
-    "tmdbUrl": "https://www.themoviedb.org/movie/20493",
-    "synopsis": "A young man travels into the future in search of love.",
-    "personalRecommendation": "Selected for TANIX's curated Science Fiction shelf as an underappreciated, cult, or lesser-discussed entry worth seeking out.",
-    "whyTanixRecommends": "Selected for TANIX's curated Science Fiction shelf as an underappreciated, cult, or lesser-discussed entry worth seeking out.",
-    "watched": false,
-    "recommended": true,
-    "hiddenGem": true,
-    "topPick": false,
-    "featured": false,
-    "needsReview": false,
-    "createdAt": "2026-12-30T05:42:31.279Z",
-    "updatedAt": "2026-12-30T05:42:31.279Z"
-  },
-  {
     "id": "drona-2008",
     "title": "Drona",
     "year": 2008,
@@ -9703,7 +8451,8 @@
     "genres": [
       "Fantasy",
       "Action",
-      "Adventure"
+      "Adventure",
+      "Hidden Gems"
     ],
     "collections": [
       "underrated-gems"
@@ -9722,6 +8471,369 @@
     "synopsis": "A young man discovers a mysterious heritage and a supernatural destiny.",
     "personalRecommendation": "Selected for TANIX's curated Fantasy shelf as an underappreciated, cult, or lesser-discussed entry worth seeking out.",
     "whyTanixRecommends": "Selected for TANIX's curated Fantasy shelf as an underappreciated, cult, or lesser-discussed entry worth seeking out.",
+    "watched": false,
+    "recommended": true,
+    "hiddenGem": true,
+    "topPick": false,
+    "featured": false,
+    "needsReview": false,
+    "createdAt": "2026-12-30T05:42:31.279Z",
+    "updatedAt": "2026-12-30T05:42:31.279Z"
+  },
+  {
+    "id": "c-o-kancharapalem-2018",
+    "title": "C/o Kancharapalem",
+    "year": 2018,
+    "industry": "Bollywood",
+    "language": "Hindi",
+    "country": "India",
+    "director": "Venkatesh Maha",
+    "genres": [
+      "Drama",
+      "Romance",
+      "Hidden Gems"
+    ],
+    "collections": [
+      "underrated-gems",
+      "modern-hidden-gems"
+    ],
+    "recognitionLevel": "underappreciated",
+    "imdbId": "tt8090986",
+    "ratingSource": "IMDb",
+    "posterUrl": "",
+    "synopsis": "A carefully selected underseen or lesser-discussed film with distinctive craft and an unusual point of view.",
+    "personalRecommendation": "A rewarding discovery for viewers looking beyond mainstream recommendations.",
+    "whyTanixRecommends": "An underappreciated choice that earns attention for its voice, craft, or point of view.",
+    "watched": false,
+    "recommended": true,
+    "hiddenGem": true,
+    "topPick": false,
+    "featured": false,
+    "needsReview": false,
+    "createdAt": "2026-12-30T05:42:31.279Z",
+    "updatedAt": "2026-12-30T05:42:31.279Z"
+  },
+  {
+    "id": "ullu-ka-patta-2012",
+    "title": "Ullu Ka Patta",
+    "year": 2012,
+    "industry": "Bollywood",
+    "language": "Hindi",
+    "country": "India",
+    "director": "Amit Kasaria",
+    "genres": [
+      "Comedy",
+      "Crime & Mystery",
+      "Hidden Gems"
+    ],
+    "collections": [
+      "underrated-gems",
+      "modern-hidden-gems"
+    ],
+    "recognitionLevel": "underappreciated",
+    "imdbId": "tt2305735",
+    "ratingSource": "IMDb",
+    "posterUrl": "",
+    "synopsis": "A carefully selected underseen or lesser-discussed film with distinctive craft and an unusual point of view.",
+    "personalRecommendation": "A rewarding discovery for viewers looking beyond mainstream recommendations.",
+    "whyTanixRecommends": "An underappreciated choice that earns attention for its voice, craft, or point of view.",
+    "watched": false,
+    "recommended": true,
+    "hiddenGem": true,
+    "topPick": false,
+    "featured": false,
+    "needsReview": false,
+    "createdAt": "2026-12-30T05:42:31.279Z",
+    "updatedAt": "2026-12-30T05:42:31.279Z"
+  },
+  {
+    "id": "newton-2017",
+    "title": "Newton",
+    "year": 2017,
+    "industry": "Bollywood",
+    "language": "Hindi",
+    "country": "India",
+    "director": "Amit V Masurkar",
+    "genres": [
+      "Comedy",
+      "Drama",
+      "Hidden Gems"
+    ],
+    "collections": [
+      "underrated-gems",
+      "modern-hidden-gems"
+    ],
+    "recognitionLevel": "underappreciated",
+    "imdbId": "tt6484982",
+    "ratingSource": "IMDb",
+    "posterUrl": "",
+    "synopsis": "A carefully selected underseen or lesser-discussed film with distinctive craft and an unusual point of view.",
+    "personalRecommendation": "A rewarding discovery for viewers looking beyond mainstream recommendations.",
+    "whyTanixRecommends": "An underappreciated choice that earns attention for its voice, craft, or point of view.",
+    "watched": false,
+    "recommended": true,
+    "hiddenGem": true,
+    "topPick": false,
+    "featured": false,
+    "needsReview": false,
+    "createdAt": "2026-12-30T05:42:31.279Z",
+    "updatedAt": "2026-12-30T05:42:31.279Z"
+  },
+  {
+    "id": "saala-khadoos-2016",
+    "title": "Saala Khadoos",
+    "year": 2016,
+    "industry": "Bollywood",
+    "language": "Hindi",
+    "country": "India",
+    "director": "Sudha Kongara",
+    "genres": [
+      "Drama",
+      "Sport",
+      "Hidden Gems"
+    ],
+    "collections": [
+      "underrated-gems",
+      "modern-hidden-gems"
+    ],
+    "recognitionLevel": "underappreciated",
+    "imdbId": "tt5310090",
+    "ratingSource": "IMDb",
+    "posterUrl": "",
+    "synopsis": "A carefully selected underseen or lesser-discussed film with distinctive craft and an unusual point of view.",
+    "personalRecommendation": "A rewarding discovery for viewers looking beyond mainstream recommendations.",
+    "whyTanixRecommends": "An underappreciated choice that earns attention for its voice, craft, or point of view.",
+    "watched": false,
+    "recommended": true,
+    "hiddenGem": true,
+    "topPick": false,
+    "featured": false,
+    "needsReview": false,
+    "createdAt": "2026-12-30T05:42:31.279Z",
+    "updatedAt": "2026-12-30T05:42:31.279Z"
+  },
+  {
+    "id": "missing-2023",
+    "title": "Missing",
+    "year": 2023,
+    "industry": "Hollywood",
+    "language": "Hindi",
+    "country": "United States",
+    "director": "Nicholas D. Johnson",
+    "genres": [
+      "Thriller",
+      "Crime & Mystery",
+      "Hidden Gems"
+    ],
+    "collections": [
+      "underrated-gems",
+      "modern-hidden-gems"
+    ],
+    "recognitionLevel": "underappreciated",
+    "imdbId": "tt10855768",
+    "ratingSource": "IMDb",
+    "posterUrl": "",
+    "synopsis": "A carefully selected underseen or lesser-discussed film with distinctive craft and an unusual point of view.",
+    "personalRecommendation": "A rewarding discovery for viewers looking beyond mainstream recommendations.",
+    "whyTanixRecommends": "An underappreciated choice that earns attention for its voice, craft, or point of view.",
+    "watched": false,
+    "recommended": true,
+    "hiddenGem": true,
+    "topPick": false,
+    "featured": false,
+    "needsReview": false,
+    "createdAt": "2026-12-30T05:42:31.279Z",
+    "updatedAt": "2026-12-30T05:42:31.279Z"
+  },
+  {
+    "id": "the-last-black-man-in-san-francisco-2019",
+    "title": "The Last Black Man in San Francisco",
+    "year": 2019,
+    "industry": "Hollywood",
+    "language": "Hindi",
+    "country": "United States",
+    "director": "Joe Talbot",
+    "genres": [
+      "Drama",
+      "Comedy",
+      "Hidden Gems"
+    ],
+    "collections": [
+      "underrated-gems",
+      "modern-hidden-gems"
+    ],
+    "recognitionLevel": "underappreciated",
+    "imdbId": "tt4353250",
+    "ratingSource": "IMDb",
+    "posterUrl": "",
+    "synopsis": "A carefully selected underseen or lesser-discussed film with distinctive craft and an unusual point of view.",
+    "personalRecommendation": "A rewarding discovery for viewers looking beyond mainstream recommendations.",
+    "whyTanixRecommends": "An underappreciated choice that earns attention for its voice, craft, or point of view.",
+    "watched": false,
+    "recommended": true,
+    "hiddenGem": true,
+    "topPick": false,
+    "featured": false,
+    "needsReview": false,
+    "createdAt": "2026-12-30T05:42:31.279Z",
+    "updatedAt": "2026-12-30T05:42:31.279Z"
+  },
+  {
+    "id": "wild-canaries-2014",
+    "title": "Wild Canaries",
+    "year": 2014,
+    "industry": "Hollywood",
+    "language": "Hindi",
+    "country": "United States",
+    "director": "Lawrence Michael Levine",
+    "genres": [
+      "Comedy",
+      "Crime & Mystery",
+      "Hidden Gems"
+    ],
+    "collections": [
+      "underrated-gems",
+      "modern-hidden-gems"
+    ],
+    "recognitionLevel": "underappreciated",
+    "imdbId": "tt3020454",
+    "ratingSource": "IMDb",
+    "posterUrl": "",
+    "synopsis": "A carefully selected underseen or lesser-discussed film with distinctive craft and an unusual point of view.",
+    "personalRecommendation": "A rewarding discovery for viewers looking beyond mainstream recommendations.",
+    "whyTanixRecommends": "An underappreciated choice that earns attention for its voice, craft, or point of view.",
+    "watched": false,
+    "recommended": true,
+    "hiddenGem": true,
+    "topPick": false,
+    "featured": false,
+    "needsReview": false,
+    "createdAt": "2026-12-30T05:42:31.279Z",
+    "updatedAt": "2026-12-30T05:42:31.279Z"
+  },
+  {
+    "id": "bombay-rose-2019",
+    "title": "Bombay Rose",
+    "year": 2019,
+    "industry": "World Cinema",
+    "language": null,
+    "country": "International",
+    "director": "Gitanjali Rao",
+    "genres": [
+      "Romance",
+      "Animation",
+      "Hidden Gems"
+    ],
+    "collections": [
+      "underrated-gems",
+      "modern-hidden-gems"
+    ],
+    "recognitionLevel": "underappreciated",
+    "imdbId": "tt6583130",
+    "ratingSource": "IMDb",
+    "posterUrl": "",
+    "synopsis": "A carefully selected underseen or lesser-discussed film with distinctive craft and an unusual point of view.",
+    "personalRecommendation": "A rewarding discovery for viewers looking beyond mainstream recommendations.",
+    "whyTanixRecommends": "An underappreciated choice that earns attention for its voice, craft, or point of view.",
+    "watched": false,
+    "recommended": true,
+    "hiddenGem": true,
+    "topPick": false,
+    "featured": false,
+    "needsReview": false,
+    "createdAt": "2026-12-30T05:42:31.279Z",
+    "updatedAt": "2026-12-30T05:42:31.279Z"
+  },
+  {
+    "id": "retablo-2017",
+    "title": "Retablo",
+    "year": 2017,
+    "industry": "World Cinema",
+    "language": null,
+    "country": "International",
+    "director": "Alvaro Delgado-Aparicio",
+    "genres": [
+      "Drama",
+      "Crime & Mystery",
+      "Hidden Gems"
+    ],
+    "collections": [
+      "underrated-gems",
+      "modern-hidden-gems"
+    ],
+    "recognitionLevel": "underappreciated",
+    "imdbId": "tt8442372",
+    "ratingSource": "IMDb",
+    "posterUrl": "",
+    "synopsis": "A carefully selected underseen or lesser-discussed film with distinctive craft and an unusual point of view.",
+    "personalRecommendation": "A rewarding discovery for viewers looking beyond mainstream recommendations.",
+    "whyTanixRecommends": "An underappreciated choice that earns attention for its voice, craft, or point of view.",
+    "watched": false,
+    "recommended": true,
+    "hiddenGem": true,
+    "topPick": false,
+    "featured": false,
+    "needsReview": false,
+    "createdAt": "2026-12-30T05:42:31.279Z",
+    "updatedAt": "2026-12-30T05:42:31.279Z"
+  },
+  {
+    "id": "capharnaum-2018",
+    "title": "Capernaum",
+    "year": 2018,
+    "industry": "World Cinema",
+    "language": null,
+    "country": "International",
+    "director": "Nadine Labaki",
+    "genres": [
+      "Drama",
+      "Comedy",
+      "Hidden Gems"
+    ],
+    "collections": [
+      "underrated-gems",
+      "modern-hidden-gems"
+    ],
+    "recognitionLevel": "underappreciated",
+    "imdbId": "tt8267604",
+    "ratingSource": "IMDb",
+    "posterUrl": "",
+    "synopsis": "A carefully selected underseen or lesser-discussed film with distinctive craft and an unusual point of view.",
+    "personalRecommendation": "A rewarding discovery for viewers looking beyond mainstream recommendations.",
+    "whyTanixRecommends": "An underappreciated choice that earns attention for its voice, craft, or point of view.",
+    "watched": false,
+    "recommended": true,
+    "hiddenGem": true,
+    "topPick": false,
+    "featured": false,
+    "needsReview": false,
+    "createdAt": "2026-12-30T05:42:31.279Z",
+    "updatedAt": "2026-12-30T05:42:31.279Z"
+  },
+  {
+    "id": "a-separation-2011",
+    "title": "A Separation",
+    "year": 2011,
+    "industry": "World Cinema",
+    "language": null,
+    "country": "International",
+    "director": "Asghar Farhadi",
+    "genres": [
+      "Drama",
+      "Thriller",
+      "Hidden Gems"
+    ],
+    "collections": [
+      "underrated-gems",
+      "modern-hidden-gems"
+    ],
+    "recognitionLevel": "underappreciated",
+    "imdbId": "tt1832382",
+    "ratingSource": "IMDb",
+    "posterUrl": "",
+    "synopsis": "A carefully selected underseen or lesser-discussed film with distinctive craft and an unusual point of view.",
+    "personalRecommendation": "A rewarding discovery for viewers looking beyond mainstream recommendations.",
+    "whyTanixRecommends": "An underappreciated choice that earns attention for its voice, craft, or point of view.",
     "watched": false,
     "recommended": true,
     "hiddenGem": true,

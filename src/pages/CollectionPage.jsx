@@ -19,6 +19,7 @@ export function CollectionPage({
   showGenreStrip = true,
   onNavigate,
   onSelectMovie,
+  onToggleWatched,
 }) {
   const [query, setQuery] = useState("");
   const [sortBy, setSortBy] = useState("rating-desc");
@@ -165,9 +166,6 @@ export function CollectionPage({
               <option value="2020s">2020s</option>
               <option value="2010s">2010s</option>
               <option value="2000s">2000s</option>
-              <option value="1990s">1990s</option>
-              <option value="1980s">1980s</option>
-              <option value="classic">Before 1980</option>
             </select>
             <select
               className="select-input"
@@ -241,7 +239,12 @@ export function CollectionPage({
         ) : (
           <div ref={gridRef} className="movie-grid">
             {filtered.map((movie) => (
-              <MovieCard key={movie.id} movie={movie} onSelect={onSelectMovie} />
+              <MovieCard
+                key={movie.id}
+                movie={movie}
+                onSelect={onSelectMovie}
+                onToggleWatched={onToggleWatched}
+              />
             ))}
           </div>
         )}

@@ -1,5 +1,5 @@
 import { useEffect, useState } from "react";
-import { X, ExternalLink, Clock, Globe } from "lucide-react";
+import { X, ExternalLink, Clock, Globe, Check } from "lucide-react";
 import { GENRE_SLUGS, SLUG_TO_COLLECTION, formatRuntime } from "../constants.js";
 
 export function MovieModal({
@@ -9,6 +9,7 @@ export function MovieModal({
   onSelectGenre,
   onSelectCollection,
   onSelectMovie,
+  onToggleWatched,
 }) {
   const [imgError, setImgError] = useState(false);
 
@@ -103,6 +104,16 @@ export function MovieModal({
                 </span>
               )}
             </div>
+
+            <button
+              type="button"
+              className={`watched-toggle modal-watched-toggle${movie.watched ? " is-watched" : ""}`}
+              onClick={() => onToggleWatched?.(movie)}
+              aria-pressed={Boolean(movie.watched)}
+            >
+              <Check size={14} strokeWidth={2.4} />
+              <span>{movie.watched ? "Watched" : "Mark watched"}</span>
+            </button>
 
             <div className="modal-flags">
               {movie.industry && <span>{movie.industry}</span>}

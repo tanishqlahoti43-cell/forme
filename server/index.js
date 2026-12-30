@@ -86,6 +86,29 @@ app.get("/api/movies/:id", (req, res) => {
   }
 });
 
+app.put("/api/movies/:id/watched", (req, res) => {
+  try {
+    const movies = readMovies();
+    const idx = movies.findIndex((m) => m.id === req.params.id);
+    if (idx === -1) {
+      return res.status(404).json({ error: "Movie not found." });
+    }
+    if (typeof req.body?.watched !== "boolean") {
+      return res.status(400).json({ error: "watched must be true or false." });
+    }
+    movies[idx] = {
+      ...movies[idx],
+      watched: req.body.watched,
+      updatedAt: new Date().toISOString(),
+    };
+    writeMovies(movies);
+    return res.json({ movie: movies[idx] });
+  } catch (err) {
+    console.error("Failed to update watched state:", err);
+    return res.status(500).json({ error: "Could not save watched state." });
+  }
+});
+
 // ---------- ADMIN AUTH API ----------
 
 app.get("/api/admin/session", (req, res) => {
