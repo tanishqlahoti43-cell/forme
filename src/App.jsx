@@ -1,0 +1,222 @@
+import { useCallback, useEffect, useRef, useState } from "react";
+import gsap from "gsap";
+import { Header } from "./components/Header.jsx";
+import { Footer } from "./components/Footer.jsx";
+import { MovieModal } from "./components/MovieModal.jsx";
+import { HomePage } from "./pages/HomePage.jsx";
+import { CollectionPage } from "./pages/CollectionPage.jsx";
+import { AboutPage } from "./pages/AboutPage.jsx";
+import { AdminPage } from "./pages/AdminPage.jsx";
+import { fetchMovies } from "./api.js";
+import { SLUG_TO_GENRE } from "./constants.js";
+
+function normalizePath(pathname) {
+  if (!pathname || pathname === "/") return "/";
+  return pathname.endsWith("/") ? pathname.slice(0, -1) : pathname;
+}
+
+export default function App() {
+  const [currentPath, setCurrentPath] = useState(() =>
+    normalizePath(window.location.pathname)
+  );
+  const [movies, setMovies] = useState([]);
+  const [loading, setLoading] = useState(true);
+  const [loadError, setLoadError] = useState("");
+  const [selectedMovie, setSelectedMovie] = useState(null);
+  const mainRef = useRef(null);
+
+  const loadMovies = useCallback(async () => {
+    try {
+      setLoadError("");
+      const data = await fetchMovies();
+      setMovies(data);
+    } catch (err) {
+      setLoadError(
+        err.message ||
+          "Could not connect to the local backend server. Make sure `npm run server` is running."
+      );
+    } finally {
+      setLoading(false);
+    }
+  }, []);
+
+  useEffect(() => {
+    loadMovies();
+  }, [loadMovies]);
+
+  useEffect(() => {
+    const onPopState = () => {
+      setCurrentPath(normalizePath(window.location.pathname));
+    };
+    window.addEventListener("popstate", onPopState);
+    return () => window.removeEventListener("popstate", onPopState);
+  }, []);
+
+  // Subtle GSAP transition on route change
+  useEffect(() => {
+    const reduced = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+    if (reduced || !mainRef.current) return;
+    const anim = gsap.fromTo(
+      mainRef.current,
+      { opacity: 0.72 },
+      { opacity: 1, duration: 0.32, ease: "power2.out", clearProps: "opacity" }
+    );
+    return () => anim.kill();
+  }, [currentPath]);
+
+  const navigate = useCallback((path) => {
+    const normalized = normalizePath(path);
+    if (normalized !== normalizePath(window.location.pathname)) {
+      window.history.pushState({}, "", normalized);
+      setCurrentPath(normalized);
+    }
+    window.scrollTo({ top: 0, behavior: "smooth" });
+  }, []);
+
+  const handleSelectGenre = useCallback(
+    (slug) => {
+      if (slug) navigate(`/genre/${slug}`);
+    },
+    [navigate]
+  );
+
+  // Determine current view
+  let content = null;
+  if (loading) {
+    content = (
+      <div className="charcoal-section" style={{ minHeight: "75vh", padding: "5rem 0" }}>
+        <div className="container">
+          <p className="editorial-serif" style={{ fontSize: "1.15rem", color: "var(--ink-muted)" }}>
+            Loading archive from local storage...
+          </p>
+        </div>
+      </div>
+    );
+  } else if (loadError) {
+    content = (
+      <div className="charcoal-section" style={{ minHeight: "75vh", padding: "5rem 0" }}>
+        <div className="container">
+          <div className="admin-banner" style={{ maxWidth: 640 }}>
+            <strong>Archive unavailable.</strong> {loadError}
+          </div>
+          <button type="button" className="btn-outline" onClick={loadMovies}>
+            Retry connection
+          </button>
+        </div>
+      </div>
+    );
+  } else if (currentPath === "/") {
+    content = (
+      <HomePage
+        movies={movies}
+        onNavigate={navigate}
+        onSelectMovie={setSelectedMovie}
+      />
+    );
+  } else if (currentPath === "/movies") {
+    content = (
+      <CollectionPage
+        title="All movies"
+        description="The complete catalogue of watched titles, recommendations, and watchlist notes."
+        movies={movies}
+        onNavigate={navigate}
+        onSelectMovie={setSelectedMovie}
+      />
+    );
+  } else if (currentPath === "/watched") {
+    content = (
+      <CollectionPage
+        title="My watched movies"
+        description="Every film checked off and annotated in the local journal."
+        movies={movies.filter((m) => m.watched)}
+        onNavigate={navigate}
+        onSelectMovie={setSelectedMovie}
+      />
+    );
+  } else if (currentPath === "/recommendations") {
+    content = (
+      <CollectionPage
+        title="Recommendations"
+        description="Films I actively pass along to friends when they ask what to watch tonight."
+        movies={movies.filter((m) => m.recommended)}
+        onNavigate={navigate}
+        onSelectMovie={setSelectedMovie}
+      />
+    );
+  } else if (currentPath === "/hidden-gems") {
+    content = (
+      <CollectionPage
+        title="Hidden gems"
+        description="Underseen or quieter titles that rarely show up in mainstream feeds."
+        movies={movies.filter((m) => m.hiddenGem)}
+        onNavigate={navigate}
+        onSelectMovie={setSelectedMovie}
+      />
+    );
+  } else if (currentPath === "/top-picks") {
+    content = (
+      <CollectionPage
+        title="My top picks"
+        description="The cornerstones of the archive—films I return to and defend loudly."
+        movies={movies.filter((m) => m.topPick)}
+        onNavigate={navigate}
+        onSelectMovie={setSelectedMovie}
+      />
+    );
+  } else if (currentPath.startsWith("/genre/")) {
+    const slug = currentPath.replace("/genre/", "");
+    const genreName = SLUG_TO_GENRE[slug];
+    if (genreName) {
+      content = (
+        <CollectionPage
+          title={genreName}
+          description={`Curated ${genreName.toLowerCase()} selections from the TANIX archive.`}
+          movies={movies}
+          activeGenre={genreName}
+          onNavigate={navigate}
+          onSelectMovie={setSelectedMovie}
+        />
+      );
+    } else {
+      content = (
+        <CollectionPage
+          title="All movies"
+          description="Genre not found—showing the full archive."
+          movies={movies}
+          onNavigate={navigate}
+          onSelectMovie={setSelectedMovie}
+        />
+      );
+    }
+  } else if (currentPath === "/about") {
+    content = <AboutPage movies={movies} onNavigate={navigate} />;
+  } else if (currentPath === "/admin") {
+    content = <AdminPage movies={movies} onMoviesChanged={loadMovies} />;
+  } else {
+    content = (
+      <HomePage
+        movies={movies}
+        onNavigate={navigate}
+        onSelectMovie={setSelectedMovie}
+      />
+    );
+  }
+
+  return (
+    <div style={{ minHeight: "100vh", display: "flex", flexDirection: "column" }}>
+      <Header currentPath={currentPath} onNavigate={navigate} />
+      <main ref={mainRef} style={{ flex: 1 }}>
+        {content}
+      </main>
+      <Footer onNavigate={navigate} movieCount={movies.length} />
+
+      <MovieModal
+        movie={selectedMovie}
+        allMovies={movies}
+        onClose={() => setSelectedMovie(null)}
+        onSelectGenre={handleSelectGenre}
+        onSelectMovie={setSelectedMovie}
+      />
+    </div>
+  );
+}
